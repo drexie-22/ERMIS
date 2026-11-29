@@ -1,0 +1,2426 @@
+[
+  {
+    "file": "admin/activity_logs/index.php",
+    "fields": [
+      {
+        "name": "page",
+        "type": "hidden",
+        "required": false,
+        "line": 151
+      },
+      {
+        "name": "tab",
+        "type": "hidden",
+        "required": false,
+        "line": 151
+      },
+      {
+        "name": "q",
+        "type": "text",
+        "required": false,
+        "line": 153
+      },
+      {
+        "name": "date_from",
+        "type": "date",
+        "required": false,
+        "line": 154
+      },
+      {
+        "name": "date_to",
+        "type": "date",
+        "required": false,
+        "line": 155
+      },
+      {
+        "name": "user_id",
+        "type": "select",
+        "required": false,
+        "line": 156
+      },
+      {
+        "name": "role",
+        "type": "select",
+        "required": false,
+        "line": 157
+      },
+      {
+        "name": "module",
+        "type": "select",
+        "required": false,
+        "line": 158
+      },
+      {
+        "name": "action",
+        "type": "select",
+        "required": false,
+        "line": 159
+      }
+    ],
+    "labels": [
+      "Search",
+      "Date from",
+      "Date to",
+      "User",
+      "Role",
+      "Module",
+      "Activity type",
+      "Apply Filters"
+    ]
+  },
+  {
+    "file": "admin/announcements/index.php",
+    "fields": [],
+    "labels": [
+      "New Announcement",
+      "Action Toggle Dropdown"
+    ]
+  },
+  {
+    "file": "admin/announcements/manage_announcement.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 43
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "required": false,
+        "line": 46
+      },
+      {
+        "name": "content",
+        "type": "textarea",
+        "required": true,
+        "line": 50
+      },
+      {
+        "name": "category",
+        "type": "select",
+        "required": false,
+        "line": 55
+      },
+      {
+        "name": "audience",
+        "type": "select",
+        "required": false,
+        "line": 63
+      },
+      {
+        "name": "publish_date",
+        "type": "date",
+        "required": false,
+        "line": 71
+      },
+      {
+        "name": "expiration_date",
+        "type": "date",
+        "required": false,
+        "line": 75
+      },
+      {
+        "name": "status",
+        "type": "select",
+        "required": false,
+        "line": 80
+      }
+    ],
+    "labels": [
+      "Title",
+      "Content",
+      "Category",
+      "Audience",
+      "Publish Date (optional)",
+      "Expiration Date (optional)",
+      "Status"
+    ]
+  },
+  {
+    "file": "admin/courses/index.php",
+    "fields": [],
+    "labels": [
+      "Action Toggle Dropdown"
+    ]
+  },
+  {
+    "file": "admin/courses/manage_course.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 23
+      },
+      {
+        "name": "name",
+        "type": "text",
+        "required": false,
+        "line": 40
+      },
+      {
+        "name": "description",
+        "type": "textarea",
+        "required": true,
+        "line": 45
+      },
+      {
+        "name": "status",
+        "type": "select",
+        "required": true,
+        "line": 50
+      }
+    ],
+    "labels": [
+      "Course",
+      "Description",
+      "Status"
+    ]
+  },
+  {
+    "file": "admin/courses/view_course.php",
+    "fields": [],
+    "labels": [
+      "Close"
+    ]
+  },
+  {
+    "file": "admin/deadline/index.php",
+    "fields": [],
+    "labels": [
+      "Action Toggle Dropdown"
+    ]
+  },
+  {
+    "file": "admin/deadline/manage_deadline.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 56
+      },
+      {
+        "name": "academic_year",
+        "type": "hidden",
+        "required": false,
+        "line": 60
+      },
+      {
+        "name": "semester",
+        "type": "hidden",
+        "required": false,
+        "line": 65
+      },
+      {
+        "name": "grading_periods[]",
+        "type": "select",
+        "required": true,
+        "line": 78
+      },
+      {
+        "name": "start_date",
+        "type": "datetime-local",
+        "required": false,
+        "line": 86
+      },
+      {
+        "name": "deadline",
+        "type": "datetime-local",
+        "required": false,
+        "line": 90
+      }
+    ],
+    "labels": [
+      "Academic Year",
+      "Semester",
+      "Grading Period",
+      "Start Date and Time",
+      "Deadline Date and Time"
+    ]
+  },
+  {
+    "file": "admin/enrollment/review.php",
+    "fields": [
+      {
+        "name": "subject_ids[]",
+        "type": "checkbox",
+        "required": false,
+        "line": 223
+      },
+      {
+        "name": "request_id",
+        "type": "hidden",
+        "required": false,
+        "line": 266
+      },
+      {
+        "name": "remarks",
+        "type": "textarea",
+        "required": false,
+        "line": 269
+      }
+    ],
+    "labels": [
+      "Student Type",
+      "Student Name",
+      "Student Number",
+      "Guardian Contact Number",
+      "Course",
+      "Year Level",
+      "Academic Year",
+      "Semester",
+      "Total Units",
+      "Status",
+      "Username",
+      "Account Status",
+      "Password",
+      "Remarks",
+      "Set Under Review",
+      "> Approve",
+      "Reject",
+      "Return to Evaluator",
+      "Reviewed By"
+    ]
+  },
+  {
+    "file": "admin/enrollment/statistics.php",
+    "fields": [
+      {
+        "name": "page",
+        "type": "hidden",
+        "required": false,
+        "line": 58
+      },
+      {
+        "name": "academic_year",
+        "type": "select",
+        "required": false,
+        "line": 59
+      },
+      {
+        "name": "semester",
+        "type": "select",
+        "required": false,
+        "line": 60
+      },
+      {
+        "name": "course",
+        "type": "select",
+        "required": false,
+        "line": 61
+      },
+      {
+        "name": "year_level",
+        "type": "select",
+        "required": false,
+        "line": 62
+      },
+      {
+        "name": "student_type",
+        "type": "select",
+        "required": false,
+        "line": 63
+      },
+      {
+        "name": "sex",
+        "type": "select",
+        "required": false,
+        "line": 64
+      }
+    ],
+    "labels": [
+      "Academic Year",
+      "Semester",
+      "Course",
+      "Year Level",
+      "Student Type",
+      "Sex",
+      "Apply Filters"
+    ]
+  },
+  {
+    "file": "admin/enrollment/statistics_filters.php",
+    "fields": [
+      {
+        "name": "page",
+        "type": "hidden",
+        "required": false,
+        "line": 4
+      },
+      {
+        "name": "course",
+        "type": "select",
+        "required": false,
+        "line": 11
+      }
+    ],
+    "labels": [
+      "\">",
+      "Course / Program",
+      "Apply Filters"
+    ]
+  },
+  {
+    "file": "admin/evaluate/enrollment_review.php",
+    "fields": [
+      {
+        "name": "request_id",
+        "type": "hidden",
+        "required": false,
+        "line": 18
+      },
+      {
+        "name": "subject_ids[]",
+        "type": "checkbox",
+        "required": false,
+        "line": 19
+      },
+      {
+        "name": "remarks",
+        "type": "textarea",
+        "required": false,
+        "line": 20
+      }
+    ],
+    "labels": [
+      "Edit",
+      "Evaluation Notes",
+      "Save Changes",
+      "Cancel",
+      "Complete & Forward"
+    ]
+  },
+  {
+    "file": "admin/evaluate/eval_history.php",
+    "fields": [],
+    "labels": [
+      "Print",
+      "Action Toggle Dropdown"
+    ]
+  },
+  {
+    "file": "admin/evaluate/eval_student.php",
+    "fields": [
+      {
+        "name": "currentUrl",
+        "type": "hidden",
+        "required": false,
+        "line": 135
+      }
+    ],
+    "labels": [
+      "Print"
+    ]
+  },
+  {
+    "file": "admin/evaluate/eval_student_new.php",
+    "fields": [],
+    "labels": [
+      "','large')\">Edit Transferee Grades",
+      "Print"
+    ]
+  },
+  {
+    "file": "admin/evaluate/manage_eval.php",
+    "fields": [
+      {
+        "name": "dob",
+        "type": "date",
+        "required": false,
+        "line": 138
+      },
+      {
+        "name": "oldest",
+        "type": "date",
+        "required": false,
+        "line": 146
+      },
+      {
+        "name": "acad_id",
+        "type": "hidden",
+        "required": false,
+        "line": 147
+      },
+      {
+        "name": "student_id",
+        "type": "hidden",
+        "required": false,
+        "line": 150
+      },
+      {
+        "name": "admission_cred",
+        "type": "text",
+        "required": false,
+        "line": 152
+      },
+      {
+        "name": "nstp_number",
+        "type": "text",
+        "required": false,
+        "line": 156
+      },
+      {
+        "name": "subject_ids[]",
+        "type": "hidden",
+        "required": false,
+        "line": 189
+      },
+      {
+        "name": "final_grades[]",
+        "type": "text",
+        "required": false,
+        "line": 197
+      },
+      {
+        "name": "reenroll_1[]",
+        "type": "text",
+        "required": false,
+        "line": 201
+      },
+      {
+        "name": "reenroll_2[]",
+        "type": "text",
+        "required": false,
+        "line": 202
+      },
+      {
+        "name": "in_sem[]",
+        "type": "text",
+        "required": false,
+        "line": 219
+      },
+      {
+        "name": "in_ay[]",
+        "type": "text",
+        "required": false,
+        "line": 229
+      },
+      {
+        "name": "completion_1[]",
+        "type": "text",
+        "required": false,
+        "line": 233
+      }
+    ],
+    "labels": [
+      "UPDATE",
+      "NAME:",
+      "STUDENT NO.:",
+      "ADDRESS:",
+      "PLACE OF BIRTH:",
+      "DATE OF BIRTH:",
+      "DATE OF ADMISSION:",
+      "ADMISSION CREDENTIAL/S:",
+      "NSTP NO.:",
+      "\" class=\"control-label\">Final Grade:",
+      "Re-Enrolled:",
+      "\" class=\"control-label\">Semester/Academic Year:",
+      "Completion:"
+    ]
+  },
+  {
+    "file": "admin/evaluate/manage_record.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 23
+      },
+      {
+        "name": "subject_code",
+        "type": "text",
+        "required": false,
+        "line": 26
+      },
+      {
+        "name": "descriptive_title",
+        "type": "textarea",
+        "required": true,
+        "line": 31
+      },
+      {
+        "name": "final_grades",
+        "type": "text",
+        "required": false,
+        "line": 36
+      },
+      {
+        "name": "units",
+        "type": "number",
+        "required": false,
+        "line": 41
+      }
+    ],
+    "labels": [
+      "Subject Code",
+      "Descriptive Title",
+      "Final Grade",
+      "Units"
+    ]
+  },
+  {
+    "file": "admin/evaluate/transferee_grades.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 20
+      },
+      {
+        "name": "student_id",
+        "type": "hidden",
+        "required": false,
+        "line": 20
+      },
+      {
+        "name": "token",
+        "type": "hidden",
+        "required": false,
+        "line": 20
+      },
+      {
+        "name": "subject_id",
+        "type": "select",
+        "required": true,
+        "line": 21
+      },
+      {
+        "name": "final_grade",
+        "type": "number",
+        "required": true,
+        "line": 22
+      },
+      {
+        "name": "credit_status",
+        "type": "select",
+        "required": false,
+        "line": 23
+      }
+    ],
+    "labels": [
+      "\" data-subject=\" \" data-grade=\" \" data-status=\" \">Edit",
+      "Equivalent ERMIS Subject",
+      "Previous School Grade (50–100)",
+      "Evaluation / Credit Status",
+      "Add another transferred subject"
+    ]
+  },
+  {
+    "file": "admin/evaluate/view_credited.php",
+    "fields": [],
+    "labels": [
+      "Close"
+    ]
+  },
+  {
+    "file": "admin/evaluate/view_record.php",
+    "fields": [],
+    "labels": [
+      "Close"
+    ]
+  },
+  {
+    "file": "admin/evaluation_history/manage_credited_unit.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 31
+      },
+      {
+        "name": "student_id",
+        "type": "hidden",
+        "required": false,
+        "line": 32
+      },
+      {
+        "name": "subject_id",
+        "type": "select",
+        "required": true,
+        "line": 37
+      },
+      {
+        "name": "final_grade_1",
+        "type": "text",
+        "required": false,
+        "line": 57
+      }
+    ],
+    "labels": [
+      "Subject Code",
+      "Final Grades"
+    ]
+  },
+  {
+    "file": "admin/evaluation_history/manage_evaluation_history.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 32
+      },
+      {
+        "name": "student_id",
+        "type": "hidden",
+        "required": false,
+        "line": 33
+      },
+      {
+        "name": "subject_code",
+        "type": "text",
+        "required": false,
+        "line": 36
+      },
+      {
+        "name": "descriptive_title",
+        "type": "text",
+        "required": false,
+        "line": 40
+      },
+      {
+        "name": "final_grades",
+        "type": "text",
+        "required": false,
+        "line": 45
+      },
+      {
+        "name": "units",
+        "type": "number",
+        "required": false,
+        "line": 49
+      }
+    ],
+    "labels": [
+      "Subject Code",
+      "Descriptive Title",
+      "Final Grades",
+      "Units"
+    ]
+  },
+  {
+    "file": "admin/evaluation_history/manage_transfer_history.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 30
+      },
+      {
+        "name": "student_id",
+        "type": "hidden",
+        "required": false,
+        "line": 31
+      },
+      {
+        "name": "previous_school",
+        "type": "textarea",
+        "required": true,
+        "line": 34
+      },
+      {
+        "name": "previous_course",
+        "type": "text",
+        "required": false,
+        "line": 38
+      }
+    ],
+    "labels": [
+      "Previous School",
+      "Previous Course"
+    ]
+  },
+  {
+    "file": "admin/faculty/index.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 29
+      }
+    ],
+    "labels": [
+      "Action Toggle Dropdown"
+    ]
+  },
+  {
+    "file": "admin/faculty/manage_students.php",
+    "fields": [
+      {
+        "name": "assignment_id",
+        "type": "hidden",
+        "required": false,
+        "line": 30
+      },
+      {
+        "name": "action",
+        "type": "hidden",
+        "required": false,
+        "line": 30
+      },
+      {
+        "name": "token",
+        "type": "hidden",
+        "required": false,
+        "line": 30
+      },
+      {
+        "name": "students[]",
+        "type": "checkbox",
+        "required": false,
+        "line": 32
+      }
+    ],
+    "labels": [
+      "\" >"
+    ]
+  },
+  {
+    "file": "admin/faculty/manage_subject.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 34
+      },
+      {
+        "name": "faculty_id",
+        "type": "hidden",
+        "required": false,
+        "line": 35
+      },
+      {
+        "name": "subject_id",
+        "type": "select",
+        "required": true,
+        "line": 38
+      },
+      {
+        "name": "section_id",
+        "type": "select",
+        "required": true,
+        "line": 51
+      }
+    ],
+    "labels": [
+      "Subject",
+      "Section"
+    ]
+  },
+  {
+    "file": "admin/faculty/view_faculty.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 44
+      },
+      {
+        "name": "faculty_id",
+        "type": "hidden",
+        "required": false,
+        "line": 45
+      }
+    ],
+    "labels": [
+      "Action Toggle Dropdown"
+    ]
+  },
+  {
+    "file": "admin/grade/admin_grade.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 55
+      },
+      {
+        "name": "user_id",
+        "type": "hidden",
+        "required": false,
+        "line": 56
+      }
+    ],
+    "labels": [
+      "\" data-period=\" \"> Approve"
+    ]
+  },
+  {
+    "file": "admin/grade/for_verification.php",
+    "fields": [],
+    "labels": [
+      "Approve All Submitted",
+      "\" data-faculty=\" \" data-ay=\" \" data-semester=\" \" data-period=\" \"> Approve All",
+      "\" data-period=\" \"> Approve"
+    ]
+  },
+  {
+    "file": "admin/grade/manage_grade.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 44
+      },
+      {
+        "name": "user_id",
+        "type": "hidden",
+        "required": false,
+        "line": 45
+      }
+    ],
+    "labels": [
+      "\" data-period=\" \"> Submit for Verification"
+    ]
+  },
+  {
+    "file": "admin/grade/update_grade.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 164
+      },
+      {
+        "name": "student_id",
+        "type": "hidden",
+        "required": false,
+        "line": 166
+      },
+      {
+        "name": "subject_code",
+        "type": "hidden",
+        "required": false,
+        "line": 169
+      },
+      {
+        "name": "student_fname",
+        "type": "text",
+        "required": false,
+        "line": 173
+      },
+      {
+        "name": "prelim_grade",
+        "type": "number",
+        "required": false,
+        "line": 183
+      },
+      {
+        "name": "midterm_grade",
+        "type": "number",
+        "required": false,
+        "line": 188
+      },
+      {
+        "name": "initial_grade",
+        "type": "number",
+        "required": false,
+        "line": 193
+      },
+      {
+        "name": "remarks",
+        "type": "select",
+        "required": false,
+        "line": 205
+      }
+    ],
+    "labels": [
+      "Name",
+      "Subject Code",
+      "Prelim",
+      "Midterm",
+      "Final",
+      "Final Grade",
+      "Remarks"
+    ]
+  },
+  {
+    "file": "admin/inc/footer.php",
+    "fields": [],
+    "labels": [
+      "Confirm with your password",
+      "Cancel",
+      "Apply"
+    ]
+  },
+  {
+    "file": "admin/inc/topBarNav.php",
+    "fields": [],
+    "labels": [
+      "Toggle Dropdown"
+    ]
+  },
+  {
+    "file": "admin/index.php",
+    "fields": [],
+    "labels": [
+      "Delete",
+      "Cancel",
+      "Save"
+    ]
+  },
+  {
+    "file": "admin/info/manage_acad_info.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 49
+      },
+      {
+        "name": "semester",
+        "type": "select",
+        "required": true,
+        "line": 52
+      },
+      {
+        "name": "school_year",
+        "type": "text",
+        "required": false,
+        "line": 65
+      },
+      {
+        "name": "enrollment_coordinator_designation",
+        "type": "text",
+        "required": false,
+        "line": 69
+      },
+      {
+        "name": "enrollment_coordinator_id",
+        "type": "select",
+        "required": false,
+        "line": 73
+      },
+      {
+        "name": "records_staff_designation",
+        "type": "text",
+        "required": false,
+        "line": 85
+      },
+      {
+        "name": "records_staff_id",
+        "type": "select",
+        "required": false,
+        "line": 89
+      }
+    ],
+    "labels": [
+      "Semester",
+      "School Year",
+      "Enrollment Coordinator Designation",
+      "Enrollment Coordinator Personnel",
+      "Records Staff Designation",
+      "Records Staff Personnel"
+    ]
+  },
+  {
+    "file": "admin/info/manage_grade_act.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 35
+      },
+      {
+        "name": "prelim",
+        "type": "select",
+        "required": true,
+        "line": 38
+      },
+      {
+        "name": "midterm",
+        "type": "select",
+        "required": true,
+        "line": 45
+      },
+      {
+        "name": "final",
+        "type": "select",
+        "required": true,
+        "line": 52
+      }
+    ],
+    "labels": [
+      "Prelim",
+      "Midterm",
+      "Final"
+    ]
+  },
+  {
+    "file": "admin/login.php",
+    "fields": [
+      {
+        "name": "username",
+        "type": "text",
+        "required": true,
+        "line": 163
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "required": true,
+        "line": 171
+      },
+      {
+        "name": "username",
+        "type": "text",
+        "required": true,
+        "line": 195
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "required": true,
+        "line": 203
+      }
+    ],
+    "labels": [
+      "Personnel",
+      "Student",
+      "Show Password",
+      "Sign In"
+    ]
+  },
+  {
+    "file": "admin/progression/index.php",
+    "fields": [],
+    "labels": [
+      "Course",
+      "Academic Year",
+      "Semester",
+      "Preview Progression",
+      "Apply Progression",
+      "Details",
+      "Delete Progression Record"
+    ]
+  },
+  {
+    "file": "admin/report/enrollment_report.php",
+    "fields": [
+      {
+        "name": "page",
+        "type": "hidden",
+        "required": false,
+        "line": 20
+      },
+      {
+        "name": "reportId",
+        "type": "hidden",
+        "required": false,
+        "line": 20
+      },
+      {
+        "name": "courseId",
+        "type": "hidden",
+        "required": false,
+        "line": 20
+      },
+      {
+        "name": "levelName",
+        "type": "hidden",
+        "required": false,
+        "line": 20
+      },
+      {
+        "name": "semester",
+        "type": "select",
+        "required": false,
+        "line": 20
+      },
+      {
+        "name": "year_level",
+        "type": "select",
+        "required": false,
+        "line": 20
+      }
+    ],
+    "labels": [
+      "Print",
+      "Semester",
+      "Year Level",
+      "Apply filters"
+    ]
+  },
+  {
+    "file": "admin/report/promotional_report.php",
+    "fields": [
+      {
+        "name": "page",
+        "type": "hidden",
+        "required": false,
+        "line": 15
+      },
+      {
+        "name": "reportId",
+        "type": "hidden",
+        "required": false,
+        "line": 15
+      },
+      {
+        "name": "courseId",
+        "type": "hidden",
+        "required": false,
+        "line": 15
+      },
+      {
+        "name": "levelName",
+        "type": "hidden",
+        "required": false,
+        "line": 15
+      },
+      {
+        "name": "semester",
+        "type": "select",
+        "required": false,
+        "line": 15
+      },
+      {
+        "name": "year_level",
+        "type": "select",
+        "required": false,
+        "line": 15
+      }
+    ],
+    "labels": [
+      "Print",
+      "Semester",
+      "Year Level",
+      "Apply filters"
+    ]
+  },
+  {
+    "file": "admin/report/student_profile.php",
+    "fields": [
+      {
+        "name": "dropdownValue",
+        "type": "select",
+        "required": false,
+        "line": 82
+      },
+      {
+        "name": "ddYearValue",
+        "type": "select",
+        "required": false,
+        "line": 89
+      },
+      {
+        "name": "courseId",
+        "type": "hidden",
+        "required": false,
+        "line": 282
+      },
+      {
+        "name": "academic_year",
+        "type": "hidden",
+        "required": false,
+        "line": 283
+      },
+      {
+        "name": "semester",
+        "type": "hidden",
+        "required": false,
+        "line": 284
+      },
+      {
+        "name": "year_level",
+        "type": "hidden",
+        "required": false,
+        "line": 285
+      },
+      {
+        "name": "yearForExcel",
+        "type": "hidden",
+        "required": false,
+        "line": 286
+      },
+      {
+        "name": "course_name",
+        "type": "hidden",
+        "required": false,
+        "line": 287
+      },
+      {
+        "name": "semValue",
+        "type": "hidden",
+        "required": false,
+        "line": 288
+      },
+      {
+        "name": "acadYear",
+        "type": "hidden",
+        "required": false,
+        "line": 289
+      },
+      {
+        "name": "tableData",
+        "type": "hidden",
+        "required": false,
+        "line": 290
+      }
+    ],
+    "labels": [
+      "Choose Semester:",
+      "Choose Year Level:",
+      "Export to Excel",
+      "Print"
+    ]
+  },
+  {
+    "file": "admin/requirements/index.php",
+    "fields": [
+      {
+        "name": "page",
+        "type": "hidden",
+        "required": false,
+        "line": 37
+      },
+      {
+        "name": "tab",
+        "type": "hidden",
+        "required": false,
+        "line": 37
+      },
+      {
+        "name": "student_id",
+        "type": "select",
+        "required": false,
+        "line": 37
+      }
+    ],
+    "labels": [
+      "Requirement Type",
+      "Upload Document",
+      "\">",
+      "\" data-name=\" \">",
+      "Student",
+      "Filter",
+      "\"> Review"
+    ]
+  },
+  {
+    "file": "admin/requirements/manage_student_requirement.php",
+    "fields": [
+      {
+        "name": "student_id",
+        "type": "hidden",
+        "required": false,
+        "line": 23
+      },
+      {
+        "name": "requirement_type_id",
+        "type": "hidden",
+        "required": false,
+        "line": 24
+      },
+      {
+        "name": "batch",
+        "type": "hidden",
+        "required": false,
+        "line": 25
+      },
+      {
+        "name": "token",
+        "type": "hidden",
+        "required": false,
+        "line": 26
+      },
+      {
+        "name": "status",
+        "type": "select",
+        "required": false,
+        "line": 28
+      },
+      {
+        "name": "file",
+        "type": "file",
+        "required": false,
+        "line": 31
+      },
+      {
+        "name": "remarks",
+        "type": "textarea",
+        "required": false,
+        "line": 32
+      }
+    ],
+    "labels": [
+      "Status",
+      "Document (optional, maximum 15 MB; uploading sets status to Submitted)",
+      "Remarks"
+    ]
+  },
+  {
+    "file": "admin/requirements/manage_submission.php",
+    "fields": [
+      {
+        "name": "student_id",
+        "type": "select",
+        "required": true,
+        "line": 12
+      },
+      {
+        "name": "requirement_type_id",
+        "type": "select",
+        "required": true,
+        "line": 13
+      },
+      {
+        "name": "file",
+        "type": "file",
+        "required": true,
+        "line": 14
+      },
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 17
+      },
+      {
+        "name": "status",
+        "type": "select",
+        "required": false,
+        "line": 19
+      },
+      {
+        "name": "remarks",
+        "type": "textarea",
+        "required": false,
+        "line": 20
+      }
+    ],
+    "labels": [
+      "Student",
+      "Requirement",
+      "Document (maximum 15 MB)",
+      "Status",
+      "Remarks"
+    ]
+  },
+  {
+    "file": "admin/requirements/manage_type.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 8
+      },
+      {
+        "name": "name",
+        "type": "text",
+        "required": false,
+        "line": 9
+      },
+      {
+        "name": "description",
+        "type": "textarea",
+        "required": false,
+        "line": 10
+      },
+      {
+        "name": "applicable_student_type",
+        "type": "select",
+        "required": false,
+        "line": 12
+      },
+      {
+        "name": "is_required",
+        "type": "select",
+        "required": false,
+        "line": 13
+      },
+      {
+        "name": "academic_year_id",
+        "type": "text",
+        "required": false,
+        "line": 14
+      },
+      {
+        "name": "semester",
+        "type": "select",
+        "required": false,
+        "line": 15
+      },
+      {
+        "name": "deadline",
+        "type": "date",
+        "required": false,
+        "line": 16
+      },
+      {
+        "name": "status",
+        "type": "select",
+        "required": false,
+        "line": 17
+      },
+      {
+        "name": "publish_deadline_announcement",
+        "type": "checkbox",
+        "required": false,
+        "line": 18
+      }
+    ],
+    "labels": [
+      "Requirement Name",
+      "Description",
+      "Applicable Student Type",
+      "Required / Optional",
+      "Academic Year (optional)",
+      "Semester (optional)",
+      "Submission Deadline (optional)",
+      "Status",
+      "Publish/update a Student announcement for this requirement deadline"
+    ]
+  },
+  {
+    "file": "admin/requirements/students.php",
+    "fields": [],
+    "labels": [
+      "\">Manage / Upload"
+    ]
+  },
+  {
+    "file": "admin/students/edit_subject_for_report.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 30
+      },
+      {
+        "name": "student_id",
+        "type": "hidden",
+        "required": false,
+        "line": 31
+      },
+      {
+        "name": "subject_code",
+        "type": "select",
+        "required": true,
+        "line": 45
+      },
+      {
+        "name": "semester",
+        "type": "select",
+        "required": true,
+        "line": 60
+      },
+      {
+        "name": "year_level",
+        "type": "select",
+        "required": true,
+        "line": 75
+      }
+    ],
+    "labels": [
+      "Subject",
+      "Semester",
+      "Year Level"
+    ]
+  },
+  {
+    "file": "admin/students/manage_academic.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 27
+      },
+      {
+        "name": "student_id",
+        "type": "hidden",
+        "required": false,
+        "line": 28
+      },
+      {
+        "name": "dor",
+        "type": "date",
+        "required": false,
+        "line": 33
+      },
+      {
+        "name": "semester",
+        "type": "select",
+        "required": true,
+        "line": 39
+      },
+      {
+        "name": "school_year",
+        "type": "text",
+        "required": false,
+        "line": 47
+      },
+      {
+        "name": "course",
+        "type": "select",
+        "required": true,
+        "line": 53
+      },
+      {
+        "name": "year",
+        "type": "select",
+        "required": true,
+        "line": 69
+      },
+      {
+        "name": "status",
+        "type": "select",
+        "required": true,
+        "line": 97
+      }
+    ],
+    "labels": [
+      "Date of Registration",
+      "Semester",
+      "Academic Year",
+      "Course",
+      "Year",
+      "Status"
+    ]
+  },
+  {
+    "file": "admin/students/manage_student.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 43
+      },
+      {
+        "name": "student_id",
+        "type": "text",
+        "required": false,
+        "line": 48
+      },
+      {
+        "name": "father_na",
+        "type": "checkbox",
+        "required": false,
+        "line": 282
+      },
+      {
+        "name": "mother_na",
+        "type": "checkbox",
+        "required": false,
+        "line": 300
+      },
+      {
+        "name": "guardian_na",
+        "type": "checkbox",
+        "required": false,
+        "line": 318
+      },
+      {
+        "name": "guardian_number",
+        "type": "text",
+        "required": false,
+        "line": 333
+      },
+      {
+        "name": "preferred_contact",
+        "type": "select",
+        "required": true,
+        "line": 336
+      }
+    ],
+    "labels": [
+      "Save Student Details",
+      "Student ID",
+      "First Name",
+      "Middle Name",
+      "Last Name",
+      "Course",
+      "Year",
+      "Sex",
+      "Date of Birth",
+      "Civil Status",
+      "Nationality",
+      "Religion",
+      "E-mail",
+      "Facebook name",
+      "Contact #",
+      "Place of Birth",
+      "Name of School",
+      "Address",
+      "Academic Year",
+      "Name",
+      "Contact Number",
+      "N/A",
+      "Guardian Contact Number",
+      "Preferred Contact:"
+    ]
+  },
+  {
+    "file": "admin/students/manage_subject_history.php",
+    "fields": [
+      {
+        "name": "student_id",
+        "type": "hidden",
+        "required": false,
+        "line": 19
+      },
+      {
+        "name": "academic_year",
+        "type": "hidden",
+        "required": false,
+        "line": 20
+      },
+      {
+        "name": "year_level",
+        "type": "hidden",
+        "required": false,
+        "line": 21
+      },
+      {
+        "name": "semester",
+        "type": "select",
+        "required": true,
+        "line": 25
+      },
+      {
+        "name": "subject_code[]",
+        "type": "select",
+        "required": true,
+        "line": 34
+      }
+    ],
+    "labels": [
+      "Semester",
+      "Subjects"
+    ]
+  },
+  {
+    "file": "admin/students/studentperyear.php",
+    "fields": [
+      {
+        "name": "dropdownValue",
+        "type": "select",
+        "required": false,
+        "line": 67
+      },
+      {
+        "name": "ddYearValue",
+        "type": "select",
+        "required": false,
+        "line": 74
+      }
+    ],
+    "labels": [
+      "Choose Semester:",
+      "Choose Year Level:"
+    ]
+  },
+  {
+    "file": "admin/students/update_status.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 29
+      },
+      {
+        "name": "status",
+        "type": "select",
+        "required": true,
+        "line": 32
+      }
+    ],
+    "labels": [
+      "Status"
+    ]
+  },
+  {
+    "file": "admin/students/view_student.php",
+    "fields": [],
+    "labels": [
+      "Add Academic",
+      "Add Subject",
+      "Update Status",
+      "Print",
+      "Delete",
+      "Student ID",
+      "Status",
+      "Name",
+      "Course",
+      "Year",
+      "Sex",
+      "Date of Birth",
+      "Civil Status",
+      "Nationality",
+      "Religion",
+      "E-mail",
+      "Facebook Name",
+      "Contact #",
+      "Place of Birth",
+      "Present Address",
+      "Permanent Address",
+      "Address",
+      "Contact Number",
+      "Father:",
+      "Mother:",
+      "Guardian:",
+      "Guardian Contact Number",
+      "Action Toggle Dropdown",
+      "Auto-Enroll Subjects for"
+    ]
+  },
+  {
+    "file": "admin/subjects/index.php",
+    "fields": [],
+    "labels": [
+      "Action Toggle Dropdown"
+    ]
+  },
+  {
+    "file": "admin/subjects/manage_subjects.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 32
+      },
+      {
+        "name": "code",
+        "type": "text",
+        "required": false,
+        "line": 35
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "required": false,
+        "line": 39
+      },
+      {
+        "name": "unit",
+        "type": "number",
+        "required": false,
+        "line": 44
+      },
+      {
+        "name": "prerequisite",
+        "type": "text",
+        "required": false,
+        "line": 48
+      },
+      {
+        "name": "year_level",
+        "type": "select",
+        "required": true,
+        "line": 83
+      },
+      {
+        "name": "semester",
+        "type": "select",
+        "required": true,
+        "line": 97
+      },
+      {
+        "name": "course_id",
+        "type": "select",
+        "required": true,
+        "line": 106
+      },
+      {
+        "name": "status",
+        "type": "select",
+        "required": true,
+        "line": 119
+      }
+    ],
+    "labels": [
+      "Subject Code",
+      "Descriptive Title",
+      "Units",
+      "Pre-Requisite",
+      "Year",
+      "Semester",
+      "Course",
+      "Status"
+    ]
+  },
+  {
+    "file": "admin/subjects/subjectpercourse.php",
+    "fields": [],
+    "labels": [
+      "Action Toggle Dropdown"
+    ]
+  },
+  {
+    "file": "admin/subjects/view_subjects.php",
+    "fields": [],
+    "labels": [
+      "Close"
+    ]
+  },
+  {
+    "file": "admin/user/index.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 19
+      },
+      {
+        "name": "firstname",
+        "type": "text",
+        "required": false,
+        "line": 22
+      },
+      {
+        "name": "lastname",
+        "type": "text",
+        "required": false,
+        "line": 26
+      },
+      {
+        "name": "username",
+        "type": "text",
+        "required": false,
+        "line": 30
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "required": false,
+        "line": 34
+      }
+    ],
+    "labels": [
+      "First Name",
+      "Last Name",
+      "Username",
+      "Password",
+      "Show Password",
+      "Update"
+    ]
+  },
+  {
+    "file": "admin/user/list.php",
+    "fields": [],
+    "labels": [
+      "Action Toggle Dropdown"
+    ]
+  },
+  {
+    "file": "admin/user/manage_position.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 26
+      },
+      {
+        "name": "name",
+        "type": "text",
+        "required": false,
+        "line": 29
+      },
+      {
+        "name": "description",
+        "type": "textarea",
+        "required": false,
+        "line": 33
+      },
+      {
+        "name": "status",
+        "type": "select",
+        "required": true,
+        "line": 37
+      }
+    ],
+    "labels": [
+      "Position Name",
+      "Description",
+      "Status"
+    ]
+  },
+  {
+    "file": "admin/user/manage_user.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 22
+      },
+      {
+        "name": "firstname",
+        "type": "text",
+        "required": false,
+        "line": 25
+      },
+      {
+        "name": "middlename",
+        "type": "text",
+        "required": false,
+        "line": 29
+      },
+      {
+        "name": "lastname",
+        "type": "text",
+        "required": false,
+        "line": 33
+      },
+      {
+        "name": "username",
+        "type": "text",
+        "required": false,
+        "line": 37
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "required": false,
+        "line": 41
+      },
+      {
+        "name": "type",
+        "type": "select",
+        "required": true,
+        "line": 54
+      },
+      {
+        "name": "email",
+        "type": "email",
+        "required": false,
+        "line": 63
+      },
+      {
+        "name": "status",
+        "type": "select",
+        "required": true,
+        "line": 68
+      }
+    ],
+    "labels": [
+      "First Name",
+      "Middle Name",
+      "Last Name",
+      "Username",
+      "Password",
+      "Show Password",
+      "User Type",
+      "Faculty Email Address",
+      "Account Status",
+      "Save"
+    ]
+  },
+  {
+    "file": "admin/user/position.php",
+    "fields": [],
+    "labels": [
+      "Action Toggle Dropdown"
+    ]
+  },
+  {
+    "file": "inc/enrollment_address.php",
+    "fields": [
+      {
+        "name": "same_as_present",
+        "type": "checkbox",
+        "required": false,
+        "line": 9
+      }
+    ],
+    "labels": [
+      "*",
+      "Same as Present Address",
+      "\" class=\"small mb-0\">"
+    ]
+  },
+  {
+    "file": "student/apply_enrollment.php",
+    "fields": [
+      {
+        "name": "id",
+        "type": "hidden",
+        "required": false,
+        "line": 186
+      },
+      {
+        "name": "academic_year",
+        "type": "hidden",
+        "required": true,
+        "line": 187
+      },
+      {
+        "name": "student_type",
+        "type": "select",
+        "required": true,
+        "line": 202
+      },
+      {
+        "name": "firstname",
+        "type": "text",
+        "required": true,
+        "line": 213
+      },
+      {
+        "name": "middlename",
+        "type": "text",
+        "required": true,
+        "line": 217
+      },
+      {
+        "name": "lastname",
+        "type": "text",
+        "required": true,
+        "line": 221
+      },
+      {
+        "name": "course",
+        "type": "select",
+        "required": true,
+        "line": 228
+      },
+      {
+        "name": "year",
+        "type": "select",
+        "required": true,
+        "line": 240
+      },
+      {
+        "name": "semester",
+        "type": "select",
+        "required": true,
+        "line": 252
+      },
+      {
+        "name": "gender",
+        "type": "select",
+        "required": true,
+        "line": 261
+      },
+      {
+        "name": "dob",
+        "type": "date",
+        "required": true,
+        "line": 269
+      },
+      {
+        "name": "civil_status",
+        "type": "select",
+        "required": true,
+        "line": 273
+      },
+      {
+        "name": "nationality",
+        "type": "text",
+        "required": true,
+        "line": 283
+      },
+      {
+        "name": "email",
+        "type": "email",
+        "required": true,
+        "line": 290
+      },
+      {
+        "name": "fb_name",
+        "type": "text",
+        "required": true,
+        "line": 294
+      },
+      {
+        "name": "contact",
+        "type": "text",
+        "required": true,
+        "line": 298
+      },
+      {
+        "name": "birthplace",
+        "type": "textarea",
+        "required": true,
+        "line": 305
+      },
+      {
+        "name": "religion",
+        "type": "text",
+        "required": true,
+        "line": 309
+      },
+      {
+        "name": "shs_name",
+        "type": "text",
+        "required": true,
+        "line": 322
+      },
+      {
+        "name": "shs_address",
+        "type": "text",
+        "required": true,
+        "line": 326
+      },
+      {
+        "name": "shs_year",
+        "type": "text",
+        "required": true,
+        "line": 330
+      },
+      {
+        "name": "strand_name",
+        "type": "text",
+        "required": true,
+        "line": 337
+      },
+      {
+        "name": "college_name",
+        "type": "text",
+        "required": true,
+        "line": 344
+      },
+      {
+        "name": "college_address",
+        "type": "text",
+        "required": true,
+        "line": 348
+      },
+      {
+        "name": "college_year",
+        "type": "text",
+        "required": true,
+        "line": 352
+      },
+      {
+        "name": "course_name",
+        "type": "text",
+        "required": true,
+        "line": 359
+      },
+      {
+        "name": "father_na",
+        "type": "checkbox",
+        "required": false,
+        "line": 370
+      },
+      {
+        "name": "father_name",
+        "type": "text",
+        "required": true,
+        "line": 375
+      },
+      {
+        "name": "father_address",
+        "type": "text",
+        "required": true,
+        "line": 378
+      },
+      {
+        "name": "father_number",
+        "type": "text",
+        "required": true,
+        "line": 381
+      },
+      {
+        "name": "mother_na",
+        "type": "checkbox",
+        "required": false,
+        "line": 388
+      },
+      {
+        "name": "mother_name",
+        "type": "text",
+        "required": true,
+        "line": 393
+      },
+      {
+        "name": "mother_address",
+        "type": "text",
+        "required": true,
+        "line": 396
+      },
+      {
+        "name": "mother_number",
+        "type": "text",
+        "required": true,
+        "line": 399
+      },
+      {
+        "name": "guardian_name",
+        "type": "text",
+        "required": true,
+        "line": 408
+      },
+      {
+        "name": "guardian_address",
+        "type": "text",
+        "required": true,
+        "line": 411
+      },
+      {
+        "name": "guardian_relationship",
+        "type": "select",
+        "required": true,
+        "line": 414
+      },
+      {
+        "name": "guardian_number",
+        "type": "text",
+        "required": true,
+        "line": 422
+      },
+      {
+        "name": "guardian_relationship_other",
+        "type": "text",
+        "required": false,
+        "line": 426
+      },
+      {
+        "name": "preferred_contact",
+        "type": "select",
+        "required": true,
+        "line": 433
+      },
+      {
+        "name": "username",
+        "type": "text",
+        "required": true,
+        "line": 448
+      },
+      {
+        "name": "new_password",
+        "type": "password",
+        "required": true,
+        "line": 453
+      },
+      {
+        "name": "confirm_password",
+        "type": "password",
+        "required": true,
+        "line": 457
+      }
+    ],
+    "labels": [
+      "Student Type",
+      "First Name",
+      "Middle Name",
+      "Last Name",
+      "Course",
+      "Year Level",
+      "Semester",
+      "Sex",
+      "Date of Birth",
+      "Civil Status",
+      "Nationality",
+      "Email",
+      "Facebook Name",
+      "Mobile #",
+      "Place of Birth",
+      "Religion",
+      "Senior High School",
+      "Senior High School Address",
+      "Senior High Academic Year",
+      "Strand",
+      "Previous College",
+      "College Address",
+      "College Academic Year",
+      "Previous Course",
+      "N/A",
+      "Father Name",
+      "Father Address",
+      "Father Number",
+      "Mother Name",
+      "Mother Address",
+      "Mother Number",
+      "Guardian Name",
+      "Guardian Address",
+      "Guardian Relationship",
+      "Guardian Contact Number",
+      "Other Relationship",
+      "Preferred Contact:",
+      "Portal Username",
+      "Password",
+      "Confirm Password",
+      "Submit Enrollment Application"
+    ]
+  },
+  {
+    "file": "student/evaluation_print.php",
+    "fields": [],
+    "labels": [
+      "PRINT ASSESSMENT",
+      "CLOSE"
+    ]
+  },
+  {
+    "file": "student/profile.php",
+    "fields": [],
+    "labels": [
+      "Student ID",
+      "Full Name",
+      "Date of Birth",
+      "Sex",
+      "Civil Status",
+      "Nationality",
+      "Religion",
+      "Birthplace",
+      "Email",
+      "Mobile Number",
+      "Facebook Name",
+      "Present Address",
+      "Permanent Address",
+      "Father's Name",
+      "Father's Address",
+      "Father's Contact",
+      "Mother's Name",
+      "Mother's Address",
+      "Mother's Contact",
+      "Guardian's Name",
+      "Guardian's Address",
+      "Guardian Relationship"
+    ]
+  },
+  {
+    "file": "student/settings.php",
+    "fields": [
+      {
+        "name": "current_password",
+        "type": "password",
+        "required": true,
+        "line": 76
+      },
+      {
+        "name": "new_password",
+        "type": "password",
+        "required": true,
+        "line": 80
+      },
+      {
+        "name": "confirm_password",
+        "type": "password",
+        "required": true,
+        "line": 85
+      }
+    ],
+    "labels": [
+      "Current Password",
+      "New Password",
+      "Confirm New Password",
+      "Update Password"
+    ]
+  }
+]

@@ -1,3 +1,4 @@
+<?php echo '<div class="alert alert-info">Student grouping uses Course and Year Level. <a href="./?page=students">Open Student Lists</a></div>'; return; ?>
 <style>
     .img-thumb-path{
         width:100px;
@@ -6,11 +7,21 @@
         object-position:center center;
     }
 </style>
+<?php
+// Section assignment is not part of the Evaluator role, including direct URLs.
+if (isset($_settings) && (int)$_settings->userdata('type') === 3) {
+    http_response_code(403);
+    echo '<div class="alert alert-danger">Access denied.</div>';
+    return;
+}
+?>
 <div class="card card-outline card-primary rounded-0 shadow">
 	<div class="card-header">
 		<h3 class="card-title">List of Sections</h3>
 		<div class="card-tools">
+			<?php if((int)$_settings->userdata('type') === 1): ?>
 			<a href="javascript:void(0)" id="create_new" class="btn btn-flat btn-sm btn-primary"><span class="fas fa-plus"></span>  Add Section</a>
+			<?php endif; ?>
 		</div>
 	</div>
 	<div class="card-body">
@@ -32,7 +43,17 @@
 				<tbody>
 					<?php 
 						$i = 1;
-						$qry = $conn->query("SELECT *,CONCAT(cl.description,' ',alt,' - ',section_name) as class_name, sl.id as send_id from `section_list` sl inner join course_list cl on sl.course_id = cl.id inner join year_level yl on sl.year_id = yl.id order by class_name asc");
+						$qry = $conn->query("SELECT *,
+											CONCAT(
+												cl.description, ' ', alt,
+												IF(section_name IS NOT NULL AND section_name != '', CONCAT(' - ', section_name), '')
+											) AS class_name,
+											sl.id AS send_id
+											FROM `section_list` sl
+											INNER JOIN course_list cl ON sl.course_id = cl.id
+											INNER JOIN year_level yl ON sl.year_id = yl.id
+											ORDER BY class_name ASC;
+											");
 						while($row = $qry->fetch_assoc()):
 					?>
 						<tr>
@@ -45,7 +66,12 @@
 				                  </button>
 				                  <div class="dropdown-menu" role="menu">
 								  	<a class="dropdown-item view_data" href="javascript:void(0)" data-id ="<?php echo $row['send_id'] ?>"><span class="fa fa-eye text-dark"></span> View</a>
+									<?php if(in_array((int)$_settings->userdata('type'), array(1, 2), true)): // Registrar / Enrollment Coordinator only ?>
+									<div class="dropdown-divider"></div>
+									<a class="dropdown-item enter_students" href="javascript:void(0)" data-id ="<?php echo $row['send_id'] ?>"><span class="fa fa-users text-success"></span> Enter Students</a>
+									<?php endif; ?>
 									<?php if($_settings->userdata('type') == 1): ?>
+
 				                    <div class="dropdown-divider"></div>
 				                    <a class="dropdown-item edit_data" href="javascript:void(0)" data-id ="<?php echo $row['send_id'] ?>"><span class="fa fa-edit text-primary"></span> Edit</a>
 				                    <div class="dropdown-divider"></div>
@@ -64,17 +90,21 @@
 <script>
     
 	$(document).ready(function(){
-        $('#create_new').click(function(){
+		$('#create_new').click(function(){
 			uni_modal("Add New Section","section/manage_section.php")
 		})
 		$('.view_data').click(function(){
 			uni_modal("Section Details","section/view_section.php?id="+$(this).attr('data-id'))
 		})
+		$('.enter_students').click(function(){
+			uni_modal("Enter Students","section/enter_students.php?id="+$(this).attr('data-id'))
+		})
+
         $('.edit_data').click(function(){
 			uni_modal("Update Section Details","section/manage_section.php?id="+$(this).attr('data-id'))
 		})
 		$('.delete_data').click(function(){
-			_conf("Are you sure to delete this Section permanently?","delete_section",[$(this).attr('data-id')])
+			_conf("Are you sure you want to delete this section? Sections with student or subject records cannot be deleted.","delete_section",[$(this).attr('data-id')])
 		})
 		$('.table td, .table th').addClass('py-1 px-2 align-middle')
 		$('.table').dataTable({

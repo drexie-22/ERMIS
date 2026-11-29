@@ -1,4 +1,10 @@
+
 <?php
+if (isset($_settings) && (int)$_settings->userdata('type') === 3) {
+    http_response_code(403);
+    echo '<div class="alert alert-danger">Access denied.</div>';
+    return;
+}
 if(isset($_GET['id'])){
     $id = (int)$_GET['id']; // Cast to integer for safety
     $qry = $conn->query("SELECT *, faculty_subject.faculty_id as search_id, CONCAT(firstname,' ',lastname) as faculty_name FROM faculty_subject INNER JOIN users ON users.id = faculty_subject.faculty_id WHERE faculty_subject.faculty_id = '{$_GET['id']}'");
@@ -79,7 +85,14 @@ $userType = $_settings->userdata('type');
 				<tbody>
 					<?php 
 						$i = 1;
-						$qry = $conn->query("SELECT *,CONCAT(subject_list.code,' - ',subject_list.title) as subject_fname,CONCAT(course_list.description,' ',year_level.alt,' - ',section_list.section_name) as class_name,faculty_subject.id as delete_id FROM faculty_subject INNER JOIN users ON users.id = faculty_subject.faculty_id INNER JOIN subject_list ON subject_list.id = faculty_subject.subject_id INNER JOIN course_list on subject_list.course_id = course_list.id inner join section_list on faculty_subject.section_id = section_list.id inner join year_level on section_list.year_id = year_level.id WHERE faculty_subject.faculty_id = '{$userId}'");
+						$qry = $conn->query("SELECT *,CONCAT(subject_list.code,' - ',subject_list.title) as subject_fname,CONCAT(course_list.description,' ',year_level.alt,IF(section_list.section_name IS NOT NULL AND section_list.section_name != '', CONCAT(' - ', section_list.section_name), '')) as class_name,faculty_subject.id as delete_id
+											FROM faculty_subject
+											INNER JOIN users ON users.id = faculty_subject.faculty_id
+											INNER JOIN subject_list ON subject_list.id = faculty_subject.subject_id
+											inner join section_list on faculty_subject.section_id = section_list.id
+											INNER JOIN course_list on section_list.course_id = course_list.id
+											inner join year_level on section_list.year_id = year_level.id
+											WHERE faculty_subject.faculty_id = '{$userId}'");
 						while($row = $qry->fetch_assoc()):
 					?>
 						<tr>
@@ -92,7 +105,8 @@ $userType = $_settings->userdata('type');
 				                    <span class="sr-only">Toggle Dropdown</span>
 				                  </button>
 				                  <div class="dropdown-menu" role="menu">
-				                    <a class="dropdown-item delete_faculty_subject" href="javascript:void(0)" data-id="<?php echo $row['delete_id'] ?>"><span class="fa fa-trash text-danger"></span> Delete</a>
+				                    <a class="dropdown-item" href="./?page=faculty/manage_students&amp;id=<?= (int)$row['delete_id'] ?>">Manage Students</a>
+<a class="dropdown-item delete_faculty_subject" href="javascript:void(0)" data-id="<?php echo $row['delete_id'] ?>"><span class="fa fa-trash text-danger"></span> Delete</a>
 				                  </div>
 							</td>
 						</tr>
@@ -107,7 +121,7 @@ $userType = $_settings->userdata('type');
 
 <?php endif; ?>
 
-<?php if($_settings->userdata('type') == 1):?>
+<?php if($_settings->userdata('type') != 4):?>
 
 
 <div class="card card-outline card-primary rounded-0 shadow">
@@ -121,7 +135,7 @@ $userType = $_settings->userdata('type');
 				<colgroup>
 					<col width="5%">
 					<col width="100%">
-					<col width="10%">
+					<col width="40%">
 				</colgroup>
 				<thead>
 					<tr class="bg-gradient-dark text-light">
@@ -133,20 +147,15 @@ $userType = $_settings->userdata('type');
 				<tbody>
 					<?php 
 						$i = 1;
-						$qry = $conn->query("SELECT *,CONCAT(lastname,', ',firstname) as faculty_name FROM users where `type` = 4");
+						$qry = $conn->query("SELECT *,CONCAT(lastname, ', ', firstname, ' ', middlename) as faculty_name FROM users where `type` = 4");
 						while($row = $qry->fetch_assoc()):
 					?>
 						<tr>
 							<td class="text-center"><?php echo $i++; ?></td>
 							<td class=""><p class="m-0"><?php echo $row['faculty_name'] ?></p></td>
 							<td align="center">
-							<button type="button" class="btn btn-flat btn-default btn-sm dropdown-toggle dropdown-icon" data-toggle="dropdown">
-				                  		Action
-				                    <span class="sr-only">Toggle Dropdown</span>
-				                  </button>
-				                  <div class="dropdown-menu" role="menu">
-								  <a class="dropdown-item" href="?page=faculty/view_faculty&id=<?php echo $row['id'] ?>"><span class="fa fa-eye text-dark"></span> View</a>
-				                  </div>
+								  <a href="?page=faculty/view_faculty&id=<?php echo $row['id'] ?>" class="btn btn-flat btn-default btn-sm border"><span class="fa fa-eye text-dark"></span> View</a>
+								  
 							</td>
 						</tr>
 					<?php endwhile; ?>

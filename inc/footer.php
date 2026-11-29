@@ -49,8 +49,24 @@
         })
     }
     window._conf = function($msg='',$func='',$params = []){
-       $('#confirm_modal #confirm').attr('onclick',$func+"("+$params.join(',')+")")
        $('#confirm_modal .modal-body').html($msg)
+       var requiresPassword = /^(delete|archive)/i.test($func);
+       $('#confirm_modal .delete-password-confirmation').remove();
+       $('#confirm_modal #confirm').off('click').removeAttr('onclick');
+       if(requiresPassword){
+         $('#confirm_modal .modal-body').append('<div class="form-group mt-3 delete-password-confirmation"><label for="delete-confirm-password">Confirm with your password</label><input id="delete-confirm-password" type="password" class="form-control" autocomplete="current-password" required><small class="form-text text-muted">This confirms deletion using your signed-in account.</small></div>');
+         $('#confirm_modal #confirm').text('Confirm Delete').on('click', function(){
+           var password = $('#delete-confirm-password').val();
+           $.post(_base_url_+'classes/Master.php?f=confirm_delete_password',{password:password},function(resp){
+             if(resp.status === 'success'){
+               $('#confirm_modal').modal('hide');
+               if(typeof window[$func] === 'function') window[$func].apply(window,$params);
+             }else { alert_toast(resp.msg || 'Password confirmation failed.','error'); }
+           },'json').fail(function(){ alert_toast('Unable to confirm your password.','error'); });
+         });
+       }else{
+         $('#confirm_modal #confirm').text('Confirm').on('click', function(){ if(typeof window[$func] === 'function') window[$func].apply(window,$params); });
+       }
        $('#confirm_modal').modal('show')
     }
   })

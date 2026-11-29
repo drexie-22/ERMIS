@@ -1,0 +1,531 @@
+{
+    "columns": {
+        "grading_restriction": [
+            {
+                "Field": "id",
+                "Type": "int(11)",
+                "Null": "NO",
+                "Key": "PRI",
+                "Default": null,
+                "Extra": "auto_increment"
+            },
+            {
+                "Field": "prelim",
+                "Type": "tinyint(1)",
+                "Null": "NO",
+                "Key": "",
+                "Default": "1",
+                "Extra": ""
+            },
+            {
+                "Field": "midterm",
+                "Type": "tinyint(1)",
+                "Null": "NO",
+                "Key": "",
+                "Default": "1",
+                "Extra": ""
+            },
+            {
+                "Field": "final",
+                "Type": "tinyint(1)",
+                "Null": "NO",
+                "Key": "",
+                "Default": "1",
+                "Extra": ""
+            },
+            {
+                "Field": "finalgrade",
+                "Type": "tinyint(1)",
+                "Null": "NO",
+                "Key": "",
+                "Default": "1",
+                "Extra": ""
+            },
+            {
+                "Field": "date_updated",
+                "Type": "datetime",
+                "Null": "YES",
+                "Key": "",
+                "Default": null,
+                "Extra": "on update current_timestamp()"
+            }
+        ],
+        "grade_submission_deadlines": [
+            {
+                "Field": "id",
+                "Type": "int(32)",
+                "Null": "NO",
+                "Key": "PRI",
+                "Default": null,
+                "Extra": "auto_increment"
+            },
+            {
+                "Field": "academic_year",
+                "Type": "varchar(255)",
+                "Null": "NO",
+                "Key": "MUL",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "semester",
+                "Type": "varchar(255)",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "grading_period",
+                "Type": "enum('Prelim','Midterm','Final')",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "start_date",
+                "Type": "datetime",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "deadline",
+                "Type": "datetime",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "status",
+                "Type": "enum('Upcoming','Open','Closed')",
+                "Null": "NO",
+                "Key": "",
+                "Default": "Upcoming",
+                "Extra": ""
+            },
+            {
+                "Field": "closed_notified",
+                "Type": "tinyint(1)",
+                "Null": "NO",
+                "Key": "",
+                "Default": "0",
+                "Extra": ""
+            },
+            {
+                "Field": "date_created",
+                "Type": "datetime",
+                "Null": "NO",
+                "Key": "",
+                "Default": "current_timestamp()",
+                "Extra": ""
+            },
+            {
+                "Field": "date_updated",
+                "Type": "datetime",
+                "Null": "YES",
+                "Key": "",
+                "Default": null,
+                "Extra": "on update current_timestamp()"
+            }
+        ],
+        "subjects_history": [
+            {
+                "Field": "id",
+                "Type": "int(32)",
+                "Null": "NO",
+                "Key": "PRI",
+                "Default": null,
+                "Extra": "auto_increment"
+            },
+            {
+                "Field": "student_id",
+                "Type": "int(32)",
+                "Null": "NO",
+                "Key": "MUL",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "subject_code",
+                "Type": "varchar(255)",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "prelim_grade",
+                "Type": "varchar(100)",
+                "Null": "YES",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "midterm_grade",
+                "Type": "varchar(100)",
+                "Null": "YES",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "initial_grade",
+                "Type": "varchar(100)",
+                "Null": "YES",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "final_grade_1",
+                "Type": "varchar(100)",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "final_grade_2",
+                "Type": "varchar(100)",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "reenroll_1",
+                "Type": "text",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "reenroll_2",
+                "Type": "text",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "reenroll_3",
+                "Type": "text",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "reenroll_4",
+                "Type": "text",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "semester",
+                "Type": "varchar(200)",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "year_level",
+                "Type": "text",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "academic_year",
+                "Type": "varchar(255)",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "input_semester",
+                "Type": "varchar(255)",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "input_academic_year",
+                "Type": "varchar(255)",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "completion_1",
+                "Type": "text",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "completion_2",
+                "Type": "text",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "remarks",
+                "Type": "text",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "verification_status",
+                "Type": "enum('pending','verified','approved')",
+                "Null": "NO",
+                "Key": "",
+                "Default": "pending",
+                "Extra": ""
+            },
+            {
+                "Field": "prelim_verification_status",
+                "Type": "enum('pending','submitted','verified')",
+                "Null": "NO",
+                "Key": "",
+                "Default": "pending",
+                "Extra": ""
+            },
+            {
+                "Field": "prelim_submitted_by",
+                "Type": "int(32)",
+                "Null": "YES",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "midterm_verification_status",
+                "Type": "enum('pending','submitted','verified')",
+                "Null": "NO",
+                "Key": "",
+                "Default": "pending",
+                "Extra": ""
+            },
+            {
+                "Field": "midterm_submitted_by",
+                "Type": "int(32)",
+                "Null": "YES",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "finals_verification_status",
+                "Type": "enum('pending','submitted','verified')",
+                "Null": "NO",
+                "Key": "",
+                "Default": "pending",
+                "Extra": ""
+            },
+            {
+                "Field": "finals_submitted_by",
+                "Type": "int(32)",
+                "Null": "YES",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "final_approval_status",
+                "Type": "enum('pending','approved')",
+                "Null": "NO",
+                "Key": "MUL",
+                "Default": "pending",
+                "Extra": ""
+            },
+            {
+                "Field": "final_approved_by",
+                "Type": "int(32)",
+                "Null": "YES",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "final_approved_at",
+                "Type": "datetime",
+                "Null": "YES",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            }
+        ]
+    },
+    "active_period": {
+        "school_year": "2026-2027",
+        "semester": "First Semester"
+    },
+    "restrictions": [
+        {
+            "id": "1",
+            "prelim": "1",
+            "midterm": "0",
+            "final": "0",
+            "finalgrade": "0",
+            "date_updated": "2026-10-07 21:45:00"
+        }
+    ],
+    "deadlines": [
+        {
+            "id": "10",
+            "academic_year": "2024-2025",
+            "semester": "First Semester",
+            "grading_period": "Midterm",
+            "start_date": "2026-09-01 10:18:00",
+            "deadline": "2026-09-01 10:24:00",
+            "status": "Closed",
+            "closed_notified": "1",
+            "date_created": "2026-09-01 10:18:58",
+            "date_updated": "2026-09-01 10:24:00"
+        },
+        {
+            "id": "12",
+            "academic_year": "2024-2025",
+            "semester": "Second Semester",
+            "grading_period": "Prelim",
+            "start_date": "2026-09-04 11:28:00",
+            "deadline": "2026-09-04 11:30:00",
+            "status": "Closed",
+            "closed_notified": "1",
+            "date_created": "2026-09-04 11:26:37",
+            "date_updated": "2026-09-04 11:30:00"
+        },
+        {
+            "id": "13",
+            "academic_year": "2024-2025",
+            "semester": "Second Semester",
+            "grading_period": "Midterm",
+            "start_date": "2026-09-04 11:26:00",
+            "deadline": "2026-09-04 11:30:00",
+            "status": "Closed",
+            "closed_notified": "1",
+            "date_created": "2026-09-04 11:26:37",
+            "date_updated": "2026-09-04 11:30:00"
+        },
+        {
+            "id": "14",
+            "academic_year": "2024-2025",
+            "semester": "Second Semester",
+            "grading_period": "Final",
+            "start_date": "2026-09-04 11:26:00",
+            "deadline": "2026-09-04 11:30:00",
+            "status": "Closed",
+            "closed_notified": "1",
+            "date_created": "2026-09-04 11:26:37",
+            "date_updated": "2026-09-04 11:30:00"
+        },
+        {
+            "id": "20",
+            "academic_year": "2025-2026",
+            "semester": "First Semester",
+            "grading_period": "Prelim",
+            "start_date": "2026-09-04 14:31:00",
+            "deadline": "2026-09-04 14:34:00",
+            "status": "Closed",
+            "closed_notified": "1",
+            "date_created": "2026-09-04 14:31:17",
+            "date_updated": "2026-09-04 14:34:00"
+        },
+        {
+            "id": "21",
+            "academic_year": "2025-2026",
+            "semester": "First Semester",
+            "grading_period": "Midterm",
+            "start_date": "2026-09-06 14:26:00",
+            "deadline": "2026-09-06 14:30:00",
+            "status": "Closed",
+            "closed_notified": "1",
+            "date_created": "2026-09-06 14:12:22",
+            "date_updated": "2026-09-06 14:30:25"
+        },
+        {
+            "id": "28",
+            "academic_year": "2025-2026",
+            "semester": "First Semester",
+            "grading_period": "Final",
+            "start_date": "2026-09-06 16:43:00",
+            "deadline": "2026-09-06 16:50:00",
+            "status": "Closed",
+            "closed_notified": "1",
+            "date_created": "2026-09-06 16:43:15",
+            "date_updated": "2026-09-06 16:50:02"
+        },
+        {
+            "id": "31",
+            "academic_year": "2026-2027",
+            "semester": "First Semester",
+            "grading_period": "Prelim",
+            "start_date": "2026-10-07 21:44:00",
+            "deadline": "2026-10-07 21:46:00",
+            "status": "Open",
+            "closed_notified": "0",
+            "date_created": "2026-09-07 15:04:06",
+            "date_updated": "2026-10-07 21:45:00"
+        },
+        {
+            "id": "32",
+            "academic_year": "2026-2027",
+            "semester": "First Semester",
+            "grading_period": "Midterm",
+            "start_date": "2026-09-08 21:14:00",
+            "deadline": "2026-09-08 21:20:00",
+            "status": "Closed",
+            "closed_notified": "0",
+            "date_created": "2026-09-08 21:14:17",
+            "date_updated": "2026-09-08 21:20:08"
+        },
+        {
+            "id": "33",
+            "academic_year": "2026-2027",
+            "semester": "First Semester",
+            "grading_period": "Final",
+            "start_date": "2026-09-09 15:30:00",
+            "deadline": "2026-09-09 15:32:00",
+            "status": "Closed",
+            "closed_notified": "0",
+            "date_created": "2026-09-09 15:31:07",
+            "date_updated": "2026-09-09 15:32:03"
+        }
+    ],
+    "approval_counts": [
+        {
+            "prelim_verification_status": "pending",
+            "midterm_verification_status": "pending",
+            "finals_verification_status": "pending",
+            "final_approval_status": "pending",
+            "records": "7"
+        },
+        {
+            "prelim_verification_status": "verified",
+            "midterm_verification_status": "verified",
+            "finals_verification_status": "verified",
+            "final_approval_status": "approved",
+            "records": "890"
+        }
+    ],
+    "legacy_test_fixture_student_115": []
+}

@@ -26,7 +26,7 @@ if(isset($_GET['id'])){
     <form action="" id="academic-form">
         <input type="hidden" name="id" value="<?php echo isset($id) ? $id : '' ?>">
         <input type="hidden" name="student_id" value="<?php echo isset($_GET['student_id']) ? $_GET['student_id'] : '' ?>">
-        <input type="hidden" name="year" value="<?php echo isset($_GET['year']) ? $_GET['year'] : '' ?>">
+
         <div class="row">
             <div class="form-group col-md-4">
                 <label for="dor" class="control-label">Date of Registration</label>
@@ -39,7 +39,7 @@ if(isset($_GET['id'])){
                 <select name="semester" id="semester" class="form-control form-control-sm  form-control-border rounded-0" required>
                     <option <?= !isset($semester) || (isset($semester) && $semester == 'First Semester') ? 'selected' : '' ?>>First Semester</option>
                     <option <?= (isset($semester) && $semester == 'Second Semester') ? 'selected' : '' ?>>Second Semester</option>
-                    <option <?= (isset($semester) && $semester == 'Third Semester') ? 'selected' : '' ?>>Third Semester</option>
+                    <option <?= (isset($semester) && $semester == 'Summer') ? 'selected' : '' ?>>Summer</option>
                 </select>
             </div>
             <div class="form-group col-md-6">
@@ -55,7 +55,7 @@ if(isset($_GET['id'])){
                 <?php 
                         $courseQuery = "SELECT * FROM course_list WHERE delete_flag = 0 and `status` = 1 ORDER BY `name` ASC";
                         $courses = $conn->query($courseQuery);
-                        while ($row = $courses->fetch_assoc()): 
+                        while ($row = $courses->fetch_assoc()):
                             // Determine if this course should be selected
                             $selected = (isset($course) && $course == $row['name']) ? 'selected' : ''; 
                     ?>
@@ -69,36 +69,41 @@ if(isset($_GET['id'])){
                 <select name="year" id="year" class="form-control form-control-sm form-control-border rounded-0" required>
                     <option value="" disabled <?= !isset($year) ? "selected" : "" ?>>Select Year</option>
                     <?php 
-                        $yearQuery = "SELECT * FROM year_level WHERE delete_flag = 0";
+                        $yearQuery = "SELECT *,`year` as 'level' FROM year_level WHERE delete_flag = 0";
                         $years = $conn->query($yearQuery);
                         while ($row = $years->fetch_assoc()): 
                             // Determine if this year should be selected
                             $selected = (isset($year) && $year == $row['year']) ? 'selected' : ''; 
                     ?>
-                        <option value="<?= $row['year'] ?>" <?= $selected ?>><?= $row['year'] ?></option>
+                    <option value="<?= $row['level'] ?>" <?= $selected ?>><?= $row['level'] ?></option>
                     <?php endwhile; ?>
+                    <!--
+                    <?php 
+                        $yearQuery = "SELECT *,`grade` as 'level' FROM grade_level";
+                        $years = $conn->query($yearQuery);
+                        while ($row = $years->fetch_assoc()): 
+                            // Determine if this year should be selected
+                            $selected = (isset($year) && $year == $row['year']) ? 'selected' : ''; 
+                    ?>
+                        <option value="<?= $row['level'] ?>" <?= $selected ?>><?= $row['level'] ?></option>
+                    <?php endwhile; ?>
+                        -->
                 </select>
             </div>
         </div>
         <div class="row">
             <div class="col-md-6 form-group">
-                <label for="status" class="control-label">Beginning of Semester Status</label>
+                <label for="status" class="control-label">Status</label>
                 <select name="status" class="form-control form-control-sm form-control-border rounded-0" required>
-                    <option value="1" <?= (isset($status) && $status == 1) ? 'selected' : '' ?>>New</option>
-                    <option value="2" <?= (isset($status) && $status == 2) ? 'selected' : '' ?>>Regular</option>
+                    <option value="0" <?= (isset($status) && $status == 0) ? 'selected' : '' ?>>New</option>
+                    <option value="1" <?= (isset($status) && $status == 1) ? 'selected' : '' ?>>Regular</option>
+                    <option value="2" <?= (isset($status) && $status == 2) ? 'selected' : '' ?>>Irregular</option>
                     <option value="3" <?= (isset($status) && $status == 3) ? 'selected' : '' ?>>Returnee</option>
-                    <option value="4" <?= (isset($status) && $status == 4) ? 'selected' : '' ?>>Transferee</option>
-                </select>
-            </div>
-            <div class="col-md-6 form-group">
-                <label for="end_status" class="control-label">End of Semester Status</label>
-                <select name="end_status" class="form-control form-control-sm form-control-border rounded-0" required>
-                    <option value="0" <?= (isset($end_status) && $end_status == 0) ? 'selected' : '' ?>>Pending</option>
-                    <option value="1" <?= (isset($end_status) && $end_status == 1) ? 'selected' : '' ?>>Completed</option>
-                    <option value="2" <?= (isset($end_status) && $end_status == 2) ? 'selected' : '' ?>>Dropout</option>
-                    <option value="3" <?= (isset($end_status) && $end_status == 3) ? 'selected' : '' ?>>Failed</option>
-                    <option value="4" <?= (isset($end_status) && $end_status == 4) ? 'selected' : '' ?>>Transferred Out</option>
-                    <option value="5" <?= (isset($end_status) && $end_status == 5) ? 'selected' : '' ?>>Graduated</option>
+                    <option value="4" <?= (isset($status) && $status == 4) ? 'selected' : '' ?>>Transferred In</option>
+                    <option value="5" <?= (isset($status) && $status == 5) ? 'selected' : '' ?>>Failed</option>
+                    <option value="6" <?= (isset($status) && $status == 6) ? 'selected' : '' ?>>Transferred Out</option>
+                    <option value="7" <?= (isset($status) && $status == 7) ? 'selected' : '' ?>>Dropped out</option>
+                    <option value="8" <?= (isset($status) && $status == 8) ? 'selected' : '' ?>>Graduated</option>
                 </select>
             </div>
         </div>

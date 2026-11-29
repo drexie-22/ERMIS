@@ -1,5 +1,5 @@
 <?php
-require_once('../../config.php');
+require_once(__DIR__ . '/../../config.php');
 if(isset($_GET['id'])){
     $qry = $conn->query("SELECT * FROM `course_list` where id = '{$_GET['id']}'");
     if($qry->num_rows > 0){
@@ -21,6 +21,7 @@ if(isset($_GET['id'])){
 <div class="container-fluid">
     <form action="" id="course-form">
         <input type="hidden" name="id" value="<?php echo isset($id) ? $id : '' ?>">
+        <!--
         <div class="form-group">
             <label for="department_id" class="control-label">Department</label>
             <select name="department_id" id="department_id" class="form-control form-control-sm form-control-border" required>
@@ -33,6 +34,7 @@ if(isset($_GET['id'])){
                 <?php endwhile; ?>
             </select>
         </div>
+                -->
         <div class="form-group">
             <label for="name" class="control-label">Course</label>
             <input type="text" name="name" id="name" class="form-control form-control-border" placeholder="Enter Course Name" value ="<?php echo isset($name) ? $name : '' ?>" required>

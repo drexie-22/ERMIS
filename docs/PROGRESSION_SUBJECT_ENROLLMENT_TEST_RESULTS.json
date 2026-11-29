@@ -1,0 +1,1902 @@
+{
+    "1": {
+        "added": 34,
+        "blocked": 16,
+        "existing": 2,
+        "students": [
+            {
+                "student_id": 9001,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8111,
+                        "code": "DS",
+                        "title": "Data Structures",
+                        "unit": 3,
+                        "prerequisite": "PRE A",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "1st Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8112,
+                        "code": "COMBO",
+                        "title": "Combined Requirements",
+                        "unit": 3,
+                        "prerequisite": "PRE A and PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": []
+            },
+            {
+                "student_id": 9002,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": [
+                    {
+                        "id": 8111,
+                        "subject": "DS - Data Structures",
+                        "prerequisite": "PRE A",
+                        "status": "failed",
+                        "message": "Prerequisite not passed: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "failed"
+                            }
+                        ]
+                    },
+                    {
+                        "id": 8112,
+                        "subject": "COMBO - Combined Requirements",
+                        "prerequisite": "PRE A and PRE B",
+                        "status": "failed",
+                        "message": "Prerequisite not passed: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            },
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "failed"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "student_id": 9003,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": [
+                    {
+                        "id": 8111,
+                        "subject": "DS - Data Structures",
+                        "prerequisite": "PRE A",
+                        "status": "missing",
+                        "message": "Prerequisite is missing from the academic record: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "missing"
+                            }
+                        ]
+                    },
+                    {
+                        "id": 8112,
+                        "subject": "COMBO - Combined Requirements",
+                        "prerequisite": "PRE A and PRE B",
+                        "status": "missing",
+                        "message": "Prerequisite is missing from the academic record: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            },
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "missing"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "student_id": 9004,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": [
+                    {
+                        "id": 8111,
+                        "subject": "DS - Data Structures",
+                        "prerequisite": "PRE A",
+                        "status": "pending_approval",
+                        "message": "Prerequisite grade is not yet officially approved: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "pending_approval"
+                            }
+                        ]
+                    },
+                    {
+                        "id": 8112,
+                        "subject": "COMBO - Combined Requirements",
+                        "prerequisite": "PRE A and PRE B",
+                        "status": "pending_approval",
+                        "message": "Prerequisite grade is not yet officially approved: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            },
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "pending_approval"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "student_id": 9005,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": [
+                    {
+                        "id": 8111,
+                        "subject": "DS - Data Structures",
+                        "prerequisite": "PRE A",
+                        "status": "incomplete",
+                        "message": "Required prerequisite is incomplete: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "incomplete"
+                            }
+                        ]
+                    },
+                    {
+                        "id": 8112,
+                        "subject": "COMBO - Combined Requirements",
+                        "prerequisite": "PRE A and PRE B",
+                        "status": "incomplete",
+                        "message": "Required prerequisite is incomplete: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            },
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "incomplete"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "student_id": 9006,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8111,
+                        "code": "DS",
+                        "title": "Data Structures",
+                        "unit": 3,
+                        "prerequisite": "PRE A",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "1st Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": [
+                    {
+                        "id": 8112,
+                        "subject": "COMBO - Combined Requirements",
+                        "prerequisite": "PRE A and PRE B",
+                        "status": "failed",
+                        "message": "Prerequisite not passed: PRE B.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            },
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE B",
+                                "status": "failed"
+                            }
+                        ]
+                    },
+                    {
+                        "id": 8113,
+                        "subject": "DB - Database Systems",
+                        "prerequisite": "PRE B",
+                        "status": "failed",
+                        "message": "Prerequisite not passed: PRE B.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE B",
+                                "status": "failed"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "student_id": 9007,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8111,
+                        "code": "DS",
+                        "title": "Data Structures",
+                        "unit": 3,
+                        "prerequisite": "PRE A",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "1st Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8112,
+                        "code": "COMBO",
+                        "title": "Combined Requirements",
+                        "unit": 3,
+                        "prerequisite": "PRE A and PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "blocked": []
+            },
+            {
+                "student_id": 9008,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": [
+                    {
+                        "id": 8111,
+                        "subject": "DS - Data Structures",
+                        "prerequisite": "PRE A",
+                        "status": "missing",
+                        "message": "Prerequisite is missing from the academic record: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "missing"
+                            }
+                        ]
+                    },
+                    {
+                        "id": 8112,
+                        "subject": "COMBO - Combined Requirements",
+                        "prerequisite": "PRE A and PRE B",
+                        "status": "missing",
+                        "message": "Prerequisite is missing from the academic record: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            },
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "missing"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "student_id": 9009,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8111,
+                        "code": "DS",
+                        "title": "Data Structures",
+                        "unit": 3,
+                        "prerequisite": "PRE A",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "1st Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8112,
+                        "code": "COMBO",
+                        "title": "Combined Requirements",
+                        "unit": 3,
+                        "prerequisite": "PRE A and PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": []
+            },
+            {
+                "student_id": 9010,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": [
+                    {
+                        "id": 8111,
+                        "subject": "DS - Data Structures",
+                        "prerequisite": "PRE A",
+                        "status": "missing",
+                        "message": "Prerequisite is missing from the academic record: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "missing"
+                            }
+                        ]
+                    },
+                    {
+                        "id": 8112,
+                        "subject": "COMBO - Combined Requirements",
+                        "prerequisite": "PRE A and PRE B",
+                        "status": "missing",
+                        "message": "Prerequisite is missing from the academic record: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            },
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "missing"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "student_id": 9011,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": [
+                    {
+                        "id": 8111,
+                        "subject": "DS - Data Structures",
+                        "prerequisite": "PRE A",
+                        "status": "missing",
+                        "message": "Prerequisite is missing from the academic record: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "missing"
+                            }
+                        ]
+                    },
+                    {
+                        "id": 8112,
+                        "subject": "COMBO - Combined Requirements",
+                        "prerequisite": "PRE A and PRE B",
+                        "status": "missing",
+                        "message": "Prerequisite is missing from the academic record: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            },
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "missing"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "student_id": 9101,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8310,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 14,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8311,
+                        "code": "DS",
+                        "title": "Data Structures",
+                        "unit": 3,
+                        "prerequisite": "PRE A",
+                        "course_id": 14,
+                        "year_level": "2nd Year",
+                        "semester": "1st Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8312,
+                        "code": "COMBO",
+                        "title": "Combined Requirements",
+                        "unit": 3,
+                        "prerequisite": "PRE A and PRE B",
+                        "course_id": 14,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8313,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 14,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": []
+            },
+            {
+                "student_id": 9201,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8210,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 13,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8211,
+                        "code": "DS",
+                        "title": "Data Structures",
+                        "unit": 3,
+                        "prerequisite": "PRE A",
+                        "course_id": 13,
+                        "year_level": "2nd Year",
+                        "semester": "1st Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8212,
+                        "code": "COMBO",
+                        "title": "Combined Requirements",
+                        "unit": 3,
+                        "prerequisite": "PRE A and PRE B",
+                        "course_id": 13,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8213,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 13,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": []
+            }
+        ]
+    },
+    "2": {
+        "added": 34,
+        "blocked": 16,
+        "existing": 2,
+        "students": [
+            {
+                "student_id": 9001,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8111,
+                        "code": "DS",
+                        "title": "Data Structures",
+                        "unit": 3,
+                        "prerequisite": "PRE A",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "1st Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8112,
+                        "code": "COMBO",
+                        "title": "Combined Requirements",
+                        "unit": 3,
+                        "prerequisite": "PRE A and PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": []
+            },
+            {
+                "student_id": 9002,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": [
+                    {
+                        "id": 8111,
+                        "subject": "DS - Data Structures",
+                        "prerequisite": "PRE A",
+                        "status": "failed",
+                        "message": "Prerequisite not passed: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "failed"
+                            }
+                        ]
+                    },
+                    {
+                        "id": 8112,
+                        "subject": "COMBO - Combined Requirements",
+                        "prerequisite": "PRE A and PRE B",
+                        "status": "failed",
+                        "message": "Prerequisite not passed: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            },
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "failed"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "student_id": 9003,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": [
+                    {
+                        "id": 8111,
+                        "subject": "DS - Data Structures",
+                        "prerequisite": "PRE A",
+                        "status": "missing",
+                        "message": "Prerequisite is missing from the academic record: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "missing"
+                            }
+                        ]
+                    },
+                    {
+                        "id": 8112,
+                        "subject": "COMBO - Combined Requirements",
+                        "prerequisite": "PRE A and PRE B",
+                        "status": "missing",
+                        "message": "Prerequisite is missing from the academic record: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            },
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "missing"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "student_id": 9004,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": [
+                    {
+                        "id": 8111,
+                        "subject": "DS - Data Structures",
+                        "prerequisite": "PRE A",
+                        "status": "pending_approval",
+                        "message": "Prerequisite grade is not yet officially approved: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "pending_approval"
+                            }
+                        ]
+                    },
+                    {
+                        "id": 8112,
+                        "subject": "COMBO - Combined Requirements",
+                        "prerequisite": "PRE A and PRE B",
+                        "status": "pending_approval",
+                        "message": "Prerequisite grade is not yet officially approved: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            },
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "pending_approval"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "student_id": 9005,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": [
+                    {
+                        "id": 8111,
+                        "subject": "DS - Data Structures",
+                        "prerequisite": "PRE A",
+                        "status": "incomplete",
+                        "message": "Required prerequisite is incomplete: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "incomplete"
+                            }
+                        ]
+                    },
+                    {
+                        "id": 8112,
+                        "subject": "COMBO - Combined Requirements",
+                        "prerequisite": "PRE A and PRE B",
+                        "status": "incomplete",
+                        "message": "Required prerequisite is incomplete: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            },
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "incomplete"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "student_id": 9006,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8111,
+                        "code": "DS",
+                        "title": "Data Structures",
+                        "unit": 3,
+                        "prerequisite": "PRE A",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "1st Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": [
+                    {
+                        "id": 8112,
+                        "subject": "COMBO - Combined Requirements",
+                        "prerequisite": "PRE A and PRE B",
+                        "status": "failed",
+                        "message": "Prerequisite not passed: PRE B.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            },
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE B",
+                                "status": "failed"
+                            }
+                        ]
+                    },
+                    {
+                        "id": 8113,
+                        "subject": "DB - Database Systems",
+                        "prerequisite": "PRE B",
+                        "status": "failed",
+                        "message": "Prerequisite not passed: PRE B.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE B",
+                                "status": "failed"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "student_id": 9007,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8111,
+                        "code": "DS",
+                        "title": "Data Structures",
+                        "unit": 3,
+                        "prerequisite": "PRE A",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "1st Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8112,
+                        "code": "COMBO",
+                        "title": "Combined Requirements",
+                        "unit": 3,
+                        "prerequisite": "PRE A and PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "blocked": []
+            },
+            {
+                "student_id": 9008,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": [
+                    {
+                        "id": 8111,
+                        "subject": "DS - Data Structures",
+                        "prerequisite": "PRE A",
+                        "status": "missing",
+                        "message": "Prerequisite is missing from the academic record: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "missing"
+                            }
+                        ]
+                    },
+                    {
+                        "id": 8112,
+                        "subject": "COMBO - Combined Requirements",
+                        "prerequisite": "PRE A and PRE B",
+                        "status": "missing",
+                        "message": "Prerequisite is missing from the academic record: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            },
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "missing"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "student_id": 9009,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8111,
+                        "code": "DS",
+                        "title": "Data Structures",
+                        "unit": 3,
+                        "prerequisite": "PRE A",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "1st Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8112,
+                        "code": "COMBO",
+                        "title": "Combined Requirements",
+                        "unit": 3,
+                        "prerequisite": "PRE A and PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": []
+            },
+            {
+                "student_id": 9010,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": [
+                    {
+                        "id": 8111,
+                        "subject": "DS - Data Structures",
+                        "prerequisite": "PRE A",
+                        "status": "missing",
+                        "message": "Prerequisite is missing from the academic record: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "missing"
+                            }
+                        ]
+                    },
+                    {
+                        "id": 8112,
+                        "subject": "COMBO - Combined Requirements",
+                        "prerequisite": "PRE A and PRE B",
+                        "status": "missing",
+                        "message": "Prerequisite is missing from the academic record: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            },
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "missing"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "student_id": 9011,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8110,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8113,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 11,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": [
+                    {
+                        "id": 8111,
+                        "subject": "DS - Data Structures",
+                        "prerequisite": "PRE A",
+                        "status": "missing",
+                        "message": "Prerequisite is missing from the academic record: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "missing"
+                            }
+                        ]
+                    },
+                    {
+                        "id": 8112,
+                        "subject": "COMBO - Combined Requirements",
+                        "prerequisite": "PRE A and PRE B",
+                        "status": "missing",
+                        "message": "Prerequisite is missing from the academic record: PRE A.",
+                        "requirements": [
+                            {
+                                "type": "subject",
+                                "label": "PRE A",
+                                "subject_ids": [
+                                    8101
+                                ]
+                            },
+                            {
+                                "type": "subject",
+                                "label": "PRE B",
+                                "subject_ids": [
+                                    8102
+                                ]
+                            }
+                        ],
+                        "failed_requirements": [
+                            {
+                                "label": "PRE A",
+                                "status": "missing"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "student_id": 9101,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8310,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 14,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8311,
+                        "code": "DS",
+                        "title": "Data Structures",
+                        "unit": 3,
+                        "prerequisite": "PRE A",
+                        "course_id": 14,
+                        "year_level": "2nd Year",
+                        "semester": "1st Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8312,
+                        "code": "COMBO",
+                        "title": "Combined Requirements",
+                        "unit": 3,
+                        "prerequisite": "PRE A and PRE B",
+                        "course_id": 14,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8313,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 14,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": []
+            },
+            {
+                "student_id": 9201,
+                "academic_year": "2026-2027",
+                "semester": "First Semester",
+                "year_level": "2nd Year",
+                "added": [
+                    {
+                        "id": 8210,
+                        "code": "CORE",
+                        "title": "Normal Core",
+                        "unit": 3,
+                        "prerequisite": "None",
+                        "course_id": 13,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8211,
+                        "code": "DS",
+                        "title": "Data Structures",
+                        "unit": 3,
+                        "prerequisite": "PRE A",
+                        "course_id": 13,
+                        "year_level": "2nd Year",
+                        "semester": "1st Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8212,
+                        "code": "COMBO",
+                        "title": "Combined Requirements",
+                        "unit": 3,
+                        "prerequisite": "PRE A and PRE B",
+                        "course_id": 13,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    },
+                    {
+                        "id": 8213,
+                        "code": "DB",
+                        "title": "Database Systems",
+                        "unit": 3,
+                        "prerequisite": "PRE B",
+                        "course_id": 13,
+                        "year_level": "2nd Year",
+                        "semester": "First Semester",
+                        "status": 1
+                    }
+                ],
+                "existing": [],
+                "blocked": []
+            }
+        ]
+    }
+}

@@ -1,125 +1,69 @@
 <?php
-require_once('../../config.php');
-if(isset($_GET['id'])){
-    $id = (int)$_GET['id']; // Cast to integer for safety
-    $qry = $conn->query("SELECT * FROM `subjects_history` where id = '{$_GET['id']}'");
-    if($qry->num_rows > 0){
-        $res = $qry->fetch_array();
-        foreach($res as $k => $v){
-            if(!is_numeric($k))
-            $$k = $v;
-        }
-    }else{
-        echo "<center><small class='text-muted'>Unkown Academic ID.</small</center>";
-        exit;
-    }
+require_once __DIR__.'/../../config.php';
+require_once __DIR__.'/../../classes/StudentSubjectContext.php';
+if (!in_array((int)$_settings->userdata('type'),[1,2],true)) {
+    http_response_code(403); echo '<div class="alert alert-danger">Access denied.</div>'; return;
 }
+$escape=static function($value) { return htmlspecialchars((string)$value,ENT_QUOTES,'UTF-8'); };
+$studentKey=(int)($_GET['student_id'] ?? 0);
+try {
+    $context=StudentSubjectContext::resolve($conn,$studentKey,(string)($_GET['academic_year'] ?? $_GET['year'] ?? ''),(string)($_GET['semester'] ?? ''));
+    $subjects=StudentSubjectContext::available($conn,$context);
+} catch (Throwable $error) {
+    echo '<div class="alert alert-warning">'.$escape($error->getMessage()).'</div>'; return;
+}
+$checker=new PrerequisiteService($conn);
 ?>
-<style>
-	img#cimg{
-		height: 17vh;
-		width: 25vw;
-		object-fit: scale-down;
-	}
-</style>
 <div class="container-fluid">
-    <form action="" id="subjects_history-form">
-        <input type="hidden" name="id" value="<?php echo isset($id) ? $id : '' ?>">
-        <input type="hidden" name="student_id" value="<?php echo isset($_GET['student_id']) ? $_GET['student_id'] : '' ?>">
-        <!--
-        <div class="row">
-            <div class="form-group col-md-6">
-                <label for="school_year" class="control-label">Academic Year</label>
-                <input type="text" id="school_year" name ="school_year" value="<?= isset($school_year) ? $school_year : '' ?>" class="form-control form-control-border form-control-sm" required>
-            </div>
+    <form id="subjects_history-form">
+        <input type="hidden" name="student_id" value="<?= $studentKey ?>">
+        <input type="hidden" name="academic_year" value="<?= $escape($context['academic_year']) ?>">
+        <input type="hidden" name="year_level" value="<?= $escape($context['year_level']) ?>">
+        <p class="academic-context"><strong><?= $escape($context['course']) ?> — <?= $escape($context['year_level']) ?></strong><br>Academic Year <?= $escape($context['academic_year']) ?></p>
+        <div class="form-group">
+            <label for="subject-semester">Semester</label>
+            <select name="semester" id="subject-semester" class="form-control form-control-sm" required>
+                <?php foreach (['First Semester','Second Semester','Third Semester','Summer'] as $semester): ?>
+                    <option <?= $semester===$context['semester'] ? 'selected' : '' ?>><?= $escape($semester) ?></option>
+                <?php endforeach; ?>
+            </select>
         </div>
-        -->
-        <div class="row">
-            <div class="col-md-6 form-group">
-                <label for="subject_code" class="control-label">Subject</label>
-                <select name="subject_code" id="subject_code" class="form-control form-control-sm form-control-border rounded-0 select2" required>
-                <?php
-                    $student_id = isset($_GET['student_id']) ? $_GET['student_id'] : ''; // Get the student_id from the GET parameter
-                    $course = isset($_GET['course_id']) ? $_GET['course_id'] : '';
-                    $subject_query = $conn->query("SELECT *, CONCAT(code,' - ',title) as subject_name FROM `subject_list` subjl inner join course_list cl on subjl.course_id = cl.id inner join student_list stl on cl.name = stl.course where stl.id = '{$student_id}';");
-                    while($row = $subject_query->fetch_assoc()):
-                ?>
-                <option value="<?= $row['code'] ?>" <?= isset($subject_code) && $subject_code == $row['subject_name'] ? 'selected' : '' ?>><?= $row['subject_name'] ?></option>
-                <?php endwhile; ?>
-                </select>
-            </div>
-            <div class="form-group col-md-6">
-                <label for="semester" class="control-label">Semester</label>
-                <select name="semester" id="semester" class="form-control form-control-sm  form-control-border rounded-0" required>
-                    <option <?= !isset($semester) || (isset($semester) && $semester == 'First Semester') ? 'selected' : '' ?>>First Semester</option>
-                    <option <?= (isset($semester) && $semester == 'Second Semester') ? 'selected' : '' ?>>Second Semester</option>
-                    <option <?= (isset($semester) && $semester == 'Third Semester') ? 'selected' : '' ?>>Third Semester</option>
-                </select>
-            </div>
-        </div>
-        <div class="row">
-            <div class="form-group col-md-6">
-                <label for="academic_year" class="control-label">Academic Year</label>
-                <input type="text" id="academic_year" name ="academic_year" value="<?= isset($academic_year) ? $academic_year : '' ?>" class="form-control form-control-border form-control-sm" required>
-            </div>
+        <?php if ($context['write_error']!==''): ?><div class="alert alert-warning"><?= $escape($context['write_error']) ?></div><?php endif; ?>
+        <div class="form-group">
+            <label for="subject_code">Subjects</label>
+            <select name="subject_code[]" id="subject_code" class="form-control select2" multiple required>
+                <?php foreach ($subjects as $subject): $eligibility=$checker->check($studentKey,(int)$subject['id'],$context);
+                    $disabled=$context['write_error']!=='' || !$eligibility['eligible'];
+                    $label=$subject['code'].' - '.$subject['title'].' ('.$subject['year_level'].', '.$subject['semester'].')';
+                    if (!$eligibility['eligible']) $label.=' — Blocked: '.$eligibility['message']; ?>
+                    <option value="<?= (int)$subject['id'] ?>" <?= $disabled ? 'disabled' : '' ?> title="<?= $escape($eligibility['message']) ?>"><?= $escape($label) ?></option>
+                <?php endforeach; ?>
+            </select>
+            <?php if (!$subjects): ?><p class="text-muted mt-2">No unassigned subjects are available for this program, year level and semester.</p><?php endif; ?>
         </div>
     </form>
 </div>
 <script>
-    $(function(){
-        /*
-        $('#uni_modal').on('shown.bs.modal',function(){
-            $('#amount').focus();
-            $('#course_id').select2({
-                placeholder:'Please Select Here',
-                width:"100%",
-                dropdownParent:$('#uni_modal')
-            })
-        })
-            */
-        $('#uni_modal #subjects_history-form').submit(function(e){
-            e.preventDefault();
-            var _this = $(this)
-            if(_this[0].checkValidity() == false){
-                _this[0].reportValidity();
-                return false;
-            }
-            $('.pop-msg').remove()
-            var el = $('<div>')
-                el.addClass("pop-msg alert")
-                el.hide()
-            start_loader();
-            $.ajax({
-                url:_base_url_+"classes/Master.php?f=save_subjects_history",
-				data: new FormData($(this)[0]),
-                cache: false,
-                contentType: false,
-                processData: false,
-                method: 'POST',
-                type: 'POST',
-                dataType: 'json',
-				error:err=>{
-					console.log(err)
-					alert_toast("An error occured",'error');
-					end_loader();
-				},
-                success:function(resp){
-                    if(resp.status == 'success'){
-                        location.reload();
-                    }else if(!!resp.msg){
-                        el.addClass("alert-danger")
-                        el.text(resp.msg)
-                        _this.prepend(el)
-                    }else{
-                        el.addClass("alert-danger")
-                        el.text("An error occurred due to unknown reason.")
-                        _this.prepend(el)
-                    }
-                    el.show('slow')
-                    $('html,body,.modal').animate({scrollTop:0},'fast')
-                    end_loader();
-                }
-            })
-        })
-    })
+$(function () {
+    var form=$('#uni_modal #subjects_history-form');
+    $('#uni_modal #submit').prop('disabled',<?= json_encode($context['write_error']!=='') ?>);
+    form.find('#subject_code').select2({placeholder:'Select subjects',width:'100%',dropdownParent:$('#uni_modal')});
+    form.find('#subject-semester').on('change',function () {
+        $('#uni_modal #submit').prop('disabled',true);
+        var params=new URLSearchParams({student_id:<?= json_encode((string)$studentKey) ?>,academic_year:<?= json_encode($context['academic_year']) ?>,semester:this.value});
+        $.get(_base_url_+'admin/students/manage_subject_history.php?'+params.toString())
+            .done(function(html){ $('#uni_modal .modal-body').html(html); $('#uni_modal #submit').prop('disabled',false); })
+            .fail(function(){ $('#uni_modal #submit').prop('disabled',true); alert_toast('Subject options could not be loaded. Reopen Add Subjects.','error'); });
+    });
+    form.on('submit',function (event) {
+        event.preventDefault();
+        if (!this.checkValidity()) { this.reportValidity(); return; }
+        form.find('.pop-msg').remove(); start_loader();
+        $.ajax({url:_base_url_+'classes/Master.php?f=save_subject_for_report',method:'POST',data:new FormData(this),processData:false,contentType:false,dataType:'json'})
+            .done(function (response) {
+                if (response.status==='success') location.reload();
+                else $('<div class="pop-msg alert alert-danger">').text(response.msg || 'Subjects could not be saved.').prependTo(form);
+            }).fail(function(){alert_toast('Subjects could not be saved.','error');}).always(end_loader);
+    });
+});
 </script>

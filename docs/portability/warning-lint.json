@@ -1,0 +1,112 @@
+﻿[
+    {
+        "file":  "AcademicGwa.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in C:\\xampp\\htdocs\\rmis\\classes\\AcademicGwa.php"
+    },
+    {
+        "file":  "Ajax.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in C:\\xampp\\htdocs\\rmis\\classes\\Ajax.php"
+    },
+    {
+        "file":  "DatabaseDump.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in C:\\xampp\\htdocs\\rmis\\classes\\DatabaseDump.php"
+    },
+    {
+        "file":  "DBConnection.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in C:\\xampp\\htdocs\\rmis\\classes\\DBConnection.php"
+    },
+    {
+        "file":  "EnrollmentStatisticsReport.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in C:\\xampp\\htdocs\\rmis\\classes\\EnrollmentStatisticsReport.php"
+    },
+    {
+        "file":  "EnrollmentWorkflow.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in C:\\xampp\\htdocs\\rmis\\classes\\EnrollmentWorkflow.php"
+    },
+    {
+        "file":  "EvaluationFormData.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in C:\\xampp\\htdocs\\rmis\\classes\\EvaluationFormData.php"
+    },
+    {
+        "file":  "FacultyEmailNotifier.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in C:\\xampp\\htdocs\\rmis\\classes\\FacultyEmailNotifier.php"
+    },
+    {
+        "file":  "FacultySubjectStudents.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in C:\\xampp\\htdocs\\rmis\\classes\\FacultySubjectStudents.php"
+    },
+    {
+        "file":  "invalidate_session.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in C:\\xampp\\htdocs\\rmis\\classes\\invalidate_session.php"
+    },
+    {
+        "file":  "Login.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in C:\\xampp\\htdocs\\rmis\\classes\\Login.php"
+    },
+    {
+        "file":  "Master.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in C:\\xampp\\htdocs\\rmis\\classes\\Master.php"
+    },
+    {
+        "file":  "PrerequisiteService.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in C:\\xampp\\htdocs\\rmis\\classes\\PrerequisiteService.php"
+    },
+    {
+        "file":  "StudentAddress.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in C:\\xampp\\htdocs\\rmis\\classes\\StudentAddress.php"
+    },
+    {
+        "file":  "StudentRequirements.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in C:\\xampp\\htdocs\\rmis\\classes\\StudentRequirements.php"
+    },
+    {
+        "file":  "SystemSettings.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in C:\\xampp\\htdocs\\rmis\\classes\\SystemSettings.php"
+    },
+    {
+        "file":  "Users.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in C:\\xampp\\htdocs\\rmis\\classes\\Users.php"
+    },
+    {
+        "file":  "admin/report/enrollment_report.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in admin/report/enrollment_report.php"
+    },
+    {
+        "file":  "admin/students/studentpercourse.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in admin/students/studentpercourse.php"
+    },
+    {
+        "file":  "admin/students/studentperyear.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in admin/students/studentperyear.php"
+    },
+    {
+        "file":  "tests/WarningRegressionTest.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in tests/WarningRegressionTest.php"
+    },
+    {
+        "file":  "tests/EndpointFailureTest.php",
+        "exit_code":  0,
+        "output":  "No syntax errors detected in tests/EndpointFailureTest.php"
+    }
+]

@@ -1,0 +1,1316 @@
+{
+    "database": "sis_db",
+    "generated_at": "2026-10-07T20:11:56+08:00",
+    "read_only": true,
+    "period": {
+        "school_year": "2025-2026",
+        "semester": "First Semester"
+    },
+    "dashboard_regular_type_count": 24,
+    "dashboard_regular_type_students": [
+        {
+            "database_student_id": "270",
+            "student_number": "2024-00001",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "271",
+            "student_number": "2024-00002",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "272",
+            "student_number": "2024-00003",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "273",
+            "student_number": "2024-00004",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "274",
+            "student_number": "2024-00005",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "275",
+            "student_number": "2024-00006",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "276",
+            "student_number": "2024-00007",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "277",
+            "student_number": "2024-00008",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "280",
+            "student_number": "2024-00011",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "281",
+            "student_number": "2024-00012",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "282",
+            "student_number": "2024-00013",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "283",
+            "student_number": "2024-00014",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "284",
+            "student_number": "2024-00015",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "285",
+            "student_number": "2024-00016",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "286",
+            "student_number": "2024-00017",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "287",
+            "student_number": "2024-00018",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "290",
+            "student_number": "2024-00021",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "291",
+            "student_number": "2024-00022",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "292",
+            "student_number": "2024-00023",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "293",
+            "student_number": "2024-00024",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "294",
+            "student_number": "2024-00025",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "295",
+            "student_number": "2024-00026",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "296",
+            "student_number": "2024-00027",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        },
+        {
+            "database_student_id": "297",
+            "student_number": "2024-00028",
+            "master_academic_status": "1",
+            "admission_type": "regular",
+            "request_status": "Approved"
+        }
+    ],
+    "status_columns": [
+        {
+            "TABLE_NAME": "academic_history",
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "int(10)"
+        },
+        {
+            "TABLE_NAME": "add_drop_requests",
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "enum('Pending','Approved','Rejected')"
+        },
+        {
+            "TABLE_NAME": "announcements",
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "tinyint(1)"
+        },
+        {
+            "TABLE_NAME": "course_list",
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "tinyint(1)"
+        },
+        {
+            "TABLE_NAME": "department_list",
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "tinyint(1)"
+        },
+        {
+            "TABLE_NAME": "employee_list",
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "tinyint(1)"
+        },
+        {
+            "TABLE_NAME": "enrollment_requests",
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "enum('Draft','Submitted','Under Review','Pending Review','Pending Evaluation','Evaluation in Progress','Evaluated','Forwarded to Enrollment Coordinator','Pending Approval','Returned to Evaluator','Approved','Rejected')"
+        },
+        {
+            "TABLE_NAME": "enrollment_requests",
+            "COLUMN_NAME": "student_type",
+            "COLUMN_TYPE": "enum('regular','transferee')"
+        },
+        {
+            "TABLE_NAME": "grade_submission_deadlines",
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "enum('Upcoming','Open','Closed')"
+        },
+        {
+            "TABLE_NAME": "position_list",
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "tinyint(1)"
+        },
+        {
+            "TABLE_NAME": "requirement_types",
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "tinyint(1)"
+        },
+        {
+            "TABLE_NAME": "student_list",
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "int(10)"
+        },
+        {
+            "TABLE_NAME": "student_list",
+            "COLUMN_NAME": "student_type",
+            "COLUMN_TYPE": "enum('regular','transferee')"
+        },
+        {
+            "TABLE_NAME": "student_registrations",
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "enum('Pending Review','Under Review','Approved','Rejected','Returned for Correction')"
+        },
+        {
+            "TABLE_NAME": "student_requirements",
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "enum('Not Submitted','Submitted','Under Review','Verified','Rejected','Needs Resubmission','Not Applicable')"
+        },
+        {
+            "TABLE_NAME": "subject_list",
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "int(10)"
+        },
+        {
+            "TABLE_NAME": "sub_course",
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "tinyint(10)"
+        },
+        {
+            "TABLE_NAME": "users",
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "int(1)"
+        },
+        {
+            "TABLE_NAME": "user_actions",
+            "COLUMN_NAME": "status",
+            "COLUMN_TYPE": "varchar(50)"
+        }
+    ],
+    "master_counts": [
+        {
+            "status": "1",
+            "students": "24"
+        },
+        {
+            "status": "4",
+            "students": "7"
+        }
+    ],
+    "batch_counts": {
+        "2024-2025": {
+            "Irregular": 24,
+            "Transferred-in": 6
+        },
+        "2025-2026": {
+            "Irregular": 23,
+            "Regular": 1,
+            "Not recorded": 1,
+            "Transferred-in": 6
+        }
+    },
+    "samples": [
+        {
+            "master": {
+                "id": "270",
+                "student_id": "2024-00001",
+                "firstname": "Mark John",
+                "lastname": "Santos",
+                "course": "Bachelor of Science in Computer Science",
+                "year": "2nd Year",
+                "status": "1",
+                "student_type": "regular"
+            },
+            "master_label": "Regular",
+            "history": [
+                {
+                    "id": "329",
+                    "student_id": "270",
+                    "course": "Bachelor of Science in Computer Science",
+                    "year": "1st Year",
+                    "school_year": "2024-2025",
+                    "semester": "First Semester",
+                    "status": "2",
+                    "end_status": "1",
+                    "date_created": "2024-07-15 09:00:00",
+                    "date_updated": null,
+                    "academic_status_label": "Irregular"
+                },
+                {
+                    "id": "330",
+                    "student_id": "270",
+                    "course": "Bachelor of Science in Computer Science",
+                    "year": "2nd Year",
+                    "school_year": "2025-2026",
+                    "semester": "First Semester",
+                    "status": "2",
+                    "end_status": "0",
+                    "date_created": "2025-07-15 09:00:00",
+                    "date_updated": null,
+                    "academic_status_label": "Irregular"
+                }
+            ],
+            "requests": [
+                {
+                    "id": "513",
+                    "student_id": "270",
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "514",
+                    "student_id": "270",
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "515",
+                    "student_id": "270",
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "516",
+                    "student_id": "270",
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                }
+            ],
+            "subjects": [
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "year_level": "1st Year",
+                    "subjects": "10"
+                },
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "year_level": "1st Year",
+                    "subjects": "9"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "year_level": "2nd Year",
+                    "subjects": "7"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "year_level": "2nd Year",
+                    "subjects": "7"
+                }
+            ],
+            "grades": [
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "10"
+                },
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "9"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "7"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "7"
+                }
+            ],
+            "progression": [
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "from_year_level": "1st Year",
+                    "to_year_level": "2nd Year",
+                    "eligibility": "eligible",
+                    "processed": "1"
+                }
+            ]
+        },
+        {
+            "master": {
+                "id": "271",
+                "student_id": "2024-00002",
+                "firstname": "Angela Marie",
+                "lastname": "Reyes",
+                "course": "Bachelor of Science in Computer Science",
+                "year": "2nd Year",
+                "status": "1",
+                "student_type": "regular"
+            },
+            "master_label": "Regular",
+            "history": [
+                {
+                    "id": "331",
+                    "student_id": "271",
+                    "course": "Bachelor of Science in Computer Science",
+                    "year": "1st Year",
+                    "school_year": "2024-2025",
+                    "semester": "First Semester",
+                    "status": "2",
+                    "end_status": "1",
+                    "date_created": "2024-07-15 09:00:00",
+                    "date_updated": null,
+                    "academic_status_label": "Irregular"
+                },
+                {
+                    "id": "332",
+                    "student_id": "271",
+                    "course": "Bachelor of Science in Computer Science",
+                    "year": "2nd Year",
+                    "school_year": "2025-2026",
+                    "semester": "First Semester",
+                    "status": "2",
+                    "end_status": "0",
+                    "date_created": "2025-07-15 09:00:00",
+                    "date_updated": null,
+                    "academic_status_label": "Irregular"
+                }
+            ],
+            "requests": [
+                {
+                    "id": "517",
+                    "student_id": "271",
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "518",
+                    "student_id": "271",
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "519",
+                    "student_id": "271",
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "520",
+                    "student_id": "271",
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                }
+            ],
+            "subjects": [
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "year_level": "1st Year",
+                    "subjects": "10"
+                },
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "year_level": "1st Year",
+                    "subjects": "9"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "year_level": "2nd Year",
+                    "subjects": "7"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "year_level": "2nd Year",
+                    "subjects": "7"
+                }
+            ],
+            "grades": [
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "10"
+                },
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "9"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "7"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "7"
+                }
+            ],
+            "progression": [
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "from_year_level": "1st Year",
+                    "to_year_level": "2nd Year",
+                    "eligibility": "eligible",
+                    "processed": "1"
+                }
+            ]
+        },
+        {
+            "master": {
+                "id": "272",
+                "student_id": "2024-00003",
+                "firstname": "Joshua Miguel",
+                "lastname": "Cruz",
+                "course": "Bachelor of Science in Computer Science",
+                "year": "2nd Year",
+                "status": "1",
+                "student_type": "regular"
+            },
+            "master_label": "Regular",
+            "history": [
+                {
+                    "id": "333",
+                    "student_id": "272",
+                    "course": "Bachelor of Science in Computer Science",
+                    "year": "1st Year",
+                    "school_year": "2024-2025",
+                    "semester": "First Semester",
+                    "status": "2",
+                    "end_status": "1",
+                    "date_created": "2024-07-15 09:00:00",
+                    "date_updated": null,
+                    "academic_status_label": "Irregular"
+                },
+                {
+                    "id": "334",
+                    "student_id": "272",
+                    "course": "Bachelor of Science in Computer Science",
+                    "year": "2nd Year",
+                    "school_year": "2025-2026",
+                    "semester": "First Semester",
+                    "status": "2",
+                    "end_status": "0",
+                    "date_created": "2025-07-15 09:00:00",
+                    "date_updated": null,
+                    "academic_status_label": "Irregular"
+                }
+            ],
+            "requests": [
+                {
+                    "id": "521",
+                    "student_id": "272",
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "522",
+                    "student_id": "272",
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "523",
+                    "student_id": "272",
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "524",
+                    "student_id": "272",
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                }
+            ],
+            "subjects": [
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "year_level": "1st Year",
+                    "subjects": "10"
+                },
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "year_level": "1st Year",
+                    "subjects": "9"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "year_level": "2nd Year",
+                    "subjects": "7"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "year_level": "2nd Year",
+                    "subjects": "7"
+                }
+            ],
+            "grades": [
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "10"
+                },
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "9"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "7"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "7"
+                }
+            ],
+            "progression": [
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "from_year_level": "1st Year",
+                    "to_year_level": "2nd Year",
+                    "eligibility": "eligible",
+                    "processed": "1"
+                }
+            ]
+        },
+        {
+            "master": {
+                "id": "273",
+                "student_id": "2024-00004",
+                "firstname": "Nicole Anne",
+                "lastname": "Garcia",
+                "course": "Bachelor of Science in Computer Science",
+                "year": "2nd Year",
+                "status": "1",
+                "student_type": "regular"
+            },
+            "master_label": "Regular",
+            "history": [
+                {
+                    "id": "335",
+                    "student_id": "273",
+                    "course": "Bachelor of Science in Computer Science",
+                    "year": "1st Year",
+                    "school_year": "2024-2025",
+                    "semester": "First Semester",
+                    "status": "2",
+                    "end_status": "1",
+                    "date_created": "2024-07-15 09:00:00",
+                    "date_updated": null,
+                    "academic_status_label": "Irregular"
+                },
+                {
+                    "id": "336",
+                    "student_id": "273",
+                    "course": "Bachelor of Science in Computer Science",
+                    "year": "2nd Year",
+                    "school_year": "2025-2026",
+                    "semester": "First Semester",
+                    "status": "2",
+                    "end_status": "0",
+                    "date_created": "2025-07-15 09:00:00",
+                    "date_updated": null,
+                    "academic_status_label": "Irregular"
+                }
+            ],
+            "requests": [
+                {
+                    "id": "525",
+                    "student_id": "273",
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "526",
+                    "student_id": "273",
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "527",
+                    "student_id": "273",
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "528",
+                    "student_id": "273",
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                }
+            ],
+            "subjects": [
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "year_level": "1st Year",
+                    "subjects": "10"
+                },
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "year_level": "1st Year",
+                    "subjects": "9"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "year_level": "2nd Year",
+                    "subjects": "7"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "year_level": "2nd Year",
+                    "subjects": "7"
+                }
+            ],
+            "grades": [
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "10"
+                },
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "9"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "7"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "7"
+                }
+            ],
+            "progression": [
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "from_year_level": "1st Year",
+                    "to_year_level": "2nd Year",
+                    "eligibility": "eligible",
+                    "processed": "1"
+                }
+            ]
+        },
+        {
+            "master": {
+                "id": "276",
+                "student_id": "2024-00007",
+                "firstname": "Kevin Daniel",
+                "lastname": "Aquino",
+                "course": "Bachelor of Science in Computer Science",
+                "year": "2nd Year",
+                "status": "1",
+                "student_type": "regular"
+            },
+            "master_label": "Regular",
+            "history": [
+                {
+                    "id": "341",
+                    "student_id": "276",
+                    "course": "Bachelor of Science in Computer Science",
+                    "year": "1st Year",
+                    "school_year": "2024-2025",
+                    "semester": "First Semester",
+                    "status": "2",
+                    "end_status": "1",
+                    "date_created": "2024-07-15 09:00:00",
+                    "date_updated": null,
+                    "academic_status_label": "Irregular"
+                },
+                {
+                    "id": "342",
+                    "student_id": "276",
+                    "course": "Bachelor of Science in Computer Science",
+                    "year": "2nd Year",
+                    "school_year": "2025-2026",
+                    "semester": "First Semester",
+                    "status": "1",
+                    "end_status": "0",
+                    "date_created": "2025-07-15 09:00:00",
+                    "date_updated": "2026-10-07 19:59:39",
+                    "academic_status_label": "Regular"
+                }
+            ],
+            "requests": [
+                {
+                    "id": "537",
+                    "student_id": "276",
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "538",
+                    "student_id": "276",
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "539",
+                    "student_id": "276",
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "540",
+                    "student_id": "276",
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "request_status": "Approved",
+                    "admission_type": "regular",
+                    "remarks": "Mock enrollment"
+                }
+            ],
+            "subjects": [
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "year_level": "1st Year",
+                    "subjects": "10"
+                },
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "year_level": "1st Year",
+                    "subjects": "9"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "year_level": "2nd Year",
+                    "subjects": "7"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "year_level": "2nd Year",
+                    "subjects": "7"
+                }
+            ],
+            "grades": [
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "10"
+                },
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "9"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "7"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "7"
+                }
+            ],
+            "progression": [
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "from_year_level": "1st Year",
+                    "to_year_level": "2nd Year",
+                    "eligibility": "eligible",
+                    "processed": "1"
+                }
+            ]
+        },
+        {
+            "master": {
+                "id": "278",
+                "student_id": "2024-00009",
+                "firstname": "Rafael Luis",
+                "lastname": "Torres",
+                "course": "Bachelor of Science in Computer Science",
+                "year": "2nd Year",
+                "status": "4",
+                "student_type": "transferee"
+            },
+            "master_label": "Transferred-in",
+            "history": [
+                {
+                    "id": "345",
+                    "student_id": "278",
+                    "course": "Bachelor of Science in Computer Science",
+                    "year": "1st Year",
+                    "school_year": "2024-2025",
+                    "semester": "First Semester",
+                    "status": "4",
+                    "end_status": "1",
+                    "date_created": "2024-07-15 09:00:00",
+                    "date_updated": null,
+                    "academic_status_label": "Transferred-in"
+                },
+                {
+                    "id": "346",
+                    "student_id": "278",
+                    "course": "Bachelor of Science in Computer Science",
+                    "year": "2nd Year",
+                    "school_year": "2025-2026",
+                    "semester": "First Semester",
+                    "status": "4",
+                    "end_status": "0",
+                    "date_created": "2025-07-15 09:00:00",
+                    "date_updated": null,
+                    "academic_status_label": "Transferred-in"
+                }
+            ],
+            "requests": [
+                {
+                    "id": "545",
+                    "student_id": "278",
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "request_status": "Approved",
+                    "admission_type": "transferee",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "546",
+                    "student_id": "278",
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "request_status": "Approved",
+                    "admission_type": "transferee",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "547",
+                    "student_id": "278",
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "request_status": "Approved",
+                    "admission_type": "transferee",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "548",
+                    "student_id": "278",
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "request_status": "Approved",
+                    "admission_type": "transferee",
+                    "remarks": "Mock enrollment"
+                }
+            ],
+            "subjects": [
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "year_level": "1st Year",
+                    "subjects": "10"
+                },
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "year_level": "1st Year",
+                    "subjects": "9"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "year_level": "2nd Year",
+                    "subjects": "7"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "year_level": "2nd Year",
+                    "subjects": "7"
+                }
+            ],
+            "grades": [
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "10"
+                },
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "9"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "7"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "7"
+                }
+            ],
+            "progression": [
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "from_year_level": "1st Year",
+                    "to_year_level": "2nd Year",
+                    "eligibility": "eligible",
+                    "processed": "1"
+                }
+            ]
+        },
+        {
+            "master": {
+                "id": "279",
+                "student_id": "2024-00010",
+                "firstname": "Alyssa Camille",
+                "lastname": "Lopez",
+                "course": "Bachelor of Science in Computer Science",
+                "year": "2nd Year",
+                "status": "4",
+                "student_type": "transferee"
+            },
+            "master_label": "Transferred-in",
+            "history": [
+                {
+                    "id": "347",
+                    "student_id": "279",
+                    "course": "Bachelor of Science in Computer Science",
+                    "year": "1st Year",
+                    "school_year": "2024-2025",
+                    "semester": "First Semester",
+                    "status": "4",
+                    "end_status": "1",
+                    "date_created": "2024-07-15 09:00:00",
+                    "date_updated": null,
+                    "academic_status_label": "Transferred-in"
+                },
+                {
+                    "id": "348",
+                    "student_id": "279",
+                    "course": "Bachelor of Science in Computer Science",
+                    "year": "2nd Year",
+                    "school_year": "2025-2026",
+                    "semester": "First Semester",
+                    "status": "4",
+                    "end_status": "0",
+                    "date_created": "2025-07-15 09:00:00",
+                    "date_updated": null,
+                    "academic_status_label": "Transferred-in"
+                }
+            ],
+            "requests": [
+                {
+                    "id": "549",
+                    "student_id": "279",
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "request_status": "Approved",
+                    "admission_type": "transferee",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "550",
+                    "student_id": "279",
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "request_status": "Approved",
+                    "admission_type": "transferee",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "551",
+                    "student_id": "279",
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "request_status": "Approved",
+                    "admission_type": "transferee",
+                    "remarks": "Mock enrollment"
+                },
+                {
+                    "id": "552",
+                    "student_id": "279",
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "request_status": "Approved",
+                    "admission_type": "transferee",
+                    "remarks": "Mock enrollment"
+                }
+            ],
+            "subjects": [
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "year_level": "1st Year",
+                    "subjects": "10"
+                },
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "year_level": "1st Year",
+                    "subjects": "9"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "year_level": "2nd Year",
+                    "subjects": "7"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "year_level": "2nd Year",
+                    "subjects": "7"
+                }
+            ],
+            "grades": [
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "First Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "10"
+                },
+                {
+                    "academic_year": "2024-2025",
+                    "semester": "Second Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "9"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "7"
+                },
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "Second Semester",
+                    "verification_status": "approved",
+                    "final_approval_status": "approved",
+                    "grades": "7"
+                }
+            ],
+            "progression": [
+                {
+                    "academic_year": "2025-2026",
+                    "semester": "First Semester",
+                    "from_year_level": "1st Year",
+                    "to_year_level": "2nd Year",
+                    "eligibility": "eligible",
+                    "processed": "1"
+                }
+            ]
+        }
+    ]
+}

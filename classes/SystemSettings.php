@@ -1,8 +1,8 @@
 <?php
-if(!class_exists('DBConnection')){
-	require_once('../config.php');
-	require_once('DBConnection.php');
-}
+// Also serves a direct AJAX endpoint: load its dependencies without recursing
+// through config.php before the SystemSettings class has been declared.
+require_once __DIR__ . '/DBConnection.php';
+if (session_status() === PHP_SESSION_NONE) session_start();
 class SystemSettings extends DBConnection{
 	public function __construct(){
 		parent::__construct();
@@ -29,19 +29,37 @@ class SystemSettings extends DBConnection{
 		return true;
 	}
 	function update_settings_info(){
+		if (($error = $this->request_error(array(), array('content'))) !== null) {
+			error_log('System settings rejected: '.$error);
+			return false;
+		}
+		foreach (array('img', 'cover') as $field) {
+			if (($error = $this->upload_error($field, true)) !== null) {
+				error_log('System settings rejected: '.$error);
+				return false;
+			}
+		}
+		foreach ($_POST['content'] ?? array() as $name => $value) {
+			if (!is_string($name) || !preg_match('/\A[a-zA-Z0-9_-]+\z/', $name)) throw new InvalidArgumentException('Invalid content filename.');
+			$path = base_app.$name.'.html';
+			if ((file_exists($path) && !is_writable($path)) || (!file_exists($path) && !is_writable(base_app))) throw new RuntimeException('Content destination is not writable.');
+		}
 		$data = "";
 		foreach ($_POST as $key => $value) {
-			if(!in_array($key,array("content")))
+			if ($key === 'content') continue;
+			$meta_field = $this->conn->real_escape_string((string)$key);
 			if(isset($_SESSION['system_info'][$key])){
 				$value = str_replace("'", "&apos;", $value);
-				$qry = $this->conn->query("UPDATE system_info set meta_value = '{$value}' where meta_field = '{$key}' ");
+				$value = $this->conn->real_escape_string($value);
+				$qry = $this->conn->query("UPDATE system_info set meta_value = '{$value}' where meta_field = '{$meta_field}' ");
 			}else{
-				$qry = $this->conn->query("INSERT into system_info set meta_value = '{$value}', meta_field = '{$key}' ");
+				$value = $this->conn->real_escape_string((string)$value);
+				$qry = $this->conn->query("INSERT into system_info set meta_value = '{$value}', meta_field = '{$meta_field}' ");
 			}
 		}
 		if(isset($_POST['content']))
 		foreach($_POST['content'] as $k => $v){
-			file_put_contents("../{$k}.html",$v);
+			if (file_put_contents(base_app.$k.'.html', $v) === false) throw new RuntimeException('Unable to save settings content.');
 
 		}
 		$resp['msg'] = "System Info Successfully Updated.";
@@ -59,20 +77,25 @@ class SystemSettings extends DBConnection{
 				$new_height = 200; 
 				$new_width = 200; 
 		
-				list($width, $height) = getimagesize($upload);
-				$t_image = imagecreatetruecolor($new_width, $new_height);
-				imagealphablending( $t_image, false );
-				imagesavealpha( $t_image, true );
-				$gdImg = ($type == 'image/png')? imagecreatefrompng($upload) : imagecreatefromjpeg($upload);
-				imagecopyresampled($t_image, $gdImg, 0, 0, 0, 0, $new_width, $new_height, $width, $height);
-				if($gdImg){
+				$img_size = getimagesize($upload);
+				if($img_size === false){
+					$resp['msg'].=" But Image failed to upload due to invalid image file.";
+				}else{
+					list($width, $height) = $img_size;
+					$t_image = imagecreatetruecolor($new_width, $new_height);
+					imagealphablending( $t_image, false );
+					imagesavealpha( $t_image, true );
+					$gdImg = ($type == 'image/png')? imagecreatefrompng($upload) : imagecreatefromjpeg($upload);
+					if($gdImg){
+						imagecopyresampled($t_image, $gdImg, 0, 0, 0, 0, $new_width, $new_height, $width, $height);
 						if(is_file($dir_path))
 						unlink($dir_path);
 						$uploaded_img = imagepng($t_image,$dir_path);
 						imagedestroy($gdImg);
 						imagedestroy($t_image);
-				}else{
-				$resp['msg'].=" But Image failed to upload due to unkown reason.";
+					}else{
+					$resp['msg'].=" But Image failed to upload due to unkown reason.";
+					}
 				}
 			}
 			if(isset($uploaded_img) && $uploaded_img == true){
@@ -97,18 +120,23 @@ class SystemSettings extends DBConnection{
 				$new_height = 720; 
 				$new_width = 1280; 
 		
-				list($width, $height) = getimagesize($upload);
-				$t_image = imagecreatetruecolor($new_width, $new_height);
-				$gdImg = ($type == 'image/png')? imagecreatefrompng($upload) : imagecreatefromjpeg($upload);
-				imagecopyresampled($t_image, $gdImg, 0, 0, 0, 0, $new_width, $new_height, $width, $height);
-				if($gdImg){
+				$img_size = getimagesize($upload);
+				if($img_size === false){
+					$resp['msg'].=" But Image failed to upload due to invalid image file.";
+				}else{
+					list($width, $height) = $img_size;
+					$t_image = imagecreatetruecolor($new_width, $new_height);
+					$gdImg = ($type == 'image/png')? imagecreatefrompng($upload) : imagecreatefromjpeg($upload);
+					if($gdImg){
+						imagecopyresampled($t_image, $gdImg, 0, 0, 0, 0, $new_width, $new_height, $width, $height);
 						if(is_file($dir_path))
 						unlink($dir_path);
 						$uploaded_img = imagepng($t_image,$dir_path);
 						imagedestroy($gdImg);
 						imagedestroy($t_image);
-				}else{
-				$resp['msg'].=" But Image failed to upload due to unkown reason.";
+					}else{
+					$resp['msg'].=" But Image failed to upload due to unkown reason.";
+					}
 				}
 			}
 			if(isset($uploaded_img) && $uploaded_img == true){
@@ -130,7 +158,7 @@ class SystemSettings extends DBConnection{
 		}
 	}
 	function set_userdata($field='',$value=''){
-		if(!empty($field) && !empty($value)){
+		if($field !== ''){
 			$_SESSION['userdata'][$field]= $value;
 		}
 	}
@@ -158,9 +186,9 @@ class SystemSettings extends DBConnection{
 		}
 	}
 	function flashdata($flash = ''){
-		if(!empty($flash)){
+		if(!empty($flash) && isset($_SESSION['flashdata'][$flash])){
 			$_tmp = $_SESSION['flashdata'][$flash];
-			unset($_SESSION['flashdata']);
+			unset($_SESSION['flashdata'][$flash]);
 			return $_tmp;
 		}else{
 			return false;
@@ -188,17 +216,26 @@ class SystemSettings extends DBConnection{
 			$_SESSION['system_info'][$field] = $value;
 		}
 	}
+	function notify_user($user_id, $title, $message, $type='system', $reference_id=null){
+		$user_id = intval($user_id);
+		$title = $this->conn->real_escape_string($title);
+		$message = $this->conn->real_escape_string($message);
+		$type = $this->conn->real_escape_string($type);
+		$ref = $reference_id !== null ? intval($reference_id) : 'NULL';
+		$this->conn->query("INSERT INTO `user_notifications` SET user_id = '{$user_id}', title = '{$title}', message = '{$message}', type = '{$type}', reference_id = {$ref}, date_created = NOW()");
+	}
 }
 $_settings = new SystemSettings();
 $_settings->load_system_info();
-$action = !isset($_GET['f']) ? 'none' : strtolower($_GET['f']);
-$sysset = new SystemSettings();
+if (realpath($_SERVER['SCRIPT_FILENAME'] ?? '') === __FILE__) {
+$action = isset($_GET['f']) && is_string($_GET['f']) ? strtolower($_GET['f']) : 'none';
 switch ($action) {
 	case 'update_settings':
-		echo $sysset->update_settings_info();
+		echo $_settings->update_settings_info();
 		break;
 	default:
 		// echo $sysset->index();
 		break;
+}
 }
 ?>

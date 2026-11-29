@@ -1,0 +1,125 @@
+{
+    "generated_at": "2026-10-07T20:39:52+08:00",
+    "read_only": true,
+    "period": {
+        "school_year": "2026-2027",
+        "semester": "First Semester"
+    },
+    "previous_request_only_total": 0,
+    "academic_history_members": "31",
+    "counted_database_student_ids": [
+        291,
+        276,
+        277,
+        283,
+        272,
+        296,
+        295,
+        310,
+        298,
+        285,
+        286,
+        275,
+        273,
+        280,
+        279,
+        297,
+        282,
+        293,
+        288,
+        290,
+        274,
+        271,
+        281,
+        292,
+        294,
+        270,
+        287,
+        299,
+        278,
+        289,
+        284
+    ],
+    "corrected_statistics": {
+        "total": 31,
+        "male": 16,
+        "female": 15,
+        "regular": 24,
+        "transferee": 7,
+        "pending": 0,
+        "rejected": 0,
+        "approved_semester": 0,
+        "courseRows": [
+            {
+                "label": "Bachelor of Science in Computer Science",
+                "total": 11
+            },
+            {
+                "label": "Bachelor of Science in Criminology",
+                "total": 10
+            },
+            {
+                "label": "Bachelor of Science in Hospitality Management",
+                "total": 10
+            }
+        ],
+        "yearRows": [
+            {
+                "label": "2nd Year",
+                "total": 1
+            },
+            {
+                "label": "3rd Year",
+                "total": 30
+            }
+        ],
+        "typeRows": [
+            {
+                "label": "regular",
+                "total": 24
+            },
+            {
+                "label": "transferee",
+                "total": 7
+            }
+        ],
+        "statusRows": [
+            {
+                "label": "Approved / Enrolled",
+                "total": 31
+            }
+        ],
+        "groupRows": [
+            {
+                "label": "BSCrim 3",
+                "total": 10
+            },
+            {
+                "label": "BSCS 2",
+                "total": 1
+            },
+            {
+                "label": "BSCS 3",
+                "total": 10
+            },
+            {
+                "label": "BSHM 3",
+                "total": 10
+            }
+        ],
+        "trendRows": [
+            {
+                "label": "Oct 2026",
+                "period": "2026-10",
+                "total": 31
+            }
+        ],
+        "provinceCounts": {
+            "Ilocos Norte": 5,
+            "Ilocos Sur": 5,
+            "La Union": 11,
+            "Pangasinan": 10
+        },
+        "provinceUnclassified": 0
+    }
+}

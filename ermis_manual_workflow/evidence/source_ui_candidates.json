@@ -1,0 +1,1623 @@
+[
+  {
+    "file": "admin/activity_logs/index.php",
+    "sha256": "9377e74af601eace1a4498a5695127e87f7576b7d02a425d0fe1418a639bb484",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P43"
+    ]
+  },
+  {
+    "file": "admin/announcements/index.php",
+    "sha256": "ca79d04baf220e0f83ab8d0ca3527de9cb5829e61a39101f71e4751af50fcba5",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P38"
+    ]
+  },
+  {
+    "file": "admin/announcements/manage_announcement.php",
+    "sha256": "0c6526884271f90c1fe81bf5807455da433bbf9e0aad4bbce6263a8a9fb32866",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P38"
+    ]
+  },
+  {
+    "file": "admin/announcements/view.php",
+    "sha256": "1e78d794a2730aa6c63abd6ba46168f13334e5e822f455b964a6321b808c0c0b",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P39"
+    ]
+  },
+  {
+    "file": "admin/announcements/view_announcement.php",
+    "sha256": "b95b05c832c8a09959d7ec006a514630d0d63fe4ce9112cb6a9c589437fc6343",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P39"
+    ]
+  },
+  {
+    "file": "admin/classroom/index.php",
+    "sha256": "26bd948d2c902c93398bb874527ab51c2d0ec010b35a48104e16ba8efd1ffccd",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/classroom/manage_classroom.php",
+    "sha256": "26bd948d2c902c93398bb874527ab51c2d0ec010b35a48104e16ba8efd1ffccd",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/classroom/new_manage_classroom.php",
+    "sha256": "26bd948d2c902c93398bb874527ab51c2d0ec010b35a48104e16ba8efd1ffccd",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/classroom/view_classroom.php",
+    "sha256": "26bd948d2c902c93398bb874527ab51c2d0ec010b35a48104e16ba8efd1ffccd",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/courses/index.php",
+    "sha256": "e094a345699b12987b7c831af75d6cc4726360b1c7ec4badb9d49248585a5daf",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P04"
+    ]
+  },
+  {
+    "file": "admin/courses/manage_course.php",
+    "sha256": "81047b750397768ae5232b6d8fcd34a8b14a7549bcc8393daad31b37e1bca459",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P04"
+    ]
+  },
+  {
+    "file": "admin/courses/view_course.php",
+    "sha256": "3c09faacd2487f69a83007d48f4d8c8c89776c2b83992b065731b4d5713a851a",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": []
+  },
+  {
+    "file": "admin/deadline/index.php",
+    "sha256": "42e4a88709c2d9e0c45cec050ee02d60d273ca379ed28dc22d9a49ec77da1fb4",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P36"
+    ]
+  },
+  {
+    "file": "admin/deadline/manage_deadline.php",
+    "sha256": "05d33994759863f61ef2b8235ae9a3f6dd0b74e7be99d88efd1243ff14cf10b7",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P36"
+    ]
+  },
+  {
+    "file": "admin/departments/index.php",
+    "sha256": "cfc13d1e6341bca6c4f48ef0f58a8b57b6ed8f297f11b2001b345a516e1471ec",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/departments/manage_department.php",
+    "sha256": "c5ed4b64fedeccf49cf842c42defd24f40cd09e40e1880334559a009874b391b",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/departments/view_department.php",
+    "sha256": "1ca8270a1659f32ed1a1bbfd13123eeb4259a8d7c0a2e315fbaa9076e60f055b",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/enrollment/export_statistics.php",
+    "sha256": "2c0bf1e47eb45e7d727ecc2e5b7461e67dfd56100cce2986727c135e87f43a33",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P52"
+    ]
+  },
+  {
+    "file": "admin/enrollment/index.php",
+    "sha256": "8fcedfbb8c6fc9da9e60ff26a242c4c94385c9ab143fafad9d2dd284b25de9dc",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P12"
+    ]
+  },
+  {
+    "file": "admin/enrollment/report_statistics.php",
+    "sha256": "3aea858f28017d79266e758ce91ba60b4ca5f5188c664457f6de44a55251bd1e",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P52"
+    ]
+  },
+  {
+    "file": "admin/enrollment/review.php",
+    "sha256": "38f0dd5ac904497189138ed233216992de77e06c51d5e11c172615c5b10ec8d7",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P12",
+      "P13",
+      "P14",
+      "P16",
+      "P17"
+    ]
+  },
+  {
+    "file": "admin/enrollment/statistics.php",
+    "sha256": "2a93913cf1b011b7c69e1b08c5b0c8b738ee33bb2032032a02df67de9ab6211a",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P51"
+    ]
+  },
+  {
+    "file": "admin/enrollment/statistics_context.php",
+    "sha256": "af16a000521405ec8cddf1e9209143a5fae3a332e91ae9145bdb33e5396b47e9",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/enrollment/statistics_filters.php",
+    "sha256": "8a8ebe3695b884dedaa34da4be909483f6cbf8264ba291169173ce0b8dded08a",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P52"
+    ]
+  },
+  {
+    "file": "admin/enrollment/statistics_workbook.php",
+    "sha256": "db64bf3a61f44edc50082f71cb0bf9df5edb8cff9b7073805131886f6dd1c6fb",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/enrollment/tally.php",
+    "sha256": "57f597e77a83d050806b2edde7f03b14c0ac7f9044f8e49140335d99e1f9f747",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P53"
+    ]
+  },
+  {
+    "file": "admin/evaluate/enrollment.php",
+    "sha256": "7dff29fa7bdd24e3820542605b47273237c4b29a9cd6c7819b85481febdd2ef4",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P15"
+    ]
+  },
+  {
+    "file": "admin/evaluate/enrollment_review.php",
+    "sha256": "24649d60067499f7da0bb324fe215d3869259a0a1d74d73625210eaef6f918d8",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P15"
+    ]
+  },
+  {
+    "file": "admin/evaluate/eval_history.php",
+    "sha256": "d464350e58a75a6d93650def55b569d844d4e722d40123e65549dc7290dd685c",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P25",
+      "P28"
+    ]
+  },
+  {
+    "file": "admin/evaluate/eval_student.php",
+    "sha256": "f60edd357528eb3d2ac24b3ec37e17e0da1456186688f2aba65d072df6b29df5",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P25"
+    ]
+  },
+  {
+    "file": "admin/evaluate/eval_student_new.php",
+    "sha256": "c36cc1d4ace0ea8bb59084e45be0b883100880aa5d388142ba210cabd6fb11bf",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P25"
+    ]
+  },
+  {
+    "file": "admin/evaluate/export.php",
+    "sha256": "6f6701ecd321d7751de89994abaa33fe9e1887276946fa013ab0e89f396d026f",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/evaluate/index.php",
+    "sha256": "c01128c62addfaef29e0e283c2ae73f6b95f1fec9b79ecfcae368a34b349dc1d",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/evaluate/manage_eval.php",
+    "sha256": "a8860e41e1a42d0d5d7b424a2b55c2f4bf0dd48fe8d167f0a828db7f3656ca07",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P26"
+    ]
+  },
+  {
+    "file": "admin/evaluate/manage_record.php",
+    "sha256": "5420f3a1289ebb0f78afcfdbd3dc97db0ef2f68aea596308244c5c2fb9599417",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P28"
+    ]
+  },
+  {
+    "file": "admin/evaluate/student_credentials.php",
+    "sha256": "5be1c11a45eee8f3b5186317f840843ee208eb13d15af80427f4ebaaa441e0ba",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/evaluate/transferee_grades.php",
+    "sha256": "54504ed87ad590998d371f138d2d0f36da70f2c90e3477a0cbc6849de029c178",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P27"
+    ]
+  },
+  {
+    "file": "admin/evaluate/view_credited.php",
+    "sha256": "69c9550415f966e128dfd125cf4b6c501baa04cb8459cb28ef3efd86f432e9e6",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": []
+  },
+  {
+    "file": "admin/evaluate/view_record.php",
+    "sha256": "9f1cb8755bb07c42991ee1b3b4de5fb75e9645c0693acdd477297d8732f8bf16",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P28"
+    ]
+  },
+  {
+    "file": "admin/evaluation_history/manage_credited_unit.php",
+    "sha256": "5bc2267bcfdbd7700bc3600fbd8388144b460cb7a993d97fd33880577c857b02",
+    "classification": "BROKEN",
+    "reason": "Current maintenance controls reference missing dispatcher actions / incomplete form wiring; existing viewing/printing is documented separately.",
+    "procedures": [
+      "P28"
+    ]
+  },
+  {
+    "file": "admin/evaluation_history/manage_evaluation_history.php",
+    "sha256": "97177cd01155765f998cc081160e66114efdb42c5e6cec2c2742e44a8f6035f5",
+    "classification": "BROKEN",
+    "reason": "Current maintenance controls reference missing dispatcher actions / incomplete form wiring; existing viewing/printing is documented separately.",
+    "procedures": [
+      "P28"
+    ]
+  },
+  {
+    "file": "admin/evaluation_history/manage_transfer_history.php",
+    "sha256": "7da1bf67770cb9a418d4b6f7904c5193bc6dfc077bf1a2330d12372237c8d37c",
+    "classification": "BROKEN",
+    "reason": "Current maintenance controls reference missing dispatcher actions / incomplete form wiring; existing viewing/printing is documented separately.",
+    "procedures": [
+      "P28"
+    ]
+  },
+  {
+    "file": "admin/faculty/index.php",
+    "sha256": "aeee6b4e84491bc6194c815100ab956cfc5e1319f34f4e071380f770bc78685b",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P29",
+      "P30"
+    ]
+  },
+  {
+    "file": "admin/faculty/manage_students.php",
+    "sha256": "d929e5ce8e528c5440204b6082b8e836b70d6fdfee7ac3b028ab1ddc6f5b955b",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P31"
+    ]
+  },
+  {
+    "file": "admin/faculty/manage_subject.php",
+    "sha256": "9af4fa08caae814584d85832c1d9c0515f0d41747ae174cc9411c6a91ac266ef",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P29"
+    ]
+  },
+  {
+    "file": "admin/faculty/view_faculty.php",
+    "sha256": "3bc9298bfdbdb9691bf2a1c62b36db57b003264b5133a64de81bb6be01f2cf70",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P29",
+      "P30"
+    ]
+  },
+  {
+    "file": "admin/grade/admin_grade.php",
+    "sha256": "29192795525e45dbee4612b8b31f09626e24a9967c102cca5a1e4e641b9c301c",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P34"
+    ]
+  },
+  {
+    "file": "admin/grade/for_verification.php",
+    "sha256": "cf30e6f107632352ef3212067ae3236df3ff7633036748117a5a98e48b7e5ffd",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P35"
+    ]
+  },
+  {
+    "file": "admin/grade/index.php",
+    "sha256": "e7266f88921d8b691f229bd1b0c04c04838576bf68a84f0a6b59ad6b97178aa4",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P32"
+    ]
+  },
+  {
+    "file": "admin/grade/manage_grade.php",
+    "sha256": "674e6a55b093716e51c6f74a8d53499ebf613690bce280af0b35db7b19eff20e",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P32",
+      "P33"
+    ]
+  },
+  {
+    "file": "admin/grade/status_view.php",
+    "sha256": "4ebdb1408c629976b445ce9f2929b116d15b65e46e95d4a18ad0d54606f6ef00",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/grade/student_selection.php",
+    "sha256": "3e69a8697ee4ca6bd9f77098dd5cca6df4311d0a7c2f97deae7edbadaa6017fe",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P34"
+    ]
+  },
+  {
+    "file": "admin/grade/student_selection1.php",
+    "sha256": "6a512201db8f3074c7206d40bf28d04416d1aa52c277b9ef6b912e6c1a7ad9d4",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/grade/update_grade.php",
+    "sha256": "9f38d89a6d453648738a5501a2e9c1755e7d525eb5ee3f4f37d95cefdc109d3f",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P32",
+      "P34"
+    ]
+  },
+  {
+    "file": "admin/grade/year_selection.php",
+    "sha256": "150d8ed647ed904f80ff9f4cda3ef08e8cb45b131708d43b035bf5a317bf1f56",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P34"
+    ]
+  },
+  {
+    "file": "admin/grade/year_selection1.php",
+    "sha256": "4433ed6c7dc9ff8168bbd64fad0a72a51900e6a5aaa459929982087477fc9f2e",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/home.php",
+    "sha256": "cb12e3911329166d75fec91893775a13883cf36b9f5676b1f9ddddb57c19d364",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P02",
+      "P03"
+    ]
+  },
+  {
+    "file": "admin/inc/defaultNav.php",
+    "sha256": "6776160b480438be6924c204229de5cfd59846b7993412118b463091a02d4cd6",
+    "classification": "NOT USER-FACING",
+    "reason": "Controller, helper or shared include; current implementation evidence rather than a standalone user page.",
+    "procedures": []
+  },
+  {
+    "file": "admin/inc/footer.php",
+    "sha256": "69f682ca9d7a45efbf4ca2e8dfd8cfacf473afccdb35b0516c6a74edfa7f9422",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P47"
+    ]
+  },
+  {
+    "file": "admin/inc/header.php",
+    "sha256": "d6a06123697e0ea8ba3b92365e1bf656d715f18b58897a99cfd1f004e7f4f5d6",
+    "classification": "NOT USER-FACING",
+    "reason": "Controller, helper or shared include; current implementation evidence rather than a standalone user page.",
+    "procedures": []
+  },
+  {
+    "file": "admin/inc/navigation.php",
+    "sha256": "5b523579d1d4929abae71ce7a12a12af59cf93817df4c566cb23d4a4a1929ad2",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P02"
+    ]
+  },
+  {
+    "file": "admin/inc/sess_auth.php",
+    "sha256": "75ea9d694b10dcefb8fbdd79a8271218c6be6c6ca1ff21ba19da488fa90d5e42",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P01"
+    ]
+  },
+  {
+    "file": "admin/inc/topBarNav.php",
+    "sha256": "c6946cdbc0093e73ab8930a73a0c117ae36767810389f5a36338757c69753cb4",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P45"
+    ]
+  },
+  {
+    "file": "admin/index.php",
+    "sha256": "e33ca8eca8b0629bba132f16257d8f3ced2769a53bb406bfeabfe1b8fddff34d",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P07",
+      "P25",
+      "P31"
+    ]
+  },
+  {
+    "file": "admin/info/manage_acad_info.php",
+    "sha256": "8de9262f8cee3a07226526fbe44d1e222ef846752345683ef4f99750294a7bee",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P03"
+    ]
+  },
+  {
+    "file": "admin/info/manage_grade_act.php",
+    "sha256": "4e0fba51f3e6b76608428cae662ec97e6d8a34c4705c86f42c7406ccfb0ba6dc",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P37"
+    ]
+  },
+  {
+    "file": "admin/login.php",
+    "sha256": "58466f1956c045a634947f2b8cb2c582a8033791052b576258983b43a16ac922",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P01",
+      "S01",
+      "S05"
+    ]
+  },
+  {
+    "file": "admin/logout_inactivity.php",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P47"
+    ]
+  },
+  {
+    "file": "admin/notifications/index.php",
+    "sha256": "3691273009bad09d80f90d0fdbb0a56babcc7bde664e40abb9bd958144681586",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P45"
+    ]
+  },
+  {
+    "file": "admin/prices/index.php",
+    "sha256": "d08ddb2b4813a0fe2b51c09b18684b43dc626bb849c5035e85d6acd5ca3d8958",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/prices/manage_price.php",
+    "sha256": "b0449327030f71c8bbd21c66d50b59d2f852672345e0484a483e33583cdbd1cf",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/prices/view_price.php",
+    "sha256": "7790762230f5611deca1596b74eab51cd59b2bbef65f4231487b5e38fde5acdd",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/progression/index.php",
+    "sha256": "59b9f88de6eecfe47c6dc66a999d2f724f07786be851af0fb3d1703a9d03b307",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P21",
+      "P22"
+    ]
+  },
+  {
+    "file": "admin/progression/progression_detail.php",
+    "sha256": "1eefcec85a3ba7575e71a64c778bff74208dd52624135cfb8c6bd0f7ff6e9124",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/report/db.php",
+    "sha256": "40868c1c3e5348b5eab5d96357c65456525b672a421a36a26f2f961201bb7c47",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/report/enrollment_remarks.php",
+    "sha256": "7269fd652f189de193a211d7aa8eadd9823c2c9a35abce04ba6f69054f1e6dd1",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/report/enrollment_report.php",
+    "sha256": "06084f42cf46643cc65741cf8c42f94c5a7fb73c4961dd29ee66b3a6bc67b9cf",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P49"
+    ]
+  },
+  {
+    "file": "admin/report/enrollment_report_backup.php",
+    "sha256": "26ab11b3860badc3096b83f06a7fee9f3cec6cb6acd5b6d77d3311486ee57671",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/report/exampleExcel.php",
+    "sha256": "b4df3de87b9f25fee9acddade9277aa2c9e35ecc0c3b71dd100734b81778871e",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/report/excel_profile.php",
+    "sha256": "8ed7b853d155a4d95a25c33ac3dda6f21dff0db1cfbce08fdb1002be8d6be35d",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P48"
+    ]
+  },
+  {
+    "file": "admin/report/excel_promotional.php",
+    "sha256": "11fd31ac7c36d762e66cdb9afb857259c95b4f5dc60ab490502ba22c9742f7c0",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/report/profile_context.php",
+    "sha256": "747a5b8f9440db02a5f5e9471995864e7f0d1d40aeb45fda5abcf8e2a2c5d01e",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P48"
+    ]
+  },
+  {
+    "file": "admin/report/profile_selection.php",
+    "sha256": "ece20c4788cf12ca620dbcdd52ea1105062ea71bf7c0bd8caa0c4eeb4b416268",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/report/promotional_report.php",
+    "sha256": "76404859543689073c1fd942cdb151c9625db7ec9d19c4acf8210d5b9687c74f",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P50"
+    ]
+  },
+  {
+    "file": "admin/report/promotional_report_backup.php",
+    "sha256": "ac370a1bf20e88e0fb96568d945a11bd4a56b381e558b4b0952027ba4972906b",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/report/register_context.php",
+    "sha256": "e7854dfeabd145d39b789d6136a4c6175149ede6b9454bbb451b107bcf17d660",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P49",
+      "P50"
+    ]
+  },
+  {
+    "file": "admin/report/register_excel.php",
+    "sha256": "184b326ed44da9f3f3f507ce7b0a66f07932f09f90659430c2489ff5d2a63433",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P49",
+      "P50"
+    ]
+  },
+  {
+    "file": "admin/report/register_workbook.php",
+    "sha256": "61418b9b439c52c3f4525c924810c52178fd1766c265a8799f68368462f46472",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P49"
+    ]
+  },
+  {
+    "file": "admin/report/report_data.php",
+    "sha256": "88a46466e4cd1206d42de99eab065b854b3d0b542035ff3e6534e58f5648a075",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P49",
+      "P50"
+    ]
+  },
+  {
+    "file": "admin/report/report_export.php",
+    "sha256": "e904bf91b36e40bc7e46ce5999d7d44c4309eb21834e621a47bd4dd0be59027a",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/report/student_profile.php",
+    "sha256": "ff61c6ffe8a99f6d32962f10d34cf7bad35b393a3d12ec56bc85f3379fa9a8de",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P48"
+    ]
+  },
+  {
+    "file": "admin/report/student_selection.php",
+    "sha256": "f04d1f815194f8f42cff942e18c2221bfed5e9f629b704585eee8f4e7a4b97fc",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P48"
+    ]
+  },
+  {
+    "file": "admin/report/update_excel.php",
+    "sha256": "3576b5ce5a732f030cd264c0d518b9e3d20dd7336bf096ba28b8a181bb238c42",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/requirements/download.php",
+    "sha256": "736e11d74ece7910414b1976ea89bb2b23af5396ef18385b66674000db027092",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P23",
+      "S10"
+    ]
+  },
+  {
+    "file": "admin/requirements/index.php",
+    "sha256": "c5582d0ae38dccc353c9e6230b6c2df7949d4cfa43abf3f97690c7f7cba46c3b",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P24",
+      "P54"
+    ]
+  },
+  {
+    "file": "admin/requirements/manage_student_requirement.php",
+    "sha256": "3cb3f6658d933d8ad2a0260b292ae476155f70c476a90bca0aadb0ae946a2091",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P23"
+    ]
+  },
+  {
+    "file": "admin/requirements/manage_submission.php",
+    "sha256": "64b19efd0d2cb21dff57abc2e700c12e1a9e6d73bb2d2dfbbdc99e52fadb87a7",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P54"
+    ]
+  },
+  {
+    "file": "admin/requirements/manage_type.php",
+    "sha256": "8d422cd79cffd4bd147840b4b6072d9761705c95e2ac684f3b625e3e00d9442b",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P24"
+    ]
+  },
+  {
+    "file": "admin/requirements/students.php",
+    "sha256": "b6845e14a892e900b716f0adadeae32d79d094b6f2973e66a094091faa399024",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P23"
+    ]
+  },
+  {
+    "file": "admin/section/enter_students.php",
+    "sha256": "60672ae5f45db79abfd6f2c517e1b50f228b8738adcefd8d6eabdf87e770864f",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/section/index.php",
+    "sha256": "bbd23825f802a38428ff1dc1468de98ea77952ea9e5da616c67da6c5f9de84fa",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/section/manage_section.php",
+    "sha256": "12ad4bb8cf425ebd6c5ad0d334b0409ce156952aaccca22fde23bb9f918f30a7",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/section/view_section.php",
+    "sha256": "1d70f00438aaa6098950617b54bed9e3968be9376f4b8fcf6f1d24e3b411dd71",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/status_view.php",
+    "sha256": "e45bd0588b87bf9007837324539106824c3c5f5912727a14e73bd7382c8b7f37",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/students/edit_subject_for_report.php",
+    "sha256": "955c327ae29bd9502f4a469c62c96b328bfe98ed62fcc71434adf59b8137cf1c",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P20"
+    ]
+  },
+  {
+    "file": "admin/students/index.php",
+    "sha256": "c49ea772f20adb78251dc53c8f4bc2804615a41e52f0bc4ce756cdd5663b0f19",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P07"
+    ]
+  },
+  {
+    "file": "admin/students/manage_academic.php",
+    "sha256": "e99b21f3ec63b0257ed0f280d5addd3615cc71655d12542673d7a6a198ab8650",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P09"
+    ]
+  },
+  {
+    "file": "admin/students/manage_student.php",
+    "sha256": "ee54c0ea17f343505904625e2a884378fb3d3698bb4ee94be52acbc607af0f8a",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P06",
+      "P08"
+    ]
+  },
+  {
+    "file": "admin/students/manage_subject_history.php",
+    "sha256": "c4e729e5959564d3228048bee7870894e4284c6b9a13f1b76c03189e788383e9",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P18"
+    ]
+  },
+  {
+    "file": "admin/students/preserved_lists/index.php",
+    "sha256": "02659428653b9f34e1e38c6dd1051ddaab7f57b3f5de95a33ecfe8a084ff45b3",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/students/preserved_lists/studentPerEntry.php",
+    "sha256": "d508b4660972b19bae91660d48c0b3d9546f387dc146efe88798ca54cbbeb3fc",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/students/preserved_lists/studentperyear.php",
+    "sha256": "b4f48ea9cddd693168d1423c08f29d166a12d8a6f548ecdfa79f9efbb926f5ae",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/students/status_view.php",
+    "sha256": "8f24724a3a873686e426c298365e2f7fd396d6813fac785a22294acbc4f3ec9e",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/students/studentpercourse.php",
+    "sha256": "7783c9887d2a34fb58bb2d6ddfed46f2d765c7dc8fbc3804d69dfc0f7aff816e",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P07"
+    ]
+  },
+  {
+    "file": "admin/students/studentPerEntry.php",
+    "sha256": "287028fd96a117a49ac162ca2aded8800d8ae0a7ca642c46fd5dd8103b769291",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P07"
+    ]
+  },
+  {
+    "file": "admin/students/studentperyear.php",
+    "sha256": "7946881d92a6797153aa7d565f8f600a16f419aad7da3844f52de52ee73adfc9",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P07"
+    ]
+  },
+  {
+    "file": "admin/students/update_status.php",
+    "sha256": "27c762b4130c398550001e7e7d5b57ca6f6792c0ad20da356498e07ca92a067e",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P10"
+    ]
+  },
+  {
+    "file": "admin/students/view_student.php",
+    "sha256": "5f9c0729bca54a6fa15fd3120d551842f2401008b606e8e45266ebc07c0850f5",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P08",
+      "P09",
+      "P11",
+      "P19",
+      "P20"
+    ]
+  },
+  {
+    "file": "admin/subjects/index.php",
+    "sha256": "35180cce6d836f45de1fd01f0bee6f7d393073c3a7ad52249b89896110ef0af9",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P05"
+    ]
+  },
+  {
+    "file": "admin/subjects/manage_subjects.php",
+    "sha256": "c06295832818f7bb77ff9f783796cb70aa45ef452a5f46f92aaf2714b13e03be",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P05"
+    ]
+  },
+  {
+    "file": "admin/subjects/subjectpercourse.php",
+    "sha256": "83d533596b336b515c1ab25f7333cdb0ddc59d02936d9d5956d4ee99d2dc5914",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P05"
+    ]
+  },
+  {
+    "file": "admin/subjects/view_subjects.php",
+    "sha256": "8be30089aeb6d2e51c56e9c728ac5307a3c0b406b13a491f675710090c865f35",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": []
+  },
+  {
+    "file": "admin/system_info/index.php",
+    "sha256": "980c7fa1b2e2eb509cfd43e53c97f560d88b961e332bf838d397100f44818ff4",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/tvet_courses/index.php",
+    "sha256": "12f540ad2baf67690c14e175eb6a790944b7f617e3e3e6165c3f4891333764e3",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/tvet_courses/manage_sub_course.php",
+    "sha256": "eca3857f9c83089c8cce9c1de6b05a9b33c784515b8fad5af2398482f225a2da",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/tvet_courses/view_sub_course.php",
+    "sha256": "7ea00bd9e2cf5c5511ef7d0cd666bd2837ecca05d4cf18a7ec076054191ee1be",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/user/index.php",
+    "sha256": "846b78c00ff545f087cf7da52d599e094e52ee42f2d928cda8b94909aba2dd33",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P46"
+    ]
+  },
+  {
+    "file": "admin/user/list.php",
+    "sha256": "b9171ccca017b185da68ffc0d06355806312e232a933582bc0ffe0dc04a006ab",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P40",
+      "P41"
+    ]
+  },
+  {
+    "file": "admin/user/manage_position.php",
+    "sha256": "3d0ca4afb1916b47f7e9ea312a2c8c18b7f63545670075bbd06dc79c2d5e4ba0",
+    "classification": "BROKEN",
+    "reason": "Current maintenance controls reference missing dispatcher actions / incomplete form wiring; existing viewing/printing is documented separately.",
+    "procedures": [
+      "P42"
+    ]
+  },
+  {
+    "file": "admin/user/manage_user.php",
+    "sha256": "3b3488e4a5c551cda5b87ad89590b5dd92a882c8c341b9667184307422c2b283",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P40"
+    ]
+  },
+  {
+    "file": "admin/user/position.php",
+    "sha256": "25ab112e3ed6abb27b6c55725ff9735ebc56b7bfef449be24bda3a246a4f10c1",
+    "classification": "BROKEN",
+    "reason": "Current maintenance controls reference missing dispatcher actions / incomplete form wiring; existing viewing/printing is documented separately.",
+    "procedures": [
+      "P42"
+    ]
+  },
+  {
+    "file": "admin/year/index.php",
+    "sha256": "7f4be994d59d54524c8dc02b5d4543d2d8cd1f023be8827124243a12e76f949a",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/year/manage_year.php",
+    "sha256": "96579baf2e002b484ccbb75999ddc4daa3aaaef1728970f88407a6d72aec24d1",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "admin/year/view_year.php",
+    "sha256": "28a247853349b3fadc8dbd5b0118b4f1552003de21213a5368fd6bfaab40f7a8",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "classes/AcademicGwa.php",
+    "sha256": "7cbd9a2c43857a96403c7b524024c8f7bf4115c95829da3644ff911c59ece502",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "S09"
+    ]
+  },
+  {
+    "file": "classes/AcademicHistory.php",
+    "sha256": "43c12cd451c1a998d8a42eb1501c0a0eca533dc1361f01186a822233eadaef95",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P07"
+    ]
+  },
+  {
+    "file": "classes/Ajax.php",
+    "sha256": "8a4d8b6b593d229d758c7ba8e83250a3bf41977d40bca64b5535c27379a55952",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P02",
+      "P12",
+      "P13",
+      "P14",
+      "P15",
+      "P16",
+      "P45",
+      "S04",
+      "S08"
+    ]
+  },
+  {
+    "file": "classes/CoordinatorAcademicPopulation.php",
+    "sha256": "331edb9df8e8a2d0b1ad9c90d6cd4072eada09bdc29a5f8d58e0f6b2f30ddcd9",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P02",
+      "P51"
+    ]
+  },
+  {
+    "file": "classes/DatabaseDump.php",
+    "sha256": "8a046954c6e6527c4bd9201bdc21be54c3f8700416152754a21b251f42acc813",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P44"
+    ]
+  },
+  {
+    "file": "classes/DBConnection.php",
+    "sha256": "41a2a3cc0dc93367630572798612cb66f4f0b2909d7818d265a3d78b7a4d369f",
+    "classification": "NOT USER-FACING",
+    "reason": "Controller, helper or shared include; current implementation evidence rather than a standalone user page.",
+    "procedures": []
+  },
+  {
+    "file": "classes/EnrollmentFields.php",
+    "sha256": "723034210d7d06f93de6131a37b7d9937a66ef3f97a0122417ccd11cbeb1345e",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P06",
+      "S02",
+      "S03"
+    ]
+  },
+  {
+    "file": "classes/EnrollmentStatisticsReport.php",
+    "sha256": "59645809ef9a9d5f1e07d3f6af2cb50cf07a303c9195716fa7ec39b073cab4f0",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P52",
+      "P53"
+    ]
+  },
+  {
+    "file": "classes/EnrollmentWorkflow.php",
+    "sha256": "5da612f099bcf001c29343b9daa8238050dd5dc2cc7f238283b727167a99fcbc",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P12",
+      "P13",
+      "P16",
+      "S03"
+    ]
+  },
+  {
+    "file": "classes/EvaluationFormData.php",
+    "sha256": "53112a8b500d6af6f33929da21a946bae4b4aeabcb3dd0ff7585e21c54e042d0",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P25"
+    ]
+  },
+  {
+    "file": "classes/FacultyEmailNotifier.php",
+    "sha256": "159528e0b0bec38091ded77909d1152fc3f185f77dde5ad8eff6ee91fd4e04e9",
+    "classification": "NOT USER-FACING",
+    "reason": "Controller, helper or shared include; current implementation evidence rather than a standalone user page.",
+    "procedures": []
+  },
+  {
+    "file": "classes/FacultySubjectStudents.php",
+    "sha256": "cb277bca78c3a15ceea9388371ea403669dadcf73a1fd45f4fbd7ad7ef927428",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P31",
+      "P32"
+    ]
+  },
+  {
+    "file": "classes/invalidate_session.php",
+    "sha256": "ddcbebd1e15341469bc0805853c20d08c89c44af6b28e2544180650780213748",
+    "classification": "NOT USER-FACING",
+    "reason": "Controller, helper or shared include; current implementation evidence rather than a standalone user page.",
+    "procedures": []
+  },
+  {
+    "file": "classes/Login.php",
+    "sha256": "78b5df8f64b861dc84de23e793a9c980f58dc984f727b0b1cb99914a7402c56d",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P01",
+      "P14",
+      "P43",
+      "P47",
+      "S03",
+      "S04",
+      "S05",
+      "S13"
+    ]
+  },
+  {
+    "file": "classes/Master.php",
+    "sha256": "df70af4fbc047861e14029efee876ac279ad75fb58ccd2a7b030176336c65068",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P08",
+      "P09",
+      "P10",
+      "P11",
+      "P18",
+      "P19",
+      "P20",
+      "P21",
+      "P22",
+      "P23",
+      "P24",
+      "P27",
+      "P28",
+      "P29",
+      "P30",
+      "P32",
+      "P33",
+      "P34",
+      "P35",
+      "P36",
+      "P37",
+      "P38",
+      "P39",
+      "P42",
+      "P43",
+      "P54",
+      "S08",
+      "S09"
+    ]
+  },
+  {
+    "file": "classes/PrerequisiteService.php",
+    "sha256": "35ea4f1680c9afd7b1903ab4175806dd66f7ffac104648a77cd0a60bb84943bd",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P13",
+      "P18",
+      "P27"
+    ]
+  },
+  {
+    "file": "classes/ProgressionSubjectEnrollment.php",
+    "sha256": "41c5eae98520b7796553397263535b48b58d15abbea2cba958396dcdc5d57605",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P21"
+    ]
+  },
+  {
+    "file": "classes/StudentAcademicProfile.php",
+    "sha256": "a2f39422828ee5bf5b3b05e27b227c68391e31ccc32be6cd4761a01ea654ff86",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P07",
+      "P48"
+    ]
+  },
+  {
+    "file": "classes/StudentAddress.php",
+    "sha256": "432aa51004c8598cacf2bfd02aec10ec4ccadb8bea70e3b4c52f558836198416",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P08",
+      "S02"
+    ]
+  },
+  {
+    "file": "classes/StudentId.php",
+    "sha256": "02af190f7af1808b55ff40c116dea0862346c359aa2754a19bf0aebc25dbc23d",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P06",
+      "P13"
+    ]
+  },
+  {
+    "file": "classes/StudentRequirements.php",
+    "sha256": "31452153073faa84426eaa1eed3aac0f698a200e627a4092ee975e7bd35478c2",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P23"
+    ]
+  },
+  {
+    "file": "classes/StudentSubjectContext.php",
+    "sha256": "95d03b3a86c3cf7721bcde52d9f67e31860594e1561c2acade2ec2fd40e2fee1",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P18",
+      "P19"
+    ]
+  },
+  {
+    "file": "classes/SystemSettings.php",
+    "sha256": "8c41a15bde51c7d18d5d96e5229c9f0ed7ad408e692159a0e8274ba0fa02ad69",
+    "classification": "NOT USER-FACING",
+    "reason": "Controller, helper or shared include; current implementation evidence rather than a standalone user page.",
+    "procedures": []
+  },
+  {
+    "file": "classes/Users.php",
+    "sha256": "e30dd04763801ce11f7f5c79e3ea5b20a39529f94db7a8393b8cd3602459b15c",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P40",
+      "P41",
+      "P46"
+    ]
+  },
+  {
+    "file": "student/academic_status.php",
+    "sha256": "1f0c4d155a041eda4249d731613e01a14203be42f2ac2ed72e6fed94183fd93d",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "student/add_drop.php",
+    "sha256": "b80f77ec4a701e075bed9b4ad53760b393f77e96ce397d3ecf1299b374c03153",
+    "classification": "LEGACY",
+    "reason": "Absent from the seven-page Student Portal allowlist; not part of the current student journey.",
+    "procedures": []
+  },
+  {
+    "file": "student/announcements.php",
+    "sha256": "5425419efb3e82c74a2b98b42c484947013e2fdde7f9ec66f1ce26db54a53932",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "S11"
+    ]
+  },
+  {
+    "file": "student/apply_enrollment.php",
+    "sha256": "3cd0c30ce8c39e45318c5227ea85814e43fb2e1f6be36b891d43ac6c12126c3f",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "S01",
+      "S02",
+      "S03"
+    ]
+  },
+  {
+    "file": "student/dashboard.php",
+    "sha256": "d93d0604cfb4e1a1f163eb4ba240d6d2d4e1f2d7d517b4e8ef05e66cec587e79",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "S06"
+    ]
+  },
+  {
+    "file": "student/enrollment.php",
+    "sha256": "5fe8d67ddbc0119a1cb3937028d071c700659e0cc7bcacaafdade3bd7479d5c8",
+    "classification": "LEGACY",
+    "reason": "Absent from the seven-page Student Portal allowlist; not part of the current student journey.",
+    "procedures": []
+  },
+  {
+    "file": "student/evaluation_print.php",
+    "sha256": "f5e288a6a20d5cf7c5644f37dcf7d57a8a06259aba1ee4dbc630ef01d98264eb",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "P17"
+    ]
+  },
+  {
+    "file": "student/grades.php",
+    "sha256": "e03cf7c27842a8ec95e7ca87c96f247f752a396bbe745109238bddbf3c971521",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "S06",
+      "S09"
+    ]
+  },
+  {
+    "file": "student/index.php",
+    "sha256": "d14347eece5a1e5f62f08c6036b978da917b30b5cd3a23ba7b52622a51835fd6",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "S04",
+      "S05"
+    ]
+  },
+  {
+    "file": "student/layout.php",
+    "sha256": "5ec54e9f7f7e18a7b54e019c681d0d04fefa05d702277afac425187a6ef04591",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "S13"
+    ]
+  },
+  {
+    "file": "student/login.php",
+    "sha256": "0278df24733e6d371e5377813f342c288db7035e90582ef0dcb3f62d9127804e",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "S05"
+    ]
+  },
+  {
+    "file": "student/profile.php",
+    "sha256": "044cb03ebd71b44d7abd5c3a0d341bd09c68db07f154095b7c6c3b4cc1329623",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "S07"
+    ]
+  },
+  {
+    "file": "student/requirements.php",
+    "sha256": "f3d1e4f966c6cc66285085b9a48533998e55c751a750ec6fa86905507cd56008",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "S10"
+    ]
+  },
+  {
+    "file": "student/settings.php",
+    "sha256": "c7562993d1e7f4b78481e5945976f8705bf2edf6a3ed2fcbe0a7bf0d67073488",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "S12",
+      "S13"
+    ]
+  },
+  {
+    "file": "student/subjects.php",
+    "sha256": "87ec22adc7fb8bc6a9238da803d2b96d0af191d44a4397a6ecd74d20c7fe763e",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "S06",
+      "S08"
+    ]
+  },
+  {
+    "file": "student/_portal_data.php",
+    "sha256": "a35a230c4530ff982fe33625d04fb0b8689c1fd8d6417718b9b17fa27b26e794",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "S05",
+      "S06"
+    ]
+  },
+  {
+    "file": "inc/defaultNav.php",
+    "sha256": "6776160b480438be6924c204229de5cfd59846b7993412118b463091a02d4cd6",
+    "classification": "NOT USER-FACING",
+    "reason": "Controller, helper or shared include; current implementation evidence rather than a standalone user page.",
+    "procedures": []
+  },
+  {
+    "file": "inc/enrollment_address.php",
+    "sha256": "db6afd3141e7e0647644ff94d920948618956f12ef9e7ed27f48c40d9e413f0b",
+    "classification": "DOCUMENTED",
+    "reason": "Current procedure/source or rendered/linked supporting control; successful business mutation remains source-traced only.",
+    "procedures": [
+      "S02"
+    ]
+  },
+  {
+    "file": "inc/footer.php",
+    "sha256": "537aac2c2ffc9c2351dae3c2979cc790b9e9180a2a11778124d2e4a2725335f0",
+    "classification": "NOT USER-FACING",
+    "reason": "Controller, helper or shared include; current implementation evidence rather than a standalone user page.",
+    "procedures": []
+  },
+  {
+    "file": "inc/header.php",
+    "sha256": "cbcd60037be248c5dec27c0a6be1406bc3210f19c519b5a8062b687892e4d676",
+    "classification": "NOT USER-FACING",
+    "reason": "Controller, helper or shared include; current implementation evidence rather than a standalone user page.",
+    "procedures": []
+  },
+  {
+    "file": "inc/navigation.php",
+    "sha256": "1c4c9c21efd087c61a3132152651f731b3a97138bddfa5e5eeccfd779b61d85d",
+    "classification": "NOT USER-FACING",
+    "reason": "Controller, helper or shared include; current implementation evidence rather than a standalone user page.",
+    "procedures": []
+  },
+  {
+    "file": "inc/packages.php",
+    "sha256": "e5233b216ea8f50e14a4ab74572dec6128d7d97cb320a0c926f74969b534ffe7",
+    "classification": "NOT USER-FACING",
+    "reason": "Controller, helper or shared include; current implementation evidence rather than a standalone user page.",
+    "procedures": []
+  },
+  {
+    "file": "inc/sess_auth.php",
+    "sha256": "240f702a663ce15bcf9a5ca3021984b5bd6ba2922135304b0f1d89182f7cf02b",
+    "classification": "NOT USER-FACING",
+    "reason": "Controller, helper or shared include; current implementation evidence rather than a standalone user page.",
+    "procedures": []
+  },
+  {
+    "file": "inc/topBarNav.php",
+    "sha256": "80e0184b1da23828d27ad136903fa1efe84fc4fa1f7d433c0b6227abe5da39a2",
+    "classification": "NOT USER-FACING",
+    "reason": "Controller, helper or shared include; current implementation evidence rather than a standalone user page.",
+    "procedures": []
+  },
+  {
+    "file": "ajax/student_notifications.php",
+    "sha256": "2ac1210b682369c2be71b609a797b4db6cfde0b07f1d2636275207997afc38f4",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  },
+  {
+    "file": "user/index.php",
+    "sha256": "acc94fa4f32114e54bd3d2f0dd0d3ac548fb99b5bc02b6fbf6dbe66855414bb6",
+    "classification": "UNKNOWN / REQUIRES VERIFICATION",
+    "reason": "Not linked by captured navigation or cited current procedure; do not promote to a current manual function.",
+    "procedures": []
+  }
+]

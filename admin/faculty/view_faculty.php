@@ -1,5 +1,14 @@
+<?php if ((int)$_settings->userdata('type')===4 && (int)($_GET['id']??0)!==(int)$_settings->userdata('id')) { http_response_code(403); echo 'Access denied.'; return; } ?>
+
 <?php
-//require_once('../../config.php');
+// Get the URL of the previous page
+$previous_page = isset($_SERVER['HTTP_REFERER']) ? $_SERVER['HTTP_REFERER'] : './?page=faculty/view_faculty.php';
+?>
+
+
+
+<?php
+//require_once(__DIR__ . '/../../config.php');
 if(isset($_GET['id'])){
     $id = (int)$_GET['id']; // Cast to integer for safety
 	$realId = $id;
@@ -37,7 +46,7 @@ $userId = $_settings->userdata('id');
 <div class="card card-outline card-primary rounded-0 shadow">
 	<div class="card-header">
         <?php 
-            $qry = $conn->query("SELECT *,CONCAT(firstname,' ',lastname) as faculty_name FROM users where id = '{$realId}'");
+            $qry = $conn->query("SELECT *,CONCAT(firstname, ' ', middlename, ' ', lastname) as faculty_name FROM users where id = '{$realId}'");
             while($row = $qry->fetch_assoc()):
         ?>
 		<h3 class="card-title">Subjects of 
@@ -45,6 +54,7 @@ $userId = $_settings->userdata('id');
         <?php endwhile; ?>
 		<div class="card-tools">
 			<a href="javascript:void(0)" id="create_new" class="btn btn-flat btn-sm btn-primary"><span class="fas fa-plus"></span>  Add Subject</a>
+			<a href="javascript:history.back()" class="btn btn-default border btn-sm btn-flat"><i class="fa fa-angle-left"></i> Back to List</a>
 		</div>
     </div>
 	<div class="card-body">
@@ -68,7 +78,13 @@ $userId = $_settings->userdata('id');
 				<tbody>
 					<?php 
 						$i = 1;
-						$qry = $conn->query("SELECT *,CONCAT(subject_list.code,' - ',subject_list.title) as subject_fname,CONCAT(course_list.description,' ',year_level.alt,' - ',section_list.section_name) as class_name, faculty_subject.id as delete_id from faculty_subject left join subject_list on faculty_subject.subject_id = subject_list.id left join section_list on faculty_subject.section_id = section_list.id left join course_list on section_list.course_id = course_list.id left join year_level on section_list.year_id = year_level.id where faculty_subject.faculty_id = '{$id}'");// othrs 
+						$qry = $conn->query("SELECT *,CONCAT(subject_list.code,' - ',subject_list.title) as subject_fname,CONCAT(course_list.description,' ',year_level.alt,IF(section_list.section_name IS NOT NULL AND section_list.section_name != '', CONCAT(' - ', section_list.section_name), '')) as class_name, faculty_subject.id as delete_id
+											from faculty_subject
+											left join subject_list on faculty_subject.subject_id = subject_list.id
+											left join section_list on faculty_subject.section_id = section_list.id
+											left join course_list on section_list.course_id = course_list.id
+											left join year_level on section_list.year_id = year_level.id
+											where faculty_subject.faculty_id = '{$id}'");// othrs 
 						while($row = $qry->fetch_assoc()):
 					?>
 						<tr>

@@ -1,0 +1,165 @@
+
+# =====================================
+# ERMIS - GitHub Exclusions
+# =====================================
+
+# Local configuration and secrets
+/config.local.php
+.env
+.env.*
+!.env.example
+/config.php.bak
+/config.local.example.php
+
+# Database backups - retain migration files
+/database/backup_*.sql
+/database/*.bak
+/database/*.dump
+
+# Private student documents
+/uploads/requirements/
+/private_uploads/
+
+# Temporary files
+/tmp/
+/tmp
+*.tmp
+*.log
+debug.log
+cookies.txt
+desktop.ini
+
+# Debugging scripts
+/_db*.php
+/_debug*.php
+/_inspect*.php
+/_probe*.php
+/_schema*.php
+/_qtest.php
+/check_pw.php
+/check_students.php
+/debug_login.php
+/backup_db.php
+/temp_db_check.php
+/verify_schema.php
+/vi_test.php
+
+# Backup files
+*.bak
+*.bak.*
+*.old
+
+# Development artifacts
+/.vscode/
+/phpstan.phar
+
+# Generated temporary reports
+*_out.txt
+/tmp_*
+/dirs.txt
+/jsfiles.txt
+/lint_*.txt
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary development and debugging scripts
+/_*.php
+/_*.py
+/_*.txt
+/fix*.php
+/fix*.py
+/test_*.php
+/check_*.php
+/debug_*.php
+/add_all_na.php
+/add_shs_na.php
+/update_grades.php
+/init.php
+/dead_out.html
+/enroll_out.html
+/eval_out.html
+/grades_out.html
+/login_out.html
+/notif_out.html
+/*_out.txt
+/audit_status.txt
+/completion_status.txt
+/final_report.txt
+/task_report.txt
+/nav_current.txt
+/dirs.txt
+/jsfiles.txt
+
+# Temporary shell and test artifacts
+/$null
+/19
+/695
+/744
+/8
+/98
+/99
+/e.id)
+/fetch_assoc())
+/{e.value
+/ completed.txt
+
+# Root-level temporary files and reports
+/tmp*/
+*.log
+/lint_*.txt
+/audit_status.txt
+/completion_status.txt
+/final_report.txt
+/task_report.txt
+/nav_current.txt
+/dirs.txt
+/jsfiles.txt
+/desktop.ini
+/cookies.txt
+
+# Root-level temporary scripts
+/add_all_na.php
+/add_shs_na.php
+/backup_db.php
+/check_pw.php
+/check_students.php
+/debug_login.php
+/temp_db_check.php
+/verify_schema.php
+/vi_test.php
+/init.php
+/update_grades.php
+/fix*.php
+/test*.php
+
+# Local development folders
+/.vscode/
+/.kilo/
+
+# Local backup files
+/config.php.bak
+
+# Testing database dumps
+/database/sis_db1.sql
+/database/sis_db_registrars.sql
+
+# Accidental development artifacts
+/$null
+/')+1)
+/e.id)
+/{e.value
+
+# Temporary development folders
+/tmp*/
+
+# Exclude manual screenshot folders and packaged ZIP files
+/user_manual_screenshots/
+/user_manual_package/
+/ermis_manual_workflow.zip
+/user_manual_screenshots.zip

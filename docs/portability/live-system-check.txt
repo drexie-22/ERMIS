@@ -1,0 +1,84 @@
+﻿[PASS] PHP: 8.2.12 / cli
+[INFO] Loaded php.ini: C:\xampp\php\php.ini
+[PASS] Extension mysqli
+[PASS] Extension mysqlnd
+[PASS] Extension pdo_mysql
+[PASS] Extension session
+[PASS] Extension curl
+[PASS] Extension openssl
+[PASS] Extension mbstring
+[PASS] Extension json
+[PASS] Extension dom
+[PASS] Extension xml
+[PASS] Extension ctype
+[PASS] Extension fileinfo
+[FAIL] Extension gd
+[PASS] Extension iconv
+[PASS] Extension libxml
+[PASS] Extension simplexml
+[PASS] Extension xmlreader
+[PASS] Extension xmlwriter
+[FAIL] Extension zip
+[PASS] Extension zlib
+[PASS] PHP timezone: Asia/Manila
+[INFO] URL: http://localhost/rmis/
+[PASS] Writable uploads
+[PASS] Writable uploads/requirements
+[PASS] Writable tmp
+[FAIL] Session storage
+[PASS] Temporary storage
+[INFO] Upload limits: upload_max_filesize=40M, post_max_size=40M
+[PASS] File vendor/autoload.php
+[PASS] File classes/Master.php
+[PASS] File dist/js/script.js
+[PASS] File plugins/jquery/jquery.min.js
+[PASS] File dist/img/no-image-available.png
+[PASS] File admin/report/Format-of-Student-Profile.xlsx
+[PASS] Dump executable: C:\xampp/mysql/bin\mysqldump.exe
+[PASS] Backup process support
+[INFO] Apache: NOT AUTOMATICALLY VERIFIED: CLI cannot establish Apache modules, AllowOverride, or its php.ini.
+[PASS] Database connection and selected database
+[INFO] Database server: 10.4.32-MariaDB
+[INFO] Database session: {"sql_mode":"NO_ZERO_IN_DATE,NO_ZERO_DATE,NO_ENGINE_SUBSTITUTION","timezone":"+08:00"}
+[PASS] Schema acad_info: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema academic_history: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema academic_year_personnel: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema announcements: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema course_list: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema credited_units: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema department_list: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema employee_list: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema enrollment_evaluation_events: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema enrollment_evaluation_subjects: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[WARN] Schema enrollment_request_subjects: Bundled definition columns absent (historical variants; review): academic_year, semester
+[PASS] Schema enrollment_requests: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema faculty_student_subject: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema faculty_subject: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema grade_level: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema grade_submission_deadlines: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema grading_restriction: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema position_list: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[WARN] Schema requirement_types: Bundled definition columns absent (historical variants; review): archived
+[PASS] Schema school_info: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema section_list: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema semester: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema student_list: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema student_notifications: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema student_progression: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema student_requirements: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema student_section_assignments: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema student_subject_history: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema sub_course: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema subject_for_report: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema subject_list: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema subjects_history: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema system_info: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema transfer_history: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema user_actions: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema user_notifications: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema users: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Schema year_level: Bundled CREATE columns present; dynamic SQL and ALTER requirements need separate review.
+[PASS] Bootstrap columns users
+[PASS] Bootstrap columns user_actions
+[PASS] Bootstrap columns grade_submission_deadlines
+[INFO] Triggers: 0

@@ -1,0 +1,1979 @@
+{
+  "date": "2026-10-08",
+  "checks": [
+    {
+      "role": "public",
+      "route": "admin/login.php",
+      "status": 200,
+      "headings": [
+        "Login"
+      ],
+      "labels": [
+        "Personnel",
+        "Student",
+        "Show Password",
+        "Sign In",
+        "ENROLL NOW",
+        "Show Password",
+        "Sign In",
+        "ENROLL NOW"
+      ],
+      "fields": [
+        {
+          "name": "username",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "username",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "public",
+      "route": "student/apply_enrollment.php",
+      "status": 200,
+      "headings": [
+        "Student Enrollment Application"
+      ],
+      "labels": [
+        "Student Type",
+        "First Name",
+        "Middle Name",
+        "Last Name",
+        "Course",
+        "Year Level",
+        "Semester",
+        "Sex",
+        "Date of Birth",
+        "Civil Status",
+        "Nationality",
+        "Email",
+        "Facebook Name",
+        "Mobile #",
+        "Place of Birth",
+        "Religion",
+        "Present Address *",
+        "Province / equivalent area",
+        "Municipality / Town / City",
+        "Barangay",
+        "Permanent Address *",
+        "Same as Present Address",
+        "Province / equivalent area",
+        "Municipality / Town / City",
+        "Barangay",
+        "Senior High School",
+        "Senior High School Address",
+        "Senior High Academic Year",
+        "Strand",
+        "Previous College",
+        "College Address",
+        "College Academic Year",
+        "Previous Course",
+        "N/A",
+        "Father Name",
+        "Father Address",
+        "Father Number",
+        "N/A",
+        "Mother Name",
+        "Mother Address",
+        "Mother Number",
+        "Guardian Name",
+        "Guardian Address",
+        "Guardian Relationship",
+        "Guardian Contact Number",
+        "Other Relationship",
+        "Preferred Contact:",
+        "Portal Username",
+        "Password",
+        "Confirm Password",
+        "Submit Enrollment Application",
+        "Back to Login"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "academic_year",
+          "type": "hidden",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "student_type",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "firstname",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "middlename",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "lastname",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "course",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "year",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "semester",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "gender",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "dob",
+          "type": "date",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "civil_status",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "nationality",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "fb_name",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "contact",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "birthplace",
+          "type": "textarea",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "religion",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "present_province_code",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "present_municipality_code",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "present_barangay_code",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "same_as_present",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "permanent_province_code",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "permanent_municipality_code",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "permanent_barangay_code",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "shs_name",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "shs_address",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "shs_year",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "strand_name",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "college_name",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "college_address",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "college_year",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "course_name",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "father_na",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "father_name",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "father_address",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "father_number",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "mother_na",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "mother_name",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "mother_address",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "mother_number",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "guardian_name",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "guardian_address",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "guardian_relationship",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "guardian_number",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "guardian_relationship_other",
+          "type": "text",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "preferred_contact",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "username",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "new_password",
+          "type": "password",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "confirm_password",
+          "type": "password",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "registrar",
+      "route": "admin/?page=classroom",
+      "status": 403,
+      "headings": [],
+      "labels": [],
+      "fields": [],
+      "errors": [],
+      "denied": true
+    },
+    {
+      "role": "registrar",
+      "route": "admin/?page=class",
+      "status": 403,
+      "headings": [],
+      "labels": [],
+      "fields": [],
+      "errors": [],
+      "denied": true
+    },
+    {
+      "role": "registrar",
+      "route": "admin/?page=faculty",
+      "status": 200,
+      "headings": [
+        "Faculties",
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Registrar Toggle Dropdown",
+        "Show 102550100 entries",
+        "Search:",
+        "View",
+        "View",
+        "View",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "DataTables_Table_0_length",
+          "type": "select-one",
+          "required": false,
+          "disabled": false
+        },
+        {
+          "name": "",
+          "type": "search",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "registrar",
+      "route": "admin/?page=requirements",
+      "status": 200,
+      "headings": [
+        "Requirements",
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Registrar Toggle Dropdown",
+        "Requirement Type",
+        "Upload Document",
+        "Requirement Types",
+        "Student Requirements",
+        "Pending",
+        "Submitted",
+        "Verified",
+        "Incomplete",
+        "Rejected / Needs Resubmission",
+        "Transferee Requirements",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "registrar",
+      "route": "admin/?page=progression",
+      "status": 200,
+      "headings": [
+        "Student Academic Progression",
+        "Student Progression Details",
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Registrar Toggle Dropdown",
+        "Course",
+        "Academic Year",
+        "Semester",
+        "Preview Progression",
+        "Apply Progression",
+        "Eligible (0)",
+        "Cannot Progress (0)",
+        "Already Processed (0)",
+        "Excluded (0)",
+        "Final Year (0)",
+        "Close",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [
+        {
+          "name": "",
+          "type": "select-one",
+          "required": false,
+          "disabled": false
+        },
+        {
+          "name": "",
+          "type": "select-one",
+          "required": false,
+          "disabled": true
+        },
+        {
+          "name": "",
+          "type": "select-one",
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "registrar",
+      "route": "admin/courses/manage_course.php",
+      "status": 200,
+      "headings": [],
+      "labels": [
+        "Course",
+        "Description",
+        "Status"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "description",
+          "type": "textarea",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "status",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "registrar",
+      "route": "admin/subjects/manage_subjects.php",
+      "status": 200,
+      "headings": [],
+      "labels": [
+        "Subject Code",
+        "Descriptive Title",
+        "Units",
+        "Pre-Requisite",
+        "Year",
+        "Semester",
+        "Course",
+        "Status"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "code",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "unit",
+          "type": "number",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "prerequisite",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "year_level",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "semester",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "course_id",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "status",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "registrar",
+      "route": "admin/requirements/manage_type.php",
+      "status": 200,
+      "headings": [],
+      "labels": [
+        "Requirement Name",
+        "Description",
+        "Applicable Student Type",
+        "Required / Optional",
+        "Academic Year (optional)",
+        "Semester (optional)",
+        "Submission Deadline (optional)",
+        "Status",
+        "Publish/update a Student announcement for this requirement deadline"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "description",
+          "type": "textarea",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "applicable_student_type",
+          "type": "select-one",
+          "required": false,
+          "disabled": false
+        },
+        {
+          "name": "is_required",
+          "type": "select-one",
+          "required": false,
+          "disabled": false
+        },
+        {
+          "name": "academic_year_id",
+          "type": "text",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "semester",
+          "type": "select-one",
+          "required": false,
+          "disabled": false
+        },
+        {
+          "name": "deadline",
+          "type": "date",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "status",
+          "type": "select-one",
+          "required": false,
+          "disabled": false
+        },
+        {
+          "name": "publish_deadline_announcement",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "registrar",
+      "route": "admin/requirements/manage_submission.php",
+      "status": 200,
+      "headings": [],
+      "labels": [
+        "Student",
+        "Requirement",
+        "Document (maximum 15 MB)"
+      ],
+      "fields": [
+        {
+          "name": "student_id",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "requirement_type_id",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "file",
+          "type": "file",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "registrar",
+      "route": "admin/deadline/manage_deadline.php",
+      "status": 200,
+      "headings": [],
+      "labels": [
+        "Academic Year",
+        "Semester",
+        "Grading Period",
+        "Start Date and Time",
+        "Deadline Date and Time"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "",
+          "type": "text",
+          "required": false,
+          "disabled": true,
+          "readOnly": false
+        },
+        {
+          "name": "academic_year",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "",
+          "type": "text",
+          "required": false,
+          "disabled": true,
+          "readOnly": false
+        },
+        {
+          "name": "semester",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "grading_periods[]",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "name": "start_date",
+          "type": "datetime-local",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "deadline",
+          "type": "datetime-local",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "registrar",
+      "route": "admin/?page=user/manage_position",
+      "status": 200,
+      "headings": [
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Registrar Toggle Dropdown",
+        "Position Name",
+        "Description",
+        "Status",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "description",
+          "type": "textarea",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "status",
+          "type": "select-one",
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "registrar",
+      "route": "admin/?page=enrollment/review&id=35",
+      "status": 200,
+      "headings": [
+        "Enrollment Request Details",
+        "Student Portal Account",
+        "Subjects",
+        "Review Action",
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Registrar Toggle Dropdown",
+        "Print Assessment",
+        "Back to List",
+        "Student Type",
+        "Student Name",
+        "Student Number",
+        "Guardian Contact Number",
+        "Course",
+        "Year Level",
+        "Academic Year",
+        "Semester",
+        "Total Units",
+        "Status",
+        "Username",
+        "Account Status",
+        "Password",
+        "Remarks",
+        "Set Under Review",
+        "Approve",
+        "Reject",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "request_id",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "remarks",
+          "type": "textarea",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "registrar",
+      "route": "admin/?page=evaluate/eval_student&id=76",
+      "status": 200,
+      "headings": [
+        "EVALUATION",
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Registrar Toggle Dropdown",
+        "Evaluation History",
+        "Edit",
+        "Print",
+        "Back to Student Details",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [
+        {
+          "name": "currentUrl",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "enrollment_coordinator",
+      "route": "admin/?page=classroom",
+      "status": 403,
+      "headings": [],
+      "labels": [],
+      "fields": [],
+      "errors": [],
+      "denied": true
+    },
+    {
+      "role": "enrollment_coordinator",
+      "route": "admin/?page=class",
+      "status": 403,
+      "headings": [],
+      "labels": [],
+      "fields": [],
+      "errors": [],
+      "denied": true
+    },
+    {
+      "role": "enrollment_coordinator",
+      "route": "admin/?page=faculty",
+      "status": 403,
+      "headings": [
+        "Academic Information",
+        "Grading Status",
+        "Enrollment Coordinator Dashboard",
+        "Enrollment by Sex",
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Enrollment Coordinator Toggle Dropdown",
+        "Update Academic Details",
+        "View Full Statistics",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "enrollment_coordinator",
+      "route": "admin/?page=requirements",
+      "status": 200,
+      "headings": [
+        "Requirements",
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Enrollment Coordinator Toggle Dropdown",
+        "Requirement Type",
+        "Upload Document",
+        "Requirement Types",
+        "Student Requirements",
+        "Pending",
+        "Submitted",
+        "Verified",
+        "Incomplete",
+        "Rejected / Needs Resubmission",
+        "Transferee Requirements",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "enrollment_coordinator",
+      "route": "admin/?page=progression",
+      "status": 200,
+      "headings": [
+        "Student Academic Progression",
+        "Student Progression Details",
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Enrollment Coordinator Toggle Dropdown",
+        "Course",
+        "Academic Year",
+        "Semester",
+        "Preview Progression",
+        "Apply Progression",
+        "Eligible (0)",
+        "Cannot Progress (0)",
+        "Already Processed (0)",
+        "Excluded (0)",
+        "Final Year (0)",
+        "Close",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [
+        {
+          "name": "",
+          "type": "select-one",
+          "required": false,
+          "disabled": false
+        },
+        {
+          "name": "",
+          "type": "select-one",
+          "required": false,
+          "disabled": true
+        },
+        {
+          "name": "",
+          "type": "select-one",
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "enrollment_coordinator",
+      "route": "admin/?page=enrollment/review&id=35",
+      "status": 200,
+      "headings": [
+        "Enrollment Request Details",
+        "Student Portal Account",
+        "Subjects",
+        "Review Action",
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Enrollment Coordinator Toggle Dropdown",
+        "Print Assessment",
+        "Back to List",
+        "Student Type",
+        "Student Name",
+        "Student Number",
+        "Guardian Contact Number",
+        "Course",
+        "Year Level",
+        "Academic Year",
+        "Semester",
+        "Total Units",
+        "Status",
+        "Username",
+        "Account Status",
+        "Password",
+        "Remarks",
+        "Set Under Review",
+        "Approve",
+        "Reject",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "request_id",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "remarks",
+          "type": "textarea",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "evaluator",
+      "route": "admin/?page=classroom",
+      "status": 403,
+      "headings": [],
+      "labels": [],
+      "fields": [],
+      "errors": [],
+      "denied": true
+    },
+    {
+      "role": "evaluator",
+      "route": "admin/?page=class",
+      "status": 403,
+      "headings": [],
+      "labels": [],
+      "fields": [],
+      "errors": [],
+      "denied": true
+    },
+    {
+      "role": "evaluator",
+      "route": "admin/?page=faculty",
+      "status": 403,
+      "headings": [
+        "Academic Information",
+        "Grading Status",
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Academic Evaluator Toggle Dropdown",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "evaluator",
+      "route": "admin/?page=requirements",
+      "status": 200,
+      "headings": [
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Academic Evaluator Toggle Dropdown",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [],
+      "errors": [],
+      "denied": true
+    },
+    {
+      "role": "evaluator",
+      "route": "admin/?page=progression",
+      "status": 200,
+      "headings": [],
+      "labels": [
+        "Academic Evaluator Toggle Dropdown"
+      ],
+      "fields": [],
+      "errors": [],
+      "denied": true
+    },
+    {
+      "role": "evaluator",
+      "route": "admin/?page=evaluate/enrollment_review&id=34",
+      "status": 200,
+      "headings": [
+        "Transferee Subject Evaluation",
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Academic Evaluator Toggle Dropdown",
+        "Back to Queue",
+        "Edit",
+        "Evaluation Notes",
+        "Save Changes",
+        "Cancel",
+        "Complete & Forward",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [
+        {
+          "name": "request_id",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": true,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": true,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": true,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": true,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": true,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": true,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": true,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": true,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": true,
+          "readOnly": false
+        },
+        {
+          "name": "subject_ids[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": true,
+          "readOnly": false
+        },
+        {
+          "name": "remarks",
+          "type": "textarea",
+          "required": false,
+          "disabled": false,
+          "readOnly": true
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "evaluator",
+      "route": "admin/?page=evaluate/eval_student_new&id=76",
+      "status": 200,
+      "headings": [
+        "EVALUATION",
+        "EVALUATION",
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Academic Evaluator Toggle Dropdown",
+        "Evaluation History",
+        "Edit",
+        "Print",
+        "Back to Student Lists",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "evaluator",
+      "route": "admin/?page=evaluate/eval_student&id=76",
+      "status": 200,
+      "headings": [
+        "EVALUATION",
+        "EVALUATION",
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Academic Evaluator Toggle Dropdown",
+        "Evaluation History",
+        "Edit",
+        "Print",
+        "Back to Student Lists",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "faculty",
+      "route": "admin/?page=classroom",
+      "status": 403,
+      "headings": [],
+      "labels": [],
+      "fields": [],
+      "errors": [],
+      "denied": true
+    },
+    {
+      "role": "faculty",
+      "route": "admin/?page=class",
+      "status": 403,
+      "headings": [],
+      "labels": [],
+      "fields": [],
+      "errors": [],
+      "denied": true
+    },
+    {
+      "role": "faculty",
+      "route": "admin/?page=faculty",
+      "status": 200,
+      "headings": [
+        "Subjects of Demo Faculty 043",
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Faculty Toggle Dropdown",
+        "Add Subject",
+        "Show 102550100 entries",
+        "Search:",
+        "Action Toggle Dropdown",
+        "Action Toggle Dropdown",
+        "Action Toggle Dropdown",
+        "Action Toggle Dropdown",
+        "Action Toggle Dropdown",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "DataTables_Table_0_length",
+          "type": "select-one",
+          "required": false,
+          "disabled": false
+        },
+        {
+          "name": "",
+          "type": "search",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "faculty",
+      "route": "admin/?page=requirements",
+      "status": 200,
+      "headings": [
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Faculty Toggle Dropdown",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [],
+      "errors": [],
+      "denied": true
+    },
+    {
+      "role": "faculty",
+      "route": "admin/?page=progression",
+      "status": 200,
+      "headings": [],
+      "labels": [
+        "Faculty Toggle Dropdown"
+      ],
+      "fields": [],
+      "errors": [],
+      "denied": true
+    },
+    {
+      "role": "faculty",
+      "route": "admin/?page=faculty/manage_students&id=70",
+      "status": 200,
+      "headings": [
+        "Manage Students: Comp 1 - Introduction to Computing",
+        "Available students",
+        "Assigned students",
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Faculty Toggle Dropdown",
+        "Add Students",
+        "Remove Selected",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [
+        {
+          "name": "assignment_id",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "action",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "token",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "students[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "students[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "assignment_id",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "action",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "token",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "students[]",
+          "type": "checkbox",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "faculty",
+      "route": "admin/?page=grade/manage_grade&id=70",
+      "status": 200,
+      "headings": [
+        "Grades: Comp 1 - Introduction to Computing",
+        "Comp 1 - Introduction to Computing :",
+        "Confirmation",
+        "",
+        ""
+      ],
+      "labels": [
+        "Faculty Toggle Dropdown",
+        "Back to Grades",
+        "Show 102550100 entries",
+        "Search:",
+        "Delete",
+        "Cancel",
+        "Save",
+        "Cancel",
+        "Cancel",
+        "Apply"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "user_id",
+          "type": "hidden",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "DataTables_Table_0_length",
+          "type": "select-one",
+          "required": false,
+          "disabled": false
+        },
+        {
+          "name": "",
+          "type": "search",
+          "required": false,
+          "disabled": false,
+          "readOnly": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "student",
+      "route": "student/?page=dashboard",
+      "status": 200,
+      "headings": [
+        "Student Portal",
+        "Dashboard",
+        "Welcome, Demo!",
+        "2025-2026 | First Semester"
+      ],
+      "labels": [],
+      "fields": [],
+      "errors": [],
+      "denied": false
+    },
+    {
+      "role": "student",
+      "route": "student/?page=settings",
+      "status": 200,
+      "headings": [
+        "Student Portal",
+        "Settings"
+      ],
+      "labels": [
+        "Current Password",
+        "New Password",
+        "Confirm New Password",
+        "Update Password"
+      ],
+      "fields": [
+        {
+          "name": "current_password",
+          "type": "password",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "new_password",
+          "type": "password",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        },
+        {
+          "name": "confirm_password",
+          "type": "password",
+          "required": true,
+          "disabled": false,
+          "readOnly": false
+        }
+      ],
+      "errors": [],
+      "denied": false
+    }
+  ]
+}

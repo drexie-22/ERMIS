@@ -1,0 +1,9 @@
+{
+  "documentationMode": true,
+  "database": "sis_db_manual",
+  "targetOnlyPrivileges": true,
+  "productionAccessDenied": true,
+  "instance": "ce4d506e8f9056023b4c92592a7bd401",
+  "baseURL": "http://localhost:8765/rmis/",
+  "ok": true
+}

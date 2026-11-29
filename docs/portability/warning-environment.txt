@@ -1,0 +1,40 @@
+﻿[PASS] PHP: 8.2.12 / cli
+[INFO] Loaded php.ini: C:\xampp\php\php.ini
+[PASS] Extension mysqli
+[PASS] Extension mysqlnd
+[PASS] Extension pdo_mysql
+[PASS] Extension session
+[PASS] Extension curl
+[PASS] Extension openssl
+[PASS] Extension mbstring
+[PASS] Extension json
+[PASS] Extension dom
+[PASS] Extension xml
+[PASS] Extension ctype
+[PASS] Extension fileinfo
+[FAIL] Extension gd
+[PASS] Extension iconv
+[PASS] Extension libxml
+[PASS] Extension simplexml
+[PASS] Extension xmlreader
+[PASS] Extension xmlwriter
+[FAIL] Extension zip
+[PASS] Extension zlib
+[PASS] PHP timezone: Asia/Manila
+[INFO] URL: http://localhost/rmis/
+[PASS] Writable uploads
+[PASS] Writable uploads/requirements
+[PASS] Writable tmp
+[FAIL] Session storage
+[PASS] Temporary storage
+[INFO] Upload limits: upload_max_filesize=40M, post_max_size=40M
+[PASS] File vendor/autoload.php
+[PASS] File classes/Master.php
+[PASS] File dist/js/script.js
+[PASS] File plugins/jquery/jquery.min.js
+[PASS] File dist/img/no-image-available.png
+[PASS] File admin/report/Format-of-Student-Profile.xlsx
+[PASS] Dump executable: C:\xampp/mysql/bin\mysqldump.exe
+[PASS] Backup process support
+[INFO] Apache: NOT AUTOMATICALLY VERIFIED: CLI cannot establish Apache modules, AllowOverride, or its php.ini.
+[FAIL] Database: Connection or metadata inspection failed (code 2002). Check service, selected database, port, and host-specific grants. Credentials are not printed.

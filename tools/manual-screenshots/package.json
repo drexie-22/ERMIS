@@ -1,0 +1,13 @@
+{
+  "name": "ermis-manual-screenshots",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "discover": "node discover.mjs",
+    "capture:login": "node capture.mjs --login-only",
+    "capture": "node capture.mjs",
+    "auth": "node auth.mjs",
+    "test": "node --test tests/safety.test.mjs"
+  },
+  "dependencies": { "playwright": "1.58.2" }
+}

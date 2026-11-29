@@ -2,8 +2,10 @@
 <?php 
 if(isset($_GET['id']) && $_GET['id'] > 0){
     $user = $conn->query("SELECT * FROM users where id ='{$_GET['id']}'");
-    foreach($user->fetch_array() as $k =>$v){
-        $meta[$k] = $v;
+    if($user && $user->num_rows > 0){
+        foreach($user->fetch_array() as $k =>$v){
+            $meta[$k] = $v;
+        }
     }
 }
 ?>
@@ -19,12 +21,16 @@ if(isset($_GET['id']) && $_GET['id'] > 0){
 			<form action="" id="manage-user">	
 				<input type="hidden" name="id" value="<?php echo isset($meta['id']) ? $meta['id']: '' ?>">
 				<div class="form-group col-6">
-					<label for="name">First Name</label>
-					<input type="text" name="firstname" id="firstname" class="form-control" value="<?php echo isset($meta['firstname']) ? $meta['firstname']: '' ?>" required>
+					<label for="firstname">First Name</label>
+					<input type="text" name="firstname" id="firstname" autocomplete="given-name" class="form-control" value="<?php echo isset($meta['firstname']) ? $meta['firstname']: '' ?>" required>
 				</div>
 				<div class="form-group col-6">
-					<label for="name">Last Name</label>
-					<input type="text" name="lastname" id="lastname" class="form-control" value="<?php echo isset($meta['lastname']) ? $meta['lastname']: '' ?>" required>
+					<label for="middlename">Middle Name</label>
+					<input type="text" name="middlename" id="middlename" autocomplete="additional-name" class="form-control" placeholder="optional" value="<?php echo isset($meta['middlename']) ? $meta['middlename']: '' ?>">
+				</div>
+				<div class="form-group col-6">
+					<label for="lastname">Last Name</label>
+					<input type="text" name="lastname" id="lastname" autocomplete="family-name" class="form-control" value="<?php echo isset($meta['lastname']) ? $meta['lastname']: '' ?>" required>
 				</div>
 				<div class="form-group col-6">
 					<label for="username">Username</label>
@@ -46,9 +52,22 @@ if(isset($_GET['id']) && $_GET['id'] > 0){
 				<div class="form-group col-6">
 					<label for="type">User Type</label>
 					<select name="type" id="type" class="custom-select"  required>
+						<option value="1" <?php echo isset($meta['type']) && $meta['type'] == 1 ? 'selected': '' ?>>Registrar</option>
 						<option value="2" <?php echo isset($meta['type']) && $meta['type'] == 2 ? 'selected': '' ?>>Enrollment Coordinator</option>
-						<option value="3" <?php echo isset($meta['type']) && $meta['type'] == 3 ? 'selected': '' ?>>Evaluator</option>
+						<option value="3" <?php echo isset($meta['type']) && $meta['type'] == 3 ? 'selected': '' ?>>Academic Evaluator</option>
 						<option value="4" <?php echo isset($meta['type']) && $meta['type'] == 4 ? 'selected': '' ?>>Faculty</option>
+					</select>
+				</div>
+				<div class="form-group col-6" id="faculty-email-group">
+					<label for="email">Faculty Email Address</label>
+					<input type="email" name="email" id="email" autocomplete="email" class="form-control" value="<?php echo isset($meta['email']) ? htmlspecialchars($meta['email'], ENT_QUOTES, 'UTF-8') : '' ?>" placeholder="name@example.edu">
+					<small class="text-muted">Optional; used for Faculty grade-approval notifications.</small>
+				</div>
+				<div class="form-group col-6">
+					<label for="status">Account Status</label>
+					<select name="status" id="status" class="custom-select" required>
+						<option value="1" <?php echo isset($meta['status']) && $meta['status'] == 1 ? 'selected': '' ?>>Active</option>
+						<option value="0" <?php echo isset($meta['status']) && $meta['status'] == 0 ? 'selected': '' ?>>Inactive</option>
 					</select>
 				</div>
 				<!--
@@ -89,6 +108,13 @@ if(isset($_GET['id']) && $_GET['id'] > 0){
 			width:'resolve'
 		})
 	})
+	function toggleFacultyEmail(){
+		var isFaculty = $('#type').val() === '4';
+		$('#faculty-email-group').toggle(isFaculty);
+		$('#email').prop('required', false);
+	}
+	$('#type').on('change', toggleFacultyEmail);
+	toggleFacultyEmail();
 	function displayImg(input,_this) {
 	    if (input.files && input.files[0]) {
 	        var reader = new FileReader();
@@ -111,11 +137,19 @@ if(isset($_GET['id']) && $_GET['id'] > 0){
 		    processData: false,
 		    method: 'POST',
 		    type: 'POST',
+		    dataType: 'json',
+			error:function(err){
+				end_loader()
+				alert_toast("An error occurred",'error')
+			},
 			success:function(resp){
-				if(resp ==1){
+				if(resp && resp.status == 'success'){
 					location.href = './?page=user/list';
+				}else if(resp && resp.msg){
+					$('#msg').html('<div class="alert alert-danger">' + resp.msg + '</div>')
+					$("html, body").animate({ scrollTop: 0 }, "fast");
 				}else{
-					$('#msg').html('<div class="alert alert-danger">Username already exist</div>')
+					$('#msg').html('<div class="alert alert-danger">An error occurred. Please try again.</div>')
 					$("html, body").animate({ scrollTop: 0 }, "fast");
 				}
                 end_loader()

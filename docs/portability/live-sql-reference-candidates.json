@@ -1,0 +1,62 @@
+﻿[
+    {
+        "table":  "price_list",
+        "file":  "admin/prices/index.php",
+        "line":  45
+    },
+    {
+        "table":  "category_list",
+        "file":  "admin/prices/index.php",
+        "line":  45
+    },
+    {
+        "table":  "price_list",
+        "file":  "admin/prices/manage_price.php",
+        "line":  4
+    },
+    {
+        "table":  "category_list",
+        "file":  "admin/prices/manage_price.php",
+        "line":  29
+    },
+    {
+        "table":  "price_list",
+        "file":  "admin/prices/view_price.php",
+        "line":  4
+    },
+    {
+        "table":  "category_list",
+        "file":  "admin/prices/view_price.php",
+        "line":  4
+    },
+    {
+        "table":  "courses",
+        "file":  "admin/subjects/manage_subjects.php",
+        "line":  62
+    },
+    {
+        "table":  "information_schema",
+        "file":  "classes/EvaluationFormData.php",
+        "line":  57
+    },
+    {
+        "table":  "start_date",
+        "file":  "classes/Master.php",
+        "line":  2768
+    },
+    {
+        "table":  "enrollment_coordinator_id",
+        "file":  "classes/Master.php",
+        "line":  3157
+    },
+    {
+        "table":  "id",
+        "file":  "classes/Master.php",
+        "line":  3437
+    },
+    {
+        "table":  "packages",
+        "file":  "inc/packages.php",
+        "line":  9
+    }
+]

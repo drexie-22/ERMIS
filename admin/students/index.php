@@ -1,4 +1,9 @@
-<style>
+<?php
+if ((int)$_settings->userdata('type')===3) { require __DIR__.'/preserved_lists/index.php'; return; }
+require_once __DIR__.'/../../classes/AcademicHistory.php';
+require_once __DIR__.'/../report/report_data.php';
+if (!empty($_GET['year'])) { require __DIR__.'/studentPerEntry.php'; return; }
+?><style>
     .img-thumb-path{
         width:100px;
         height:80px;
@@ -8,10 +13,12 @@
 </style>
 <div class="card card-outline card-primary rounded-0 shadow">
 	<div class="card-header">
-		<h3 class="card-title">List of students</h3>
+		<h3 class="card-title">List of Students</h3>
 		<div class="card-tools">
 		<?php if($_settings->userdata('type') == 1 || $_settings->userdata('type') == 2): ?>
 			<a href="./?page=students/manage_student" class="btn btn-flat btn-sm btn-primary"><span class="fas fa-plus"></span>  Add New Student</a>
+                <button class="btn btn-flat btn-sm btn-default border" id="btn_lists_tab"><i class="fa fa-list"></i> Lists</button>
+			<a href="./?page=progression" class="btn btn-flat btn-sm btn-success"><span class="fas fa-user-graduate"></span>  Update All Students to New Year Level</a>
 		<?php endif; ?>
 		</div>
 	</div>
@@ -60,34 +67,14 @@
 							<td class=""><p class="m-0"><?php echo $row['course'] ?></p></td><!--default: truncate-1 -->
 							<td class=""><p class="m-0 truncate-1"><?php echo $row['year'] ?></p></td>
 							<td class="text-center">
-								<?php 
-									switch ($row['status']){
-										case '0':
-                                            echo '<span class="rounded-pill badge badge-primary px-3">New</span>';
-                                            break;
-                                        case '1':
-                                            echo '<span class="rounded-pill badge badge-success px-3">Regular</span>';
-                                            break;
-                                        case '2':
-                                            echo '<span class="rounded-pill badge badge-warning px-3">Returnee</span>';
-                                            break;
-                                        case '3':
-                                            echo '<span class="rounded-pill badge badge-default border px-3">Transferee</span>';
-                                            break;
-                                        case '4':
-                                            echo '<span class="rounded-pill badge badgedefault bg-maroon px-3">Drop out</span>';
-                                            break;
-                                        case '5':
-                                            echo '<span class="rounded-pill badge badge-default border px-3">Transferred-out</span>';
-                                            break;
-                                        case '6':
-                                            echo '<span class="rounded-pill badge badge-default bg-gradient-teal text-light px-3">Graduated</span>';
-                                            break;
-									}
-								?>
+							<?php
+							require_once('status_view.php');
+
+							echo getStatusBadge($row['status']);
+							?>
 							</td>
 							<td align="center">
-								 <a href="./?page=students/view_student&id=<?= $row['id'] ?>" class="btn btn-flat btn-default btn-sm border"><i class="fa fa-eye"></i> View</a>
+							 <a href="./?page=<?= (int)$_settings->userdata('type') === 3 ? 'evaluate/eval_student_new' : 'students/view_student' ?>&id=<?= $row['id'] ?>" class="btn btn-flat btn-default btn-sm border"><i class="fa fa-eye"></i> View</a>
 								 <!--<button onclick="delete_student(<?= $row['id'] ?>)" class="btn btn-flat btn-danger btn-sm border"><i class="fa fa-trash"></i> Delete</button>-->
 							</td>
 						</tr>
@@ -100,10 +87,24 @@
 </div>
 <script>
 	$(document).ready(function(){
+    // Initialize dataTables
+    $('.table').dataTable({
+        columnDefs: { 
+            { orderable: false, targets: 6 }
+        },
+    });
+    
+    // Lists tab toggle for Enrollment Coordinator
+    $('#btn_lists_tab').click(function(){
+        $('#enrollment_coord_lists').toggle();
+        $('#regular_student_lists').toggle();
+    });
+});
 		$('.table td, .table th').addClass('py-1 px-2 align-middle')
 		$('.table').dataTable({
             columnDefs: [
                 { orderable: false, targets: 6 }
+				
             ],
         });
 	})

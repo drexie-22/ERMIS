@@ -1,0 +1,75 @@
+/* Student Portal Login Custom Styles */
+.login-page {
+    background: linear-gradient(135deg, #1e90ff 0%, #17a2b8 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-box {
+    width: 400px;
+    max-width: 90%;
+}
+
+.login-logo a {
+    color: #fff;
+    font-size: 2rem;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.login-logo p {
+    color: rgba(255,255,255,0.9);
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+.login-card-body {
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.login-box-msg {
+    color: #6c757d;
+    font-size: 0.95rem;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #1e90ff, #17a2b8);
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(30, 144, 255, 0.4);
+}
+
+.input-group-text {
+    background-color: #f8f9fa;
+    border-radius: 0 5px 5px 0;
+}
+
+.form-control {
+    border-radius: 5px 0 0 5px;
+}
+
+.form-control:focus {
+    border-color: #1e90ff;
+    box-shadow: 0 0 0 0.2rem rgba(30, 144, 255, 0.25);
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .login-box {
+        width: 100%;
+        padding: 0 15px;
+    }
+    
+    .login-logo a {
+        font-size: 1.5rem;
+    }
+}

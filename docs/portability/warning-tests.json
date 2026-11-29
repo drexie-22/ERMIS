@@ -1,0 +1,42 @@
+﻿[
+    {
+        "test":  "AcademicGwaTest",
+        "exit_code":  0,
+        "output":  "PASS semester weighted GWA\nPASS different subject units\nPASS overall weighted GWA\nPASS different semester units\nPASS missing and pending grades excluded\nPASS decimal and zero units\nPASS no applicable grades"
+    },
+    {
+        "test":  "EnrollmentWorkflowTest",
+        "exit_code":  0,
+        "output":  "PASS enrollment workflow role and stage guards"
+    },
+    {
+        "test":  "EvaluatorViewOnlyTest",
+        "exit_code":  0,
+        "output":  "PASS unauthorized direct-edit access denied"
+    },
+    {
+        "test":  "PortabilityTest",
+        "exit_code":  0,
+        "output":  "PASS cli configuration and includes from unrelated cwd\nPASS https configuration and includes from unrelated cwd\nPASS root configuration and includes from unrelated cwd\nPASS override configuration and includes from unrelated cwd\nPASS XAMPP dump discovery"
+    },
+    {
+        "test":  "WarningRegressionTest",
+        "exit_code":  0,
+        "output":  "PASS warning regressions under E_ALL (isolated methods; no live DB writes)"
+    },
+    {
+        "test":  "EndpointFailureTest",
+        "exit_code":  0,
+        "output":  "PASS endpoint exception returns JSON and logs the cause"
+    },
+    {
+        "test":  "PortabilityExportTest",
+        "exit_code":  0,
+        "output":  "PASS report XLSX round trip and existing profile template load (GD/ZIP enabled for this process only)"
+    },
+    {
+        "test":  "PortabilityDumpFailureTest",
+        "exit_code":  0,
+        "output":  "ERMIS mysqldump: mysqldump.exe: Got error: 2002: \"Can\u0027t connect to MySQL server on \u0027localhost\u0027 (10061)\" when trying to connect\nPASS failed dump rejected and private temporary files cleaned"
+    }
+]

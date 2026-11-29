@@ -1,0 +1,54 @@
+[
+  {
+    "args": [
+      "tests/AcademicGwaTest.php"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS semester weighted GWA\r\nPASS different subject units\r\nPASS overall weighted GWA\r\nPASS different semester units\r\nPASS missing and pending grades excluded\r\nPASS decimal and zero units\r\nPASS no applicable grades\r\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "tests/EnrollmentWorkflowTest.php"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS enrollment workflow role and stage guards\r\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "tests/EvaluatorViewOnlyTest.php"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS unauthorized direct-edit access denied\r\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "tests/PortabilityTest.php"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS cli configuration and includes from unrelated cwd\nPASS https configuration and includes from unrelated cwd\nPASS root configuration and includes from unrelated cwd\nPASS override configuration and includes from unrelated cwd\nPASS XAMPP dump discovery\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "-d",
+      "extension=gd",
+      "-d",
+      "extension=zip",
+      "tests/PortabilityExportTest.php"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS report XLSX round trip and existing profile template load (GD/ZIP enabled for this process only)\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "tests/PortabilityDumpFailureTest.php"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS failed dump rejected and private temporary files cleaned\n",
+    "stderr": "ERMIS mysqldump: mysqldump.exe: Got error: 2002: \"Can't connect to MySQL server on 'localhost' (10061)\" when trying to connect\n"
+  }
+]

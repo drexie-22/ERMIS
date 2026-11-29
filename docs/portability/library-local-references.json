@@ -1,0 +1,46 @@
+[
+  {
+    "file": "tools/manual-screenshots/node_modules/playwright/lib/mcp/extension/cdpRelay.js",
+    "local_reference_count": 1
+  },
+  {
+    "file": "tools/manual-screenshots/node_modules/playwright/lib/mcp/sdk/http.js",
+    "local_reference_count": 1
+  },
+  {
+    "file": "tools/manual-screenshots/node_modules/playwright/lib/plugins/webServerPlugin.js",
+    "local_reference_count": 2
+  },
+  {
+    "file": "tools/manual-screenshots/node_modules/playwright/lib/reporters/html.js",
+    "local_reference_count": 2
+  },
+  {
+    "file": "tools/manual-screenshots/node_modules/playwright-core/lib/mcpBundleImpl/index.js",
+    "local_reference_count": 1
+  },
+  {
+    "file": "tools/manual-screenshots/node_modules/playwright-core/lib/server/trace/viewer/traceViewer.js",
+    "local_reference_count": 1
+  },
+  {
+    "file": "tools/manual-screenshots/node_modules/playwright-core/lib/server/utils/httpServer.js",
+    "local_reference_count": 1
+  },
+  {
+    "file": "tools/manual-screenshots/node_modules/playwright-core/lib/server/utils/wsServer.js",
+    "local_reference_count": 2
+  },
+  {
+    "file": "tools/manual-screenshots/node_modules/playwright-core/lib/utils/isomorphic/trace/traceModel.js",
+    "local_reference_count": 2
+  },
+  {
+    "file": "tools/manual-screenshots/node_modules/playwright-core/lib/vite/traceViewer/assets/defaultSettingsView-CJSZINFr.js",
+    "local_reference_count": 2
+  },
+  {
+    "file": "tools/manual-screenshots/node_modules/playwright-core/lib/vite/traceViewer/sw.bundle.js",
+    "local_reference_count": 1
+  }
+]

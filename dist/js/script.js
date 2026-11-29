@@ -1,3 +1,4 @@
+  
 function start_loader() {
     $('body').append('<div id="preloader"><div class="loader-holder"><div></div><div></div><div></div><div></div>')
 }
@@ -34,11 +35,14 @@ $(document).ready(function() {
             data: $(this).serialize(),
             error: err => {
                 console.log(err)
-
+                alert_toast("An error occured", 'danger')
+                end_loader()
             },
             success: function(resp) {
+                console.log('Login raw response:', resp)
                 if (resp) {
                     resp = JSON.parse(resp)
+                    console.log('Login parsed response:', resp)
                     if (resp.status == 'success') {
                         location.replace(_base_url_ + 'admin');
                     } else if (resp.status == 'incorrect') {
@@ -95,40 +99,9 @@ $(document).ready(function() {
                 end_loader()
             }
         })
-    })
-
-    //user login
-    $('#slogin-frm').submit(function(e) {
-            e.preventDefault()
-            start_loader()
-            if ($('.err_msg').length > 0)
-                $('.err_msg').remove()
-            $.ajax({
-                url: _base_url_ + 'classes/Login.php?f=slogin',
-                method: 'POST',
-                data: $(this).serialize(),
-                error: err => {
-                    console.log(err)
-
-                },
-                success: function(resp) {
-                    if (resp) {
-                        resp = JSON.parse(resp)
-                        if (resp.status == 'success') {
-                            location.replace(_base_url_ + 'student');
-                        } else if (resp.status == 'incorrect') {
-                            var _frm = $('#slogin-frm')
-                            var _msg = "<div class='alert alert-danger text-white err_msg'><i class='fa fa-exclamation-triangle'></i> Incorrect username or password</div>"
-                            _frm.prepend(_msg)
-                            _frm.find('input').addClass('is-invalid')
-                            $('[name="username"]').focus()
-                        }
-                        end_loader()
-                    }
-                }
-            })
         })
-        // System Info
+
+    // System Info
     $('#system-frm').submit(function(e) {
         e.preventDefault()
             // start_loader()
@@ -148,7 +121,7 @@ $(document).ready(function() {
                     location.reload()
                 } else {
                     $('#msg').html('<div class="alert alert-danger err_msg">An Error occured</div>')
-                    end_load()
+                    end_loader()
                 }
             }
         })

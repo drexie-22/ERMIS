@@ -1,16 +1,6 @@
 <?php
 $userId = $_settings->userdata('id');
-if(isset($_GET['id'])){
-    $id = (int)$_GET['id']; // Cast to integer for safety
-    $qry = $conn->query("SELECT * FROM section_list inner join faculty_subject WHERE id = '{$_GET['id']}'");
-    if($qry->num_rows > 0){
-        $res = $qry->fetch_array();
-        foreach($res as $k => $v){
-            if(!is_numeric($k))
-            $$k = $v;
-        }
-    }
-}
+if((int)$_settings->userdata('type')!==4){http_response_code(403);echo 'Access denied.';return;}
 ?>
 <style>
 	img#cimg{
@@ -52,7 +42,7 @@ $userType = $_settings->userdata('type');
 
 <div class="card card-outline card-primary rounded-0 shadow">
 	<div class="card-header">
-		<h3 class="card-title">Sections handled</h3>
+		<h3 class="card-title">Subjects handled</h3>
         <!--<?= isset($userId) ? $userId : "" ?> <?= isset($userLastName) ? $userLastName : "" ?>-->
 	</div>
 	<div class="card-body">
@@ -67,27 +57,21 @@ $userType = $_settings->userdata('type');
 				<thead>
 					<tr class="bg-gradient-dark text-light">
 						<th>#</th>
-						<th>Section</th>
+						<th>Subject</th>
 						<th>Action</th>
 					</tr>
 				</thead>
 				<tbody>
 					<?php 
 						$i = 1;
-						$qry = $conn->query("SELECT *,CONCAT(course_list.description,' ',year_level.alt,' - ',section_list.section_name) as class_name,faculty_subject.section_id as pass_id FROM faculty_subject INNER JOIN section_list on faculty_subject.section_id = section_list.id INNER JOIN course_list on section_list.course_id = course_list.id INNER join year_level on section_list.year_id = year_level.id WHERE faculty_subject.faculty_id = '{$userId}' GROUP BY faculty_subject.section_id, course_list.description, year_level.alt, section_list.section_name");// 
+						$qry = $conn->query("SELECT MIN(fs.id) pass_id,CONCAT(s.code,' - ',s.title) class_name FROM faculty_subject fs JOIN subject_list s ON s.id=fs.subject_id WHERE fs.faculty_id='".(int)$userId."' GROUP BY s.id,s.code,s.title ORDER BY s.code");
                         while($row = $qry->fetch_assoc()):
 					?>
 						<tr>
 							<td class="text-center"><?php echo $i++; ?></td>
 							<td class=""><p class="m-0"><?php echo $row['class_name'] ?></p></td> <!--default: truncate-1 -->
 							<td align="center">
-							<button type="button" class="btn btn-flat btn-default btn-sm dropdown-toggle dropdown-icon" data-toggle="dropdown">
-				                  		Action
-				                    <span class="sr-only">Toggle Dropdown</span>
-				                  </button>
-				                  <div class="dropdown-menu" role="menu">
-                                  <a class="dropdown-item" href="?page=grade/manage_grade&id=<?php echo $row['pass_id'] ?>"><span class="fa fa-eye text-dark"></span> View</a>
-				                  </div>
+                                  <a class="btn btn-flat btn-default btn-sm border" href="?page=grade/manage_grade&id=<?php echo $row['pass_id'] ?>"><span class="fa fa-eye text-dark"></span> View</a>
 							</td>
 						</tr>
 					<?php endwhile; ?>

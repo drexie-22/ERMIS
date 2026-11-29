@@ -1,0 +1,499 @@
+{
+  "status": "TRANSFER VERIFIED",
+  "scope": "Local application-folder copy and clean database restore rehearsal; no second physical PC tested",
+  "environment": {
+    "windows": "Windows 11 Pro 25H2 build 26200.9457",
+    "xampp": "8.2.12",
+    "apache": "2.4.58 Win64",
+    "php": "8.2.12 apache2handler",
+    "mariadb": "10.4.32"
+  },
+  "backup": {
+    "path": "C:/Users/drexd/Documents/ERMIS Transfer/2026-10-03_181108/sis_db.sql",
+    "bytes": 213395,
+    "sha256": "a0208f1c6811c31df164230021720750aabd9c2d802792d53cf5b91c0536c93f"
+  },
+  "comparison": {
+    "tables": 41,
+    "columns": 431,
+    "indexes": 95,
+    "nonempty_tables": 36,
+    "ddl_columns_indexes_foreign_keys_auto_increment_row_counts_equal": true,
+    "import_exit_code": 0,
+    "import_error_bytes": 0,
+    "views": 0,
+    "triggers": 0,
+    "routines": 0,
+    "events": 0
+  },
+  "apache_original": {
+    "php": "8.2.12",
+    "sapi": "apache2handler",
+    "ini": "C:\\xampp\\php\\php.ini",
+    "apache": "Apache/2.4.58 (Win64) PHP/8.2.12",
+    "database": "sis_db_portability_test",
+    "base_url": "http://127.0.0.1:18080/ermis-test/",
+    "extensions": {
+      "mysqli": true,
+      "mysqlnd": true,
+      "mbstring": true,
+      "fileinfo": true,
+      "openssl": true,
+      "curl": true,
+      "gd": false,
+      "zip": false
+    }
+  },
+  "apache_test": {
+    "php": "8.2.12",
+    "sapi": "apache2handler",
+    "ini": "C:\\Users\\drexd\\AppData\\Local\\Temp\\ermis-transfer-20261003-181108-fbced887\\php\\php.ini",
+    "apache": "Apache/2.4.58 (Win64) PHP/8.2.12",
+    "database": "sis_db_portability_test",
+    "base_url": "http://127.0.0.1:18080/ermis-test/",
+    "extensions": {
+      "mysqli": true,
+      "mysqlnd": true,
+      "mbstring": true,
+      "fileinfo": true,
+      "openssl": true,
+      "curl": true,
+      "gd": true,
+      "zip": true
+    }
+  },
+  "http": [
+    {
+      "role": 0,
+      "test": "Apache PHP runtime",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 0,
+      "test": "Public login",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 0,
+      "test": "Public entry",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 0,
+      "test": "Public enrollment",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 1,
+      "test": "Role login",
+      "http": 200,
+      "passed": true,
+      "json_status": "success"
+    },
+    {
+      "role": 1,
+      "test": "Dashboard",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 1,
+      "test": "Students",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 1,
+      "test": "Student batch list",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 1,
+      "test": "Student profile",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 1,
+      "test": "Evaluation form",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 1,
+      "test": "Grades",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 1,
+      "test": "Requirements",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 1,
+      "test": "Academic year",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 1,
+      "test": "Deadlines",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 1,
+      "test": "Report selection",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 1,
+      "test": "Enrollment report",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 1,
+      "test": "System settings",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 1,
+      "test": "AJAX dashboard success",
+      "http": 200,
+      "passed": true,
+      "json_status": "success"
+    },
+    {
+      "role": 2,
+      "test": "Role login",
+      "http": 200,
+      "passed": true,
+      "json_status": "success"
+    },
+    {
+      "role": 2,
+      "test": "Dashboard",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 2,
+      "test": "Students",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 2,
+      "test": "Enrollment requests",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 2,
+      "test": "Statistics",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 2,
+      "test": "Report statistics",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 2,
+      "test": "Enrollment report",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 2,
+      "test": "Tally",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 2,
+      "test": "AJAX dashboard success",
+      "http": 200,
+      "passed": true,
+      "json_status": "success"
+    },
+    {
+      "role": 3,
+      "test": "Role login",
+      "http": 200,
+      "passed": true,
+      "json_status": "success"
+    },
+    {
+      "role": 3,
+      "test": "Dashboard",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 3,
+      "test": "Students",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 3,
+      "test": "Evaluation form",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 3,
+      "test": "Evaluation enrollment",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 3,
+      "test": "AJAX dashboard success",
+      "http": 200,
+      "passed": true,
+      "json_status": "success"
+    },
+    {
+      "role": 4,
+      "test": "Role login",
+      "http": 200,
+      "passed": true,
+      "json_status": "success"
+    },
+    {
+      "role": 4,
+      "test": "Dashboard",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 4,
+      "test": "Subjects",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 4,
+      "test": "Grades",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 4,
+      "test": "Assigned students",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 4,
+      "test": "Assigned grades",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 4,
+      "test": "AJAX dashboard success",
+      "http": 200,
+      "passed": true,
+      "json_status": "success"
+    },
+    {
+      "role": 5,
+      "test": "Role login",
+      "http": 200,
+      "passed": true,
+      "json_status": "success"
+    },
+    {
+      "role": 5,
+      "test": "Student dashboard",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 5,
+      "test": "My Subjects",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 5,
+      "test": "My Grades",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 5,
+      "test": "Profile",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 5,
+      "test": "AJAX dashboard success",
+      "http": 200,
+      "passed": true,
+      "json_status": "success"
+    },
+    {
+      "role": 0,
+      "test": "Malformed login",
+      "http": 200,
+      "passed": true,
+      "json_status": "failed"
+    },
+    {
+      "role": 1,
+      "test": "Malformed Master request",
+      "http": 200,
+      "passed": true,
+      "json_status": "failed"
+    },
+    {
+      "role": 1,
+      "test": "Malformed Users request",
+      "http": 200,
+      "passed": true,
+      "json_status": "failed"
+    },
+    {
+      "role": 1,
+      "test": "Master create success",
+      "http": 200,
+      "passed": true,
+      "json_status": "success"
+    },
+    {
+      "role": 1,
+      "test": "Users create success",
+      "http": 200,
+      "passed": true,
+      "json_status": "success"
+    },
+    {
+      "role": 1,
+      "test": "SystemSettings same-value save",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 3,
+      "test": "Evaluator permitted edit form",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    },
+    {
+      "role": 3,
+      "test": "Evaluator permitted grade save",
+      "http": 200,
+      "passed": true,
+      "json_status": "success"
+    },
+    {
+      "role": 1,
+      "test": "Enrollment XLSX export",
+      "http": 200,
+      "passed": true,
+      "json_status": null,
+      "valid_xlsx": true
+    },
+    {
+      "role": 1,
+      "test": "Promotion XLSX export",
+      "http": 200,
+      "passed": true,
+      "json_status": null,
+      "valid_xlsx": true
+    },
+    {
+      "role": 2,
+      "test": "Statistics XLSX export",
+      "http": 200,
+      "passed": true,
+      "json_status": null,
+      "valid_xlsx": true
+    },
+    {
+      "role": 1,
+      "test": "Registrar database backup",
+      "http": 200,
+      "passed": true,
+      "json_status": null
+    }
+  ],
+  "browser": [
+    {
+      "role": 1,
+      "url": "http://127.0.0.1:18080/ermis-test/admin/index.php"
+    },
+    {
+      "role": 2,
+      "url": "http://127.0.0.1:18080/ermis-test/admin/index.php"
+    },
+    {
+      "role": 3,
+      "url": "http://127.0.0.1:18080/ermis-test/admin/index.php"
+    },
+    {
+      "role": 4,
+      "url": "http://127.0.0.1:18080/ermis-test/admin/index.php"
+    },
+    {
+      "role": 5,
+      "url": "http://127.0.0.1:18080/ermis-test/student/index.php"
+    }
+  ],
+  "source_schema_counts_unchanged": true
+}

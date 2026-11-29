@@ -1,0 +1,24 @@
+{
+  "baseURL": "http://localhost:8765/rmis/",
+  "expectedDatabase": "sis_db_manual",
+  "php": "C:/xampp/php/php.exe",
+  "browser": {},
+  "viewport": { "width": 1440, "height": 900 },
+  "deviceScaleFactor": 2,
+  "maxPagesPerRole": 1000,
+  "timeoutMs": 30000,
+  "demoDataConfirmed": false,
+  "reviewedRequests": [],
+  "roles": {
+    "public": { "seeds": ["admin/login.php", "student/apply_enrollment.php", "student/login.php"] },
+    "registrar": { "seeds": ["admin/"], "storageState": ".auth/registrar.json", "authenticatedSelector": ".main-sidebar" },
+    "enrollment_coordinator": { "seeds": ["admin/"], "storageState": ".auth/enrollment_coordinator.json", "authenticatedSelector": ".main-sidebar" },
+    "evaluator": { "seeds": ["admin/"], "storageState": ".auth/evaluator.json", "authenticatedSelector": ".main-sidebar" },
+    "faculty": { "seeds": ["admin/"], "storageState": ".auth/faculty.json", "authenticatedSelector": ".main-sidebar" },
+    "student": { "seeds": ["student/"], "storageState": ".auth/student.json", "authenticatedSelector": ".sp-sidebar" }
+  },
+  "maskSelectors": ["input[type=password]", "input[name*=password]", "[data-private]"],
+  "steps": [],
+  "sourceDispositions": {},
+  "runtimeDispositions": {}
+}

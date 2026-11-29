@@ -1,0 +1,870 @@
+[
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `acad_info` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `acad_info` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `academic_history` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `academic_history` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `course_list` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `course_list` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `credited_units` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `credited_units` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `department_list` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `department_list` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `faculty_subject` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `faculty_subject` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `grade_level` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `grade_level` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `grading_restriction` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `grading_restriction` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `school_info` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `school_info` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `section_list` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `section_list` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `semester` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `semester` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `student_list` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `student_list` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `student_subject_history` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `student_subject_history` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `sub_course` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `sub_course` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `subject_for_report` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `subject_for_report` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `subject_list` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `subject_list` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `subjects_history` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `subjects_history` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `system_info` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `system_info` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `transfer_history` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `transfer_history` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `users` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `users` ENABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `year_level` DISABLE KEYS */;"
+  },
+  {
+    "source": "backup_2025-04-26_02-18-41.sql",
+    "statement": "ALTER TABLE `year_level` ENABLE KEYS */;"
+  },
+  {
+    "source": "ermis_enhancements.sql",
+    "statement": "ALTER TABLE `user_notifications` MODIFY COLUMN `type` enum('grade_verification','grade_approval','grade_deadline','enrollment','add_drop','registration','system') NOT NULL DEFAULT 'system';"
+  },
+  {
+    "source": "ermis_enhancements.sql",
+    "statement": "ALTER TABLE `position_list` ADD UNIQUE KEY `uk_position_name` (`name`(255))',\n    'SELECT 1'\n  )\n);"
+  },
+  {
+    "source": "fix_auto_increment.sql",
+    "statement": "ALTER TABLE `student_list` \r\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT;"
+  },
+  {
+    "source": "fix_auto_increment.sql",
+    "statement": "ALTER TABLE `academic_history` \r\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT;"
+  },
+  {
+    "source": "fix_auto_increment.sql",
+    "statement": "ALTER TABLE `subjects_history` \r\n  MODIFY `id` int(32) NOT NULL AUTO_INCREMENT;"
+  },
+  {
+    "source": "fix_auto_increment.sql",
+    "statement": "ALTER TABLE `year_level` \r\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT;"
+  },
+  {
+    "source": "grade_submission_deadlines.sql",
+    "statement": "ALTER TABLE `grade_submission_deadlines` ADD COLUMN `closed_notified` tinyint(1) NOT NULL DEFAULT 0 AFTER `status`',\n    'SELECT 1'\n  )\n);"
+  },
+  {
+    "source": "grading_approval_flow.sql",
+    "statement": "ALTER TABLE `subjects_history`\n    ADD COLUMN IF NOT EXISTS `prelim_verification_status` ENUM('pending','submitted','verified') NOT NULL DEFAULT 'pending' AFTER `verification_status`,\n\tADD COLUMN IF NOT EXISTS `prelim_submitted_by` INT(32) NULL AFTER `prelim_verification_status`,\n    ADD COLUMN IF NOT EXISTS `midterm_verification_status` ENUM('pending','submitted','verified') NOT NULL DEFAULT 'pending' AFTER `prelim_submitted_by`,\n\tADD COLUMN IF NOT EXISTS `midterm_submitted_by` INT(32) NULL AFTER `midterm_verification_status`,\n    ADD COLUMN IF NOT EXISTS `finals_verification_status` ENUM('pending','submitted','verified') NOT NULL DEFAULT 'pending' AFTER `midterm_submitted_by`,\n\tADD COLUMN IF NOT EXISTS `finals_submitted_by` INT(32) NULL AFTER `finals_verification_status`,\n    ADD COLUMN IF NOT EXISTS `final_approval_status` ENUM('pending','approved') NOT NULL DEFAULT 'pending' AFTER `finals_verification_status`,\n    ADD COLUMN IF NOT EXISTS `final_approved_by` INT(32) NULL AFTER `final_approval_status`,\n    ADD COLUMN IF NOT EXISTS `final_approved_at` DATETIME NULL AFTER `final_approved_by`,\n    ADD INDEX IF NOT EXISTS `idx_subjects_history_final_approval` (`final_approval_status`);"
+  },
+  {
+    "source": "migration_enrollment_workflow.sql",
+    "statement": "ALTER TABLE student_list ADD COLUMN student_type ENUM('regular','transferee') NOT NULL DEFAULT 'regular' AFTER year\", 'SELECT 1');"
+  },
+  {
+    "source": "migration_enrollment_workflow.sql",
+    "statement": "ALTER TABLE student_list ADD COLUMN father_address TEXT NULL AFTER father_name', 'SELECT 1');"
+  },
+  {
+    "source": "migration_enrollment_workflow.sql",
+    "statement": "ALTER TABLE student_list ADD COLUMN mother_address TEXT NULL AFTER mother_name', 'SELECT 1');"
+  },
+  {
+    "source": "migration_enrollment_workflow.sql",
+    "statement": "ALTER TABLE student_list ADD COLUMN guardian_address TEXT NULL AFTER guardian_name', 'SELECT 1');"
+  },
+  {
+    "source": "migration_enrollment_workflow.sql",
+    "statement": "ALTER TABLE student_list ADD COLUMN guardian_relationship VARCHAR(100) NULL AFTER guardian_address', 'SELECT 1');"
+  },
+  {
+    "source": "migration_enrollment_workflow.sql",
+    "statement": "ALTER TABLE enrollment_requests ADD COLUMN student_type ENUM('regular','transferee') NOT NULL DEFAULT 'regular' AFTER student_id\", 'SELECT 1');"
+  },
+  {
+    "source": "migration_enrollment_workflow.sql",
+    "statement": "ALTER TABLE enrollment_requests MODIFY status ENUM('Draft','Submitted','Under Review','Pending Review','Pending Evaluation','Evaluation in Progress','Evaluated','Forwarded to Enrollment Coordinator','Pending Approval','Returned to Evaluator','Approved','Rejected') NOT NULL DEFAULT 'Pending Review';"
+  },
+  {
+    "source": "migration_enrollment_workflow.sql",
+    "statement": "ALTER TABLE enrollment_request_subjects ADD COLUMN selection_stage ENUM('evaluation','approval') NOT NULL DEFAULT 'approval' AFTER subject_code\", 'SELECT 1');"
+  },
+  {
+    "source": "migration_enrollment_workflow.sql",
+    "statement": "ALTER TABLE enrollment_request_subjects ADD COLUMN selection_status ENUM('eligible','confirmed','removed') NOT NULL DEFAULT 'eligible' AFTER selection_stage\", 'SELECT 1');"
+  },
+  {
+    "source": "migration_enrollment_workflow.sql",
+    "statement": "ALTER TABLE enrollment_request_subjects ADD COLUMN selected_by INT(32) NULL AFTER selection_status', 'SELECT 1');"
+  },
+  {
+    "source": "migration_enrollment_workflow.sql",
+    "statement": "ALTER TABLE enrollment_request_subjects ADD COLUMN date_created DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP', 'SELECT 1');"
+  },
+  {
+    "source": "migration_enrollment_workflow.sql",
+    "statement": "ALTER TABLE enrollment_request_subjects ADD COLUMN date_updated DATETIME NULL ON UPDATE CURRENT_TIMESTAMP', 'SELECT 1');"
+  },
+  {
+    "source": "migration_enrollment_workflow.sql",
+    "statement": "ALTER TABLE enrollment_request_subjects ADD UNIQUE KEY uq_request_subject_stage (request_id,subject_code,selection_stage)', 'SELECT 1');"
+  },
+  {
+    "source": "migration_faculty_email.sql",
+    "statement": "ALTER TABLE `users`\n    ADD COLUMN IF NOT EXISTS `email` VARCHAR(254) NULL AFTER `username`;"
+  },
+  {
+    "source": "migration_updates.sql",
+    "statement": "ALTER TABLE `student_list` \n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT;"
+  },
+  {
+    "source": "migration_updates.sql",
+    "statement": "ALTER TABLE `academic_history` \n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT;"
+  },
+  {
+    "source": "migration_updates.sql",
+    "statement": "ALTER TABLE `subjects_history` \n  MODIFY `id` int(32) NOT NULL AUTO_INCREMENT;"
+  },
+  {
+    "source": "migration_updates.sql",
+    "statement": "ALTER TABLE `year_level` \n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT;"
+  },
+  {
+    "source": "registrar_modules.sql",
+    "statement": "ALTER TABLE `user_actions`\n    ADD COLUMN IF NOT EXISTS `role_label` VARCHAR(100) NULL AFTER `role`,\r\n    ADD COLUMN IF NOT EXISTS `user_category` ENUM('student','faculty','staff','system') NOT NULL DEFAULT 'staff' AFTER `role_label`,\r\n    ADD COLUMN IF NOT EXISTS `related_record_type` VARCHAR(100) NULL AFTER `affected_record`,\r\n    ADD COLUMN IF NOT EXISTS `related_record_id` VARCHAR(100) NULL AFTER `related_record_type`,\r\n    ADD COLUMN IF NOT EXISTS `status` VARCHAR(50) NULL AFTER `remarks`;"
+  },
+  {
+    "source": "registrar_modules.sql",
+    "statement": "ALTER TABLE `user_actions`\r\n    ADD INDEX IF NOT EXISTS `idx_user_actions_category_date` (`user_category`, `date_created`),\r\n    ADD INDEX IF NOT EXISTS `idx_user_actions_role_label` (`role_label`);"
+  },
+  {
+    "source": "registrar_modules.sql",
+    "statement": "ALTER TABLE `users`\r\n    ADD COLUMN IF NOT EXISTS `last_activity` DATETIME NULL AFTER `last_login`;"
+  },
+  {
+    "source": "registrar_modules.sql",
+    "statement": "ALTER TABLE `users`\r\n    ADD INDEX IF NOT EXISTS `idx_users_last_activity` (`last_activity`);"
+  },
+  {
+    "source": "registrar_modules.sql",
+    "statement": "ALTER TABLE `announcements`\r\n    ADD COLUMN IF NOT EXISTS `category` VARCHAR(50) NOT NULL DEFAULT 'General' AFTER `content`,\r\n    ADD COLUMN IF NOT EXISTS `audience` VARCHAR(50) NOT NULL DEFAULT 'All Users' AFTER `category`,\r\n    ADD COLUMN IF NOT EXISTS `publish_date` DATE NULL AFTER `audience`,\r\n    ADD COLUMN IF NOT EXISTS `expiration_date` DATE NULL AFTER `publish_date`,\r\n    ADD COLUMN IF NOT EXISTS `source_type` VARCHAR(50) NULL AFTER `status`,\r\n    ADD COLUMN IF NOT EXISTS `source_id` INT(32) NULL AFTER `source_type`,\r\n    ADD COLUMN IF NOT EXISTS `archived` TINYINT(1) NOT NULL DEFAULT 0 AFTER `source_id`;"
+  },
+  {
+    "source": "registrar_modules.sql",
+    "statement": "ALTER TABLE `announcements`\r\n    ADD UNIQUE INDEX IF NOT EXISTS `uq_announcements_source` (`source_type`, `source_id`);"
+  },
+  {
+    "source": "registrar_modules.sql",
+    "statement": "ALTER TABLE `student_requirements`\n    ADD COLUMN IF NOT EXISTS `archived` TINYINT(1) NOT NULL DEFAULT 0 AFTER `semester`,\n    ADD INDEX IF NOT EXISTS `idx_student_requirements_archived` (`archived`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `academic_history`\r\n  ADD PRIMARY KEY (`id`),\r\n  ADD KEY `student_id` (`student_id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `acad_info`\r\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `course_list`\r\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `credited_units`\r\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `department_list`\r\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `faculty_subject`\r\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `grade_level`\r\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `school_info`\r\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `section_list`\r\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `semester`\r\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `student_list`\r\n  ADD PRIMARY KEY (`id`),\r\n  ADD KEY `section_id` (`section_id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `student_subject_history`\r\n  ADD PRIMARY KEY (`id`),\r\n  ADD KEY `student_subject_history_ibfk_1` (`student_id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `subjects_history`\r\n  ADD PRIMARY KEY (`id`),\r\n  ADD KEY `subjects_history_ibfk_1` (`student_id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `subject_for_report`\r\n  ADD PRIMARY KEY (`id`),\r\n  ADD KEY `subject_for_report_ibfk_1` (`student_id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `subject_list`\r\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `sub_course`\r\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `system_info`\r\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `transfer_history`\r\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `users`\r\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `year_level`\r\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `academic_history`\r\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=37;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `acad_info`\r\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `course_list`\r\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=26;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `credited_units`\r\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `department_list`\r\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `faculty_subject`\r\n  MODIFY `id` int(32) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=40;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `grade_level`\r\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `school_info`\r\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `section_list`\r\n  MODIFY `id` int(32) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=34;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `semester`\r\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `student_list`\r\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=83;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `student_progression`\r\n  MODIFY `id` int(32) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `student_subject_history`\r\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `subjects_history`\r\n  MODIFY `id` int(32) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2769;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `subject_for_report`\r\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=42;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `subject_list`\r\n  MODIFY `id` int(32) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=176;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `sub_course`\r\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `system_info`\r\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=25;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `transfer_history`\r\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `users`\r\n  MODIFY `id` int(50) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=18;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `year_level`\r\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=15;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `academic_history`\r\n  ADD CONSTRAINT `academic_history_ibfk_1` FOREIGN KEY (`student_id`) REFERENCES `student_list` (`id`) ON DELETE CASCADE;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `student_list`\r\n  ADD CONSTRAINT `student_list_ibfk_1` FOREIGN KEY (`section_id`) REFERENCES `section_list` (`id`) ON DELETE SET NULL ON UPDATE CASCADE;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `student_progression`\r\n  ADD CONSTRAINT `student_progression_ibfk_1` FOREIGN KEY (`student_id`) REFERENCES `student_list` (`id`) ON DELETE CASCADE;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `student_subject_history`\r\n  ADD CONSTRAINT `student_subject_history_ibfk_1` FOREIGN KEY (`student_id`) REFERENCES `student_list` (`id`) ON DELETE CASCADE;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `subjects_history`\r\n  ADD CONSTRAINT `subjects_history_ibfk_1` FOREIGN KEY (`student_id`) REFERENCES `student_list` (`id`) ON DELETE CASCADE;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `subject_for_report`\n  ADD CONSTRAINT `subject_for_report_ibfk_1` FOREIGN KEY (`student_id`) REFERENCES `student_list` (`id`) ON DELETE CASCADE;"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `user_actions`\n  ADD COLUMN IF NOT EXISTS `role_label` varchar(100) DEFAULT NULL AFTER `role`,\n  ADD COLUMN IF NOT EXISTS `user_category` enum('student','faculty','staff','system') NOT NULL DEFAULT 'staff' AFTER `role_label`,\n  ADD COLUMN IF NOT EXISTS `related_record_type` varchar(100) DEFAULT NULL AFTER `affected_record`,\n  ADD COLUMN IF NOT EXISTS `related_record_id` varchar(100) DEFAULT NULL AFTER `related_record_type`,\n  ADD COLUMN IF NOT EXISTS `status` varchar(50) DEFAULT NULL AFTER `remarks`,\n  ADD INDEX IF NOT EXISTS `idx_user_actions_category_date` (`user_category`,`date_created`),\n  ADD INDEX IF NOT EXISTS `idx_user_actions_role_label` (`role_label`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `users`\n  ADD COLUMN IF NOT EXISTS `last_activity` datetime DEFAULT NULL AFTER `last_login`,\n  ADD INDEX IF NOT EXISTS `idx_users_last_activity` (`last_activity`);"
+  },
+  {
+    "source": "sis_db.sql",
+    "statement": "ALTER TABLE `announcements`\n  ADD COLUMN IF NOT EXISTS `category` varchar(50) NOT NULL DEFAULT 'General' AFTER `content`,\n  ADD COLUMN IF NOT EXISTS `audience` varchar(50) NOT NULL DEFAULT 'All Users' AFTER `category`,\n  ADD COLUMN IF NOT EXISTS `publish_date` date DEFAULT NULL AFTER `audience`,\n  ADD COLUMN IF NOT EXISTS `expiration_date` date DEFAULT NULL AFTER `publish_date`,\n  ADD COLUMN IF NOT EXISTS `source_type` varchar(50) DEFAULT NULL AFTER `status`,\n  ADD COLUMN IF NOT EXISTS `source_id` int(32) DEFAULT NULL AFTER `source_type`,\n  ADD COLUMN IF NOT EXISTS `archived` tinyint(1) NOT NULL DEFAULT 0 AFTER `source_id`,\n  ADD UNIQUE INDEX IF NOT EXISTS `uq_announcements_source` (`source_type`,`source_id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `academic_history`\n  ADD PRIMARY KEY (`id`),\n  ADD KEY `student_id` (`student_id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `acad_info`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `course_list`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `credited_units`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `department_list`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `faculty_subject`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `grade_level`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `school_info`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `section_list`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `semester`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `student_list`\n  ADD PRIMARY KEY (`id`),\n  ADD KEY `student_list_ibfk_1` (`section_id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `student_subject_history`\n  ADD PRIMARY KEY (`id`),\n  ADD KEY `student_subject_history_ibfk_1` (`student_id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `subjects_history`\n  ADD PRIMARY KEY (`id`),\n  ADD KEY `subjects_history_ibfk_1` (`student_id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `subject_for_report`\n  ADD PRIMARY KEY (`id`),\n  ADD KEY `subject_for_report_ibfk_1` (`student_id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `subject_list`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `sub_course`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `system_info`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `transfer_history`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `users`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `year_level`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `academic_history`\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=37;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `acad_info`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `course_list`\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=26;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `credited_units`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `department_list`\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `faculty_subject`\n  MODIFY `id` int(32) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=42;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `grade_level`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `school_info`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `section_list`\n  MODIFY `id` int(32) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=34;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `semester`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `student_list`\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=83;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `student_subject_history`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `subjects_history`\n  MODIFY `id` int(32) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2769;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `subject_for_report`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=42;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `subject_list`\n  MODIFY `id` int(32) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=176;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `sub_course`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `system_info`\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=25;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `transfer_history`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `users`\n  MODIFY `id` int(50) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=18;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `year_level`\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=15;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `academic_history`\n  ADD CONSTRAINT `academic_history_ibfk_1` FOREIGN KEY (`student_id`) REFERENCES `student_list` (`id`) ON DELETE CASCADE;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `student_list`\n  ADD CONSTRAINT `student_list_ibfk_1` FOREIGN KEY (`section_id`) REFERENCES `section_list` (`id`) ON DELETE SET NULL ON UPDATE CASCADE;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `student_subject_history`\n  ADD CONSTRAINT `student_subject_history_ibfk_1` FOREIGN KEY (`student_id`) REFERENCES `student_list` (`id`) ON DELETE CASCADE;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `subjects_history`\n  ADD CONSTRAINT `subjects_history_ibfk_1` FOREIGN KEY (`student_id`) REFERENCES `student_list` (`id`) ON DELETE CASCADE;"
+  },
+  {
+    "source": "sis_db1.sql",
+    "statement": "ALTER TABLE `subject_for_report`\n  ADD CONSTRAINT `subject_for_report_ibfk_1` FOREIGN KEY (`student_id`) REFERENCES `student_list` (`id`) ON DELETE CASCADE;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `academic_history`\n  ADD PRIMARY KEY (`id`),\n  ADD KEY `student_id` (`student_id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `acad_info`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `course_list`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `credited_units`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `department_list`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `faculty_subject`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `grade_level`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `school_info`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `section_list`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `semester`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `student_list`\n  ADD PRIMARY KEY (`id`),\n  ADD KEY `student_list_ibfk_1` (`section_id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `student_subject_history`\n  ADD PRIMARY KEY (`id`),\n  ADD KEY `student_subject_history_ibfk_1` (`student_id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `subjects_history`\n  ADD PRIMARY KEY (`id`),\n  ADD KEY `subjects_history_ibfk_1` (`student_id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `subject_for_report`\n  ADD PRIMARY KEY (`id`),\n  ADD KEY `subject_for_report_ibfk_1` (`student_id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `subject_list`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `sub_course`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `system_info`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `transfer_history`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `users`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `year_level`\n  ADD PRIMARY KEY (`id`);"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `academic_history`\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=337;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `acad_info`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `course_list`\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=26;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `credited_units`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `department_list`\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `faculty_subject`\n  MODIFY `id` int(32) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=40;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `grade_level`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `school_info`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `section_list`\n  MODIFY `id` int(32) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=34;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `semester`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `student_list`\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=238;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `student_subject_history`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `subjects_history`\n  MODIFY `id` int(32) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11749;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `subject_for_report`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1619;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `subject_list`\n  MODIFY `id` int(32) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=387;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `sub_course`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `system_info`\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=25;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `transfer_history`\n  MODIFY `id` int(255) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `users`\n  MODIFY `id` int(50) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=21;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `year_level`\n  MODIFY `id` int(30) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=15;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `academic_history`\n  ADD CONSTRAINT `academic_history_ibfk_1` FOREIGN KEY (`student_id`) REFERENCES `student_list` (`id`) ON DELETE CASCADE;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `student_list`\n  ADD CONSTRAINT `student_list_ibfk_1` FOREIGN KEY (`section_id`) REFERENCES `section_list` (`id`) ON DELETE SET NULL ON UPDATE CASCADE;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `student_subject_history`\n  ADD CONSTRAINT `student_subject_history_ibfk_1` FOREIGN KEY (`student_id`) REFERENCES `student_list` (`id`) ON DELETE CASCADE;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `subjects_history`\n  ADD CONSTRAINT `subjects_history_ibfk_1` FOREIGN KEY (`student_id`) REFERENCES `student_list` (`id`) ON DELETE CASCADE;"
+  },
+  {
+    "source": "sis_db_registrars.sql",
+    "statement": "ALTER TABLE `subject_for_report`\n  ADD CONSTRAINT `subject_for_report_ibfk_1` FOREIGN KEY (`student_id`) REFERENCES `student_list` (`id`) ON DELETE CASCADE;"
+  },
+  {
+    "source": "structured_student_addresses.sql",
+    "statement": "ALTER TABLE student_list\n ADD COLUMN IF NOT EXISTS present_province_code varchar(10) NULL,\n ADD COLUMN IF NOT EXISTS present_municipality_code varchar(10) NULL,\n ADD COLUMN IF NOT EXISTS present_barangay_code varchar(10) NULL,\n ADD COLUMN IF NOT EXISTS permanent_province_code varchar(10) NULL,\n ADD COLUMN IF NOT EXISTS permanent_municipality_code varchar(10) NULL,\n ADD COLUMN IF NOT EXISTS permanent_barangay_code varchar(10) NULL;"
+  },
+  {
+    "source": "transferee_grade_evaluation.sql",
+    "statement": "ALTER TABLE credited_units\n ADD COLUMN IF NOT EXISTS credit_status ENUM('Pending','Credited','Not Credited') NOT NULL DEFAULT 'Pending',\n ADD COLUMN IF NOT EXISTS updated_by INT NULL,\n ADD COLUMN IF NOT EXISTS updated_at DATETIME NULL;"
+  }
+]

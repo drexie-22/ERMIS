@@ -1,7 +1,9 @@
 <?php 
 $user = $conn->query("SELECT * FROM users where id ='".$_settings->userdata('id')."'");
-foreach($user->fetch_array() as $k =>$v){
-	$meta[$k] = $v;
+if($user && $user->num_rows > 0){
+    foreach($user->fetch_array() as $k =>$v){
+    	$meta[$k] = $v;
+    }
 }
 ?>
 <?php if($_settings->chk_flashdata('success')): ?>
@@ -16,12 +18,12 @@ foreach($user->fetch_array() as $k =>$v){
 			<form action="" id="manage-user">	
 				<input type="hidden" name="id" value="<?php echo $_settings->userdata('id') ?>">
 				<div class="form-group">
-					<label for="name">First Name</label>
-					<input type="text" name="firstname" id="firstname" class="form-control" value="<?php echo isset($meta['firstname']) ? $meta['firstname']: '' ?>" required>
+					<label for="firstname">First Name</label>
+					<input type="text" name="firstname" id="firstname" autocomplete="given-name" class="form-control" value="<?php echo isset($meta['firstname']) ? $meta['firstname']: '' ?>" required>
 				</div>
 				<div class="form-group">
-					<label for="name">Last Name</label>
-					<input type="text" name="lastname" id="lastname" class="form-control" value="<?php echo isset($meta['lastname']) ? $meta['lastname']: '' ?>" required>
+					<label for="lastname">Last Name</label>
+					<input type="text" name="lastname" id="lastname" autocomplete="family-name" class="form-control" value="<?php echo isset($meta['lastname']) ? $meta['lastname']: '' ?>" required>
 				</div>
 				<div class="form-group">
 					<label for="username">Username</label>
@@ -142,24 +144,20 @@ var _this = $(this)
             contentType: false,
             processData: false,
             method: 'POST',
-            success: function(resp) {
-                try {
-                    var response = JSON.parse(resp); // Attempt to parse JSON response
-                    if (response.status == 1) {
-                        location.reload(); // Reload the page if successful
-                    } else {
-                        $('#msg').html('<div class="alert alert-danger">Username already exists</div>');
-                    }
-                } catch (e) {
-                    $('#msg').html('<div class="alert alert-danger">An error occurred while processing the request.</div>');
-                } finally {
-                    end_loader(); // End loader animation regardless of success or failure
-					location.reload();
-                }
-            },
+            dataType: 'json',
             error: function() {
                 $('#msg').html('<div class="alert alert-danger">An error occurred while sending the request.</div>');
                 end_loader(); // End loader animation on error
+            },
+            success: function(resp) {
+                if(resp && resp.status == 'success'){
+                    location.reload();
+                }else if(resp && resp.msg){
+                    $('#msg').html('<div class="alert alert-danger">' + resp.msg + '</div>');
+                }else{
+                    $('#msg').html('<div class="alert alert-danger">An error occurred while processing the request.</div>');
+                }
+                end_loader();
             }
         });
     });

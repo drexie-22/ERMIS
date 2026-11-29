@@ -1,0 +1,16 @@
+# Cross-role handoffs
+
+Each row identifies the initiator, prerequisites, exact next action, saved result and failure branch. Full manual procedures are linked by ID.
+
+| Workflow | Initiator and prerequisites | Next role / visible state | Failure / exception | Final outcome |
+|---|---|---|---|---|
+| Regular public enrollment (S01–S04, P12–P14) | Applicant; active curriculum/current year; valid form/account fields | Registrar/Coordinator sees Pending Review; Review → subject selection → Approve | Invalid fields/duplicate stop save; unmet prerequisite prevents selected subject approval; rejection requires Remarks | Approved request, permanent ID if missing, ledger, snapshot, active account |
+| Transferee (P15–P16, P27) | Applicant marks Transferee; Evaluator reviews documents/equivalents | Evaluator sees Pending Evaluation / Returned to Evaluator; Complete & Forward → Coordinator queue | Empty selection cannot complete; Coordinator cannot add outside eligible set; Return requires reason | Approved confirmed subject subset or Rejected |
+| Existing student (P07–P10, P18–P21) | Personnel reuses identity; trusted selected period/course/year | Faculty sees eligible roster candidates after period/enrollment context exists | No snapshot prevents trusted historical enrollment; duplicates skipped; terminal/final-year progression exclusions | Persistent ID with new period records/subjects |
+| Faculty ownership (P29–P31) | Registrar or Faculty adds Subject/Section assignment | Owning Faculty sees Available students and Assigned students | Already claimed student/subject/period excluded; invalid prerequisite/snapshot rejected; used assignment cannot delete | Explicit roster ownership and Portal Instructor |
+| Grades (P32–P37, S09) | Registrar window/restriction; Faculty ownership and valid saved period input | For Verification groups submitted period by Faculty/subject/year/semester | Closed/missing window or locked field blocks Faculty; invalid rows skipped; correction resets release | Three verified valid inputs release calculated grade and GWA |
+| Progression (P21) | Registrar-configured target AY; current master student course/year | Registrar/Coordinator previews grouped eligibility and Details | Already target history skipped; terminal/final year excluded; prerequisite blocks subject only | One level advancement + preserved snapshot + auto eligible subjects |
+| Requirements (P23–P24, S10) | Registrar definitions; Registrar/Coordinator batch membership | Personnel sees Submitted/Pending/Missing; student sees applicable status/file | Missing type disables Manage / Upload; invalid file/type/size/token rejected | Recorded document/status; no autonomous enrollment rejection |
+| Reports (P48–P53) | Authorized role; selected program/period and saved academic data | Output reflects current source/snapshot, approved grade where applicable | Empty data explicitly shown; export failure requires maintainer; no Tally export button | Print/XLSX for eligible reports; Tally view |
+
+For all transactions, a success toast is the confirmation; network failure is not proof of no server commit. Check the record before repeating a decision. See [complete system flow](01_COMPLETE_SYSTEM_FLOW.md) and [business rules](03_BUSINESS_RULES.md).

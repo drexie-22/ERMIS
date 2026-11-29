@@ -1,0 +1,1056 @@
+parameters:
+	ignoreErrors:
+		-
+			message: "#^Method Ajax\\:\\:get_current_deadline\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Ajax.php
+
+		-
+			message: "#^Method Ajax\\:\\:get_dashboard_stats\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Ajax.php
+
+		-
+			message: "#^Method Ajax\\:\\:get_data_versions\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Ajax.php
+
+		-
+			message: "#^Method Ajax\\:\\:get_deadlines\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Ajax.php
+
+		-
+			message: "#^Method Ajax\\:\\:get_enrollment_requests\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Ajax.php
+
+		-
+			message: "#^Method Ajax\\:\\:get_notifications\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Ajax.php
+
+		-
+			message: "#^Method Ajax\\:\\:get_registration_requests\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Ajax.php
+
+		-
+			message: "#^Method Ajax\\:\\:get_student_enrollment_status\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Ajax.php
+
+		-
+			message: "#^Method Ajax\\:\\:get_student_status\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Ajax.php
+
+		-
+			message: "#^Method Ajax\\:\\:mark_notification_read\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Ajax.php
+
+		-
+			message: "#^Property Ajax\\:\\:\\$settings has no type specified\\.$#"
+			count: 1
+			path: classes/Ajax.php
+
+		-
+			message: "#^Property DBConnection\\:\\:\\$conn has no type specified\\.$#"
+			count: 1
+			path: classes/DBConnection.php
+
+		-
+			message: "#^Property DBConnection\\:\\:\\$database has no type specified\\.$#"
+			count: 1
+			path: classes/DBConnection.php
+
+		-
+			message: "#^Property DBConnection\\:\\:\\$host has no type specified\\.$#"
+			count: 1
+			path: classes/DBConnection.php
+
+		-
+			message: "#^Property DBConnection\\:\\:\\$password has no type specified\\.$#"
+			count: 1
+			path: classes/DBConnection.php
+
+		-
+			message: "#^Property DBConnection\\:\\:\\$username has no type specified\\.$#"
+			count: 1
+			path: classes/DBConnection.php
+
+		-
+			message: "#^Method Login\\:\\:employee_login\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Login.php
+
+		-
+			message: "#^Method Login\\:\\:employee_logout\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Login.php
+
+		-
+			message: "#^Method Login\\:\\:index\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Login.php
+
+		-
+			message: "#^Method Login\\:\\:login\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Login.php
+
+		-
+			message: "#^Method Login\\:\\:logout\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Login.php
+
+		-
+			message: "#^Method Login\\:\\:register_student\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Login.php
+
+		-
+			message: "#^Method Login\\:\\:student_login\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Login.php
+
+		-
+			message: "#^Method Login\\:\\:student_logout\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Login.php
+
+		-
+			message: "#^Method Login\\:\\:submit_enrollment_application\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Login.php
+
+		-
+			message: "#^Method Login\\:\\:submit_enrollment_form\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Login.php
+
+		-
+			message: "#^Property Login\\:\\:\\$settings has no type specified\\.$#"
+			count: 1
+			path: classes/Login.php
+
+		-
+			message: "#^Variable \\$email might not be defined\\.$#"
+			count: 1
+			path: classes/Login.php
+
+		-
+			message: "#^Variable \\$password might not be defined\\.$#"
+			count: 5
+			path: classes/Login.php
+
+		-
+			message: "#^Variable \\$username might not be defined\\.$#"
+			count: 3
+			path: classes/Login.php
+
+		-
+			message: "#^Method Master\\:\\:_course_id\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_course_id\\(\\) has parameter \\$course_name with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_course_max_year\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_course_max_year\\(\\) has parameter \\$course_name with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_evaluate_progression\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_evaluate_progression\\(\\) has parameter \\$student with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_evaluate_progression\\(\\) has parameter \\$target_ay with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_evaluate_progression\\(\\) has parameter \\$target_sem with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_is_registrar_year\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_is_registrar_year\\(\\) has parameter \\$ay with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_normalize_code\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_normalize_code\\(\\) has parameter \\$code with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_progression_can_manage\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_reason_label\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_reason_label\\(\\) has parameter \\$code with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_student_failed_codes\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_student_failed_codes\\(\\) has parameter \\$student_id with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_subject_lookup\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_subject_lookup\\(\\) has parameter \\$subject_id with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_subject_result\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_subject_result\\(\\) has parameter \\$sh with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_year_alt\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_year_alt\\(\\) has parameter \\$year_label with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_year_label_from_alt\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:_year_label_from_alt\\(\\) has parameter \\$alt with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:approve_all_grades\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:approve_enrollment\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:approve_grade\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:approve_student_registration\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:approve_subject\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:auto_enroll_subjects\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:auto_update_deadline_statuses\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:capture_err\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:check_deadline_allowed\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:check_deadline_allowed\\(\\) has parameter \\$academic_year with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:check_deadline_allowed\\(\\) has parameter \\$grading_period with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:check_deadline_allowed\\(\\) has parameter \\$semester with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:check_submission_compliance\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:check_submission_compliance\\(\\) has parameter \\$academic_year with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:check_submission_compliance\\(\\) has parameter \\$grading_period with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:check_submission_compliance\\(\\) has parameter \\$semester with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:compute_deadline_status\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:compute_deadline_status\\(\\) has parameter \\$deadline with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:compute_deadline_status\\(\\) has parameter \\$start with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:delete_academic\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:delete_announcement\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:delete_course\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:delete_deadline\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:delete_department\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:delete_faculty_subject\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:delete_position\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:delete_section\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:delete_student\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:delete_student_classroom\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:delete_subject\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:delete_subject_for_report\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:delete_subject_history\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:delete_year\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:edit_subject_for_report\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:generate_student_id\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:generate_student_id\\(\\) has parameter \\$academic_year with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:generate_student_id\\(\\) has parameter \\$course with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:generate_temporary_password\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:get_deadline\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:get_deadline\\(\\) has parameter \\$academic_year with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:get_deadline\\(\\) has parameter \\$grading_period with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:get_deadline\\(\\) has parameter \\$semester with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:get_progression_config\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:get_progression_details\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:get_registration_by_reference\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:get_sections_for_enrollment\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:get_semesters_for_enrollment\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:get_student_registration\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:get_student_section_id\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:get_student_section_id\\(\\) has parameter \\$student_id with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:get_subjects_for_enrollment\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:log_action\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:log_action\\(\\) has parameter \\$action with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:log_action\\(\\) has parameter \\$affected_record with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:log_action\\(\\) has parameter \\$module with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:log_action\\(\\) has parameter \\$remarks with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:notify_all_faculty\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:notify_all_faculty\\(\\) has parameter \\$message with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:notify_all_faculty\\(\\) has parameter \\$title with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:notify_all_faculty\\(\\) has parameter \\$type with no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:progress_preview\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:reject_enrollment\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:reject_student_registration\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:reopen_deadline\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:return_student_registration\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_acad_info\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_academic\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_academic_year_personnel\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_announcement\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_course\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_credited_units\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_deadline\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_department\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_faculty_subject\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_grade\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_grade_act\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_position\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_price\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_record_ssh\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_section\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_student\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_student_classroom\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_student_registration\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_student_subject_history\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_sub_course\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_subject\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_subject_for_report\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_subjects_history\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_transfer_history\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:save_year\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:set_under_review\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:submit_for_verification\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:update_student_progression\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Method Master\\:\\:update_student_status\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Property Master\\:\\:\\$settings has no type specified\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$academic_year might not be defined\\.$#"
+			count: 2
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$category_id might not be defined\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$course_id might not be defined\\.$#"
+			count: 3
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$department_id might not be defined\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$enrollment_coordinator_id might not be defined\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$faculty_id might not be defined\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$id might not be defined\\.$#"
+			count: 19
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$name might not be defined\\.$#"
+			count: 5
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$records_staff_id might not be defined\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$scholarship_coordinator_id might not be defined\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$section_id might not be defined\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$section_name might not be defined\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$semester might not be defined\\.$#"
+			count: 3
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$size might not be defined\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$status might not be defined\\.$#"
+			count: 2
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$student_id might not be defined\\.$#"
+			count: 5
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$subject_code might not be defined\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$subject_id might not be defined\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$year might not be defined\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$year_id might not be defined\\.$#"
+			count: 1
+			path: classes/Master.php
+
+		-
+			message: "#^Variable \\$year_level might not be defined\\.$#"
+			count: 2
+			path: classes/Master.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:check_connection\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:chk_flashdata\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:chk_flashdata\\(\\) has parameter \\$flash with no type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:flashdata\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:flashdata\\(\\) has parameter \\$flash with no type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:info\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:info\\(\\) has parameter \\$field with no type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:load_system_info\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:notify_user\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:notify_user\\(\\) has parameter \\$message with no type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:notify_user\\(\\) has parameter \\$reference_id with no type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:notify_user\\(\\) has parameter \\$title with no type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:notify_user\\(\\) has parameter \\$type with no type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:notify_user\\(\\) has parameter \\$user_id with no type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:sess_des\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:set_flashdata\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:set_flashdata\\(\\) has parameter \\$flash with no type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:set_flashdata\\(\\) has parameter \\$value with no type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:set_info\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:set_info\\(\\) has parameter \\$field with no type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:set_info\\(\\) has parameter \\$value with no type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:set_userdata\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:set_userdata\\(\\) has parameter \\$field with no type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:set_userdata\\(\\) has parameter \\$value with no type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:update_settings_info\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:update_system_info\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:userdata\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method SystemSettings\\:\\:userdata\\(\\) has parameter \\$field with no type specified\\.$#"
+			count: 1
+			path: classes/SystemSettings.php
+
+		-
+			message: "#^Method Users\\:\\:delete_employee\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Users.php
+
+		-
+			message: "#^Method Users\\:\\:delete_users\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Users.php
+
+		-
+			message: "#^Method Users\\:\\:reset_password\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Users.php
+
+		-
+			message: "#^Method Users\\:\\:save_employee\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Users.php
+
+		-
+			message: "#^Method Users\\:\\:save_users\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Users.php
+
+		-
+			message: "#^Method Users\\:\\:toggle_status\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Users.php
+
+		-
+			message: "#^Method Users\\:\\:verify_user\\(\\) has no return type specified\\.$#"
+			count: 1
+			path: classes/Users.php
+
+		-
+			message: "#^Offset 'msg' on array\\{status\\: 'failed', msg\\: non\\-falsy\\-string, err\\: mixed\\}\\|array\\{status\\: 'success', msg\\: non\\-falsy\\-string\\} in isset\\(\\) always exists and is not nullable\\.$#"
+			count: 1
+			path: classes/Users.php
+
+		-
+			message: "#^Property Users\\:\\:\\$settings has no type specified\\.$#"
+			count: 1
+			path: classes/Users.php
+
+		-
+			message: "#^Variable \\$id might not be defined\\.$#"
+			count: 11
+			path: classes/Users.php
+
+		-
+			message: "#^Variable \\$status might not be defined\\.$#"
+			count: 2
+			path: classes/Users.php
+
+		-
+			message: "#^Variable \\$uploaded_img in isset\\(\\) always exists and is not nullable\\.$#"
+			count: 1
+			path: classes/Users.php

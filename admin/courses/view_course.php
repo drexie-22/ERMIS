@@ -1,7 +1,7 @@
 <?php
 require_once('./../../config.php');
 if(isset($_GET['id'])){
-    $qry = $conn->query("SELECT c.*, d.name as department FROM `course_list` c inner join department_list d on c.department_id = d.id where c.id = '{$_GET['id']}'");
+    $qry = $conn->query("SELECT c.* FROM `course_list` c where c.id = '{$_GET['id']}'");
     if($qry->num_rows > 0){
         $res = $qry->fetch_array();
         foreach($res as $k => $v){
@@ -19,8 +19,6 @@ if(isset($_GET['id'])){
 <div class="container-fluid">
     <div class="row">
             <dl>
-                <dt class="text-muted">Department</dt>
-                <dd class='pl-4 fs-4 fw-bold'><?= isset($department) ? $department : 'N/A' ?></dd>
                 <dt class="text-muted">Course</dt>
                 <dd class='pl-4 fs-4 fw-bold'><?= isset($name) ? $name : 'N/A' ?></dd>
                 

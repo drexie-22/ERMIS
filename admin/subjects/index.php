@@ -16,7 +16,7 @@
 	<div class="card-body">
 		<div class="container-fluid">
         <div class="container-fluid">
-			<table class="table table-bordered table-hover table-striped">
+			<table class="table table-bordered table-hover table-striped" id="tableid">
 				<colgroup>
 					<col width="5%">
 					<col width="10%">
@@ -24,6 +24,9 @@
 					<col width="5%">
 					<col width="10%">
 					<col width="35%">
+					<col width="5%">
+					<col width="10%">
+					<col width="5%">
 					<col width="5%">
 				</colgroup>
 				<thead>
@@ -34,13 +37,16 @@
 						<th>Units</th>
                         <th>Pre-Requisite</th>
 						<th>Course</th>
+						<th>Year</th>
+						<th>Semester</th>
+						<th>Status</th>
 						<th>Action</th>
 					</tr>
 				</thead>
 				<tbody>
 					<?php 
 						$i = 1;
-						$qry = $conn->query("SELECT s.*, c.name as course from `subject_list` s inner join course_list c on s.course_id = c.id order by s.id asc ");
+						$qry = $conn->query("SELECT s.*, c.name as course from `subject_list` s inner join course_list c on s.course_id = c.id WHERE s.status = 1 order by s.year_level, s.semester asc");
 						while($row = $qry->fetch_assoc()):
 					?>
 						<tr>
@@ -50,6 +56,20 @@
 							<td class=""><p class="m-0 truncate-1"><?php echo $row['unit'] ?></p></td>
 							<td class=""><p class="m-0 truncate-1"><?php echo $row['prerequisite'] ?></p></td>
 							<td class=""><p class="m-0"><?php echo $row['course'] ?></p></td>
+							<td class=""><p class="m-0"><?php echo $row['year_level'] ?></p></td>
+							<td class=""><p class="m-0"><?php echo $row['semester'] ?></p></td>
+							<td class="text-center">
+								<?php 
+									switch ($row['status']){
+										case 1:
+											echo '<span class="rounded-pill badge badge-success bg-gradient-teal px-3">Active</span>';
+											break;
+										case 0:
+											echo '<span class="rounded-pill badge badge-danger bg-gradient-danger px-3">Inactive</span>';
+											break;
+									}
+								?>
+							</td>
 							<td align="center">
 								 <button type="button" class="btn btn-flat btn-default btn-sm dropdown-toggle dropdown-icon" data-toggle="dropdown">
 				                  		Action
@@ -86,15 +106,30 @@
 			uni_modal("Update Subject Details","subjects/manage_subjects.php?id="+$(this).attr('data-id'))
 		})
 		$('.delete_data').click(function(){
-			_conf("Are you sure to delete this Subject permanently?","delete_subject",[$(this).attr('data-id')])
+			_conf("Are you sure you want to delete this subject? Subjects with academic records will be archived instead.","delete_subject",[$(this).attr('data-id')])
 		})
 		$('.table td, .table th').addClass('py-1 px-2 align-middle')
-		$('.table').dataTable({
-            columnDefs: [
-                { orderable: false, targets: 6 }
-            ],
-        });
+		$('.table').dataTable();
+		/*
+    $('table').DataTable({
+        lengthMenu: [25, 50, 100], // Set the options here
+        // other options...
+    });
+	*/
+    // Remove existing options
+    $('select[name="DataTables_Table_0_length"]').empty();
+
+    // Add new options
+    $('select[name="DataTables_Table_0_length"]').append('<option value="25">25</option>');
+    $('select[name="DataTables_Table_0_length"]').append('<option value="50">50</option>');
+    $('select[name="DataTables_Table_0_length"]').append('<option value="100">100</option>');
 	})
+
+    // Update the DataTable's length when an option is selected
+    $('select[name="DataTables_Table_0_length"]').on('change', function() {
+        var newLength = $(this).val();
+        table.page.len(newLength).draw(); // Update the DataTable with the new length
+    });
 	
 	function delete_subject($id){
 		start_loader();
@@ -118,5 +153,5 @@
 			}
 		})
 	}
-    
+
 </script>

@@ -1,0 +1,542 @@
+[
+  {
+    "file": "admin/announcements/index.php",
+    "controller": "Master",
+    "action": "toggle_announcement_status",
+    "dispatched": true
+  },
+  {
+    "file": "admin/announcements/index.php",
+    "controller": "Master",
+    "action": "delete_announcement",
+    "dispatched": true
+  },
+  {
+    "file": "admin/announcements/manage_announcement.php",
+    "controller": "Master",
+    "action": "save_announcement",
+    "dispatched": true
+  },
+  {
+    "file": "admin/courses/index.php",
+    "controller": "Master",
+    "action": "delete_course",
+    "dispatched": true
+  },
+  {
+    "file": "admin/courses/manage_course.php",
+    "controller": "Master",
+    "action": "save_course",
+    "dispatched": true
+  },
+  {
+    "file": "admin/deadline/index.php",
+    "controller": "Master",
+    "action": "delete_deadline",
+    "dispatched": true
+  },
+  {
+    "file": "admin/deadline/manage_deadline.php",
+    "controller": "Master",
+    "action": "save_deadline",
+    "dispatched": true
+  },
+  {
+    "file": "admin/departments/index.php",
+    "controller": "Master",
+    "action": "delete_department",
+    "dispatched": true
+  },
+  {
+    "file": "admin/departments/manage_department.php",
+    "controller": "Master",
+    "action": "save_department",
+    "dispatched": true
+  },
+  {
+    "file": "admin/enrollment/review.php",
+    "controller": "Ajax",
+    "action": "approve_enrollment",
+    "dispatched": true
+  },
+  {
+    "file": "admin/enrollment/review.php",
+    "controller": "Ajax",
+    "action": "reject_enrollment",
+    "dispatched": true
+  },
+  {
+    "file": "admin/enrollment/review.php",
+    "controller": "Ajax",
+    "action": "return_to_evaluator",
+    "dispatched": true
+  },
+  {
+    "file": "admin/enrollment/review.php",
+    "controller": "Ajax",
+    "action": "set_under_review",
+    "dispatched": true
+  },
+  {
+    "file": "admin/evaluate/enrollment_review.php",
+    "controller": "Ajax",
+    "action": "save_enrollment_evaluation",
+    "dispatched": true
+  },
+  {
+    "file": "admin/evaluate/eval_history.php",
+    "controller": "Master",
+    "action": "delete_record_ssh",
+    "dispatched": false
+  },
+  {
+    "file": "admin/evaluate/eval_history.php",
+    "controller": "Master",
+    "action": "delete_credited",
+    "dispatched": false
+  },
+  {
+    "file": "admin/evaluate/manage_record.php",
+    "controller": "Master",
+    "action": "save_record_ssh",
+    "dispatched": false
+  },
+  {
+    "file": "admin/evaluate/transferee_grades.php",
+    "controller": "Master",
+    "action": "save_transferee_grade",
+    "dispatched": true
+  },
+  {
+    "file": "admin/evaluation_history/manage_credited_unit.php",
+    "controller": "Master",
+    "action": "save_credited_units",
+    "dispatched": false
+  },
+  {
+    "file": "admin/evaluation_history/manage_evaluation_history.php",
+    "controller": "Master",
+    "action": "save_student_subject_history",
+    "dispatched": false
+  },
+  {
+    "file": "admin/evaluation_history/manage_transfer_history.php",
+    "controller": "Master",
+    "action": "save_transfer_history",
+    "dispatched": false
+  },
+  {
+    "file": "admin/faculty/index.php",
+    "controller": "Master",
+    "action": "delete_faculty_subject",
+    "dispatched": true
+  },
+  {
+    "file": "admin/faculty/manage_subject.php",
+    "controller": "Master",
+    "action": "save_faculty_subject",
+    "dispatched": true
+  },
+  {
+    "file": "admin/faculty/view_faculty.php",
+    "controller": "Master",
+    "action": "delete_faculty_subject",
+    "dispatched": true
+  },
+  {
+    "file": "admin/grade/admin_grade.php",
+    "controller": "Master",
+    "action": "approve_grade",
+    "dispatched": true
+  },
+  {
+    "file": "admin/grade/admin_grade.php",
+    "controller": "Master",
+    "action": "approve_subject",
+    "dispatched": true
+  },
+  {
+    "file": "admin/grade/for_verification.php",
+    "controller": "Master",
+    "action": "approve_grade",
+    "dispatched": true
+  },
+  {
+    "file": "admin/grade/for_verification.php",
+    "controller": "Master",
+    "action": "approve_subject",
+    "dispatched": true
+  },
+  {
+    "file": "admin/grade/for_verification.php",
+    "controller": "Master",
+    "action": "approve_all_grades",
+    "dispatched": true
+  },
+  {
+    "file": "admin/grade/manage_grade.php",
+    "controller": "Master",
+    "action": "submit_for_verification",
+    "dispatched": true
+  },
+  {
+    "file": "admin/grade/manage_grade.php",
+    "controller": "Ajax",
+    "action": "evaluate_grading_status",
+    "dispatched": true
+  },
+  {
+    "file": "admin/grade/update_grade.php",
+    "controller": "Master",
+    "action": "save_grade",
+    "dispatched": true
+  },
+  {
+    "file": "admin/grade/update_grade.php",
+    "controller": "Ajax",
+    "action": "get_deadlines",
+    "dispatched": true
+  },
+  {
+    "file": "admin/inc/footer.php",
+    "controller": "Master",
+    "action": "confirm_delete_password",
+    "dispatched": true
+  },
+  {
+    "file": "admin/inc/topBarNav.php",
+    "controller": "Login",
+    "action": "logout",
+    "dispatched": true
+  },
+  {
+    "file": "admin/info/manage_acad_info.php",
+    "controller": "Master",
+    "action": "save_acad_info",
+    "dispatched": true
+  },
+  {
+    "file": "admin/info/manage_acad_info.php",
+    "controller": "Master",
+    "action": "save_academic_year_personnel",
+    "dispatched": true
+  },
+  {
+    "file": "admin/info/manage_grade_act.php",
+    "controller": "Master",
+    "action": "save_grade_act",
+    "dispatched": true
+  },
+  {
+    "file": "admin/login.php",
+    "controller": "Login",
+    "action": "login",
+    "dispatched": true
+  },
+  {
+    "file": "admin/login.php",
+    "controller": "Login",
+    "action": "student_login",
+    "dispatched": true
+  },
+  {
+    "file": "admin/prices/index.php",
+    "controller": "Master",
+    "action": "delete_price",
+    "dispatched": false
+  },
+  {
+    "file": "admin/prices/manage_price.php",
+    "controller": "Master",
+    "action": "save_price",
+    "dispatched": false
+  },
+  {
+    "file": "admin/progression/index.php",
+    "controller": "Master",
+    "action": "get_progression_config",
+    "dispatched": true
+  },
+  {
+    "file": "admin/progression/index.php",
+    "controller": "Master",
+    "action": "progress_preview",
+    "dispatched": true
+  },
+  {
+    "file": "admin/progression/index.php",
+    "controller": "Master",
+    "action": "get_progression_details",
+    "dispatched": true
+  },
+  {
+    "file": "admin/progression/index.php",
+    "controller": "Master",
+    "action": "update_student_progression",
+    "dispatched": true
+  },
+  {
+    "file": "admin/progression/index.php",
+    "controller": "Master",
+    "action": "delete_student_progression",
+    "dispatched": true
+  },
+  {
+    "file": "admin/report/enrollment_remarks.php",
+    "controller": "Master",
+    "action": "edit_student_remarks",
+    "dispatched": false
+  },
+  {
+    "file": "admin/requirements/manage_student_requirement.php",
+    "controller": "Master",
+    "action": "save_student_requirement_checklist",
+    "dispatched": true
+  },
+  {
+    "file": "admin/requirements/manage_submission.php",
+    "controller": "Master",
+    "action": "upload_student_requirement",
+    "dispatched": true
+  },
+  {
+    "file": "admin/requirements/manage_submission.php",
+    "controller": "Master",
+    "action": "update_student_requirement_status",
+    "dispatched": true
+  },
+  {
+    "file": "admin/requirements/manage_type.php",
+    "controller": "Master",
+    "action": "save_requirement_type",
+    "dispatched": true
+  },
+  {
+    "file": "admin/section/enter_students.php",
+    "controller": "Master",
+    "action": "get_section_students",
+    "dispatched": true
+  },
+  {
+    "file": "admin/section/enter_students.php",
+    "controller": "Master",
+    "action": "assign_section_students",
+    "dispatched": true
+  },
+  {
+    "file": "admin/section/index.php",
+    "controller": "Master",
+    "action": "delete_section",
+    "dispatched": true
+  },
+  {
+    "file": "admin/section/manage_section.php",
+    "controller": "Master",
+    "action": "save_section",
+    "dispatched": true
+  },
+  {
+    "file": "admin/students/edit_subject_for_report.php",
+    "controller": "Master",
+    "action": "edit_subject_for_report",
+    "dispatched": true
+  },
+  {
+    "file": "admin/students/index.php",
+    "controller": "Master",
+    "action": "delete_student",
+    "dispatched": true
+  },
+  {
+    "file": "admin/students/manage_academic.php",
+    "controller": "Master",
+    "action": "save_academic",
+    "dispatched": true
+  },
+  {
+    "file": "admin/students/manage_student.php",
+    "controller": "Master",
+    "action": "save_student",
+    "dispatched": true
+  },
+  {
+    "file": "admin/students/manage_subject_history.php",
+    "controller": "Master",
+    "action": "save_subject_for_report",
+    "dispatched": true
+  },
+  {
+    "file": "admin/students/preserved_lists/index.php",
+    "controller": "Master",
+    "action": "delete_student",
+    "dispatched": true
+  },
+  {
+    "file": "admin/students/preserved_lists/studentPerEntry.php",
+    "controller": "Master",
+    "action": "delete_student",
+    "dispatched": true
+  },
+  {
+    "file": "admin/students/studentpercourse.php",
+    "controller": "Master",
+    "action": "delete_student",
+    "dispatched": true
+  },
+  {
+    "file": "admin/students/studentPerEntry.php",
+    "controller": "Master",
+    "action": "delete_student",
+    "dispatched": true
+  },
+  {
+    "file": "admin/students/studentperyear.php",
+    "controller": "Master",
+    "action": "delete_student",
+    "dispatched": true
+  },
+  {
+    "file": "admin/students/update_status.php",
+    "controller": "Master",
+    "action": "update_student_status",
+    "dispatched": true
+  },
+  {
+    "file": "admin/students/view_student.php",
+    "controller": "Master",
+    "action": "delete_academic",
+    "dispatched": true
+  },
+  {
+    "file": "admin/students/view_student.php",
+    "controller": "Master",
+    "action": "delete_student",
+    "dispatched": true
+  },
+  {
+    "file": "admin/students/view_student.php",
+    "controller": "Master",
+    "action": "delete_subject_for_report",
+    "dispatched": true
+  },
+  {
+    "file": "admin/students/view_student.php",
+    "controller": "Master",
+    "action": "auto_enroll_subjects",
+    "dispatched": true
+  },
+  {
+    "file": "admin/subjects/index.php",
+    "controller": "Master",
+    "action": "delete_subject",
+    "dispatched": true
+  },
+  {
+    "file": "admin/subjects/manage_subjects.php",
+    "controller": "Master",
+    "action": "save_subject",
+    "dispatched": true
+  },
+  {
+    "file": "admin/subjects/subjectpercourse.php",
+    "controller": "Master",
+    "action": "delete_subject",
+    "dispatched": true
+  },
+  {
+    "file": "admin/tvet_courses/index.php",
+    "controller": "Master",
+    "action": "delete_sub_course",
+    "dispatched": false
+  },
+  {
+    "file": "admin/tvet_courses/manage_sub_course.php",
+    "controller": "Master",
+    "action": "save_sub_course",
+    "dispatched": false
+  },
+  {
+    "file": "admin/user/index.php",
+    "controller": "Users",
+    "action": "save",
+    "dispatched": true
+  },
+  {
+    "file": "admin/user/list.php",
+    "controller": "Users",
+    "action": "delete",
+    "dispatched": true
+  },
+  {
+    "file": "admin/user/list.php",
+    "controller": "Users",
+    "action": "verify_user",
+    "dispatched": true
+  },
+  {
+    "file": "admin/user/list.php",
+    "controller": "Users",
+    "action": "toggle_status",
+    "dispatched": true
+  },
+  {
+    "file": "admin/user/list.php",
+    "controller": "Users",
+    "action": "reset_password",
+    "dispatched": true
+  },
+  {
+    "file": "admin/user/manage_position.php",
+    "controller": "Master",
+    "action": "save_position",
+    "dispatched": false
+  },
+  {
+    "file": "admin/user/manage_user.php",
+    "controller": "Users",
+    "action": "save",
+    "dispatched": true
+  },
+  {
+    "file": "admin/user/position.php",
+    "controller": "Master",
+    "action": "delete_position",
+    "dispatched": false
+  },
+  {
+    "file": "admin/year/index.php",
+    "controller": "Master",
+    "action": "delete_year",
+    "dispatched": true
+  },
+  {
+    "file": "admin/year/manage_year.php",
+    "controller": "Master",
+    "action": "save_year",
+    "dispatched": true
+  },
+  {
+    "file": "student/apply_enrollment.php",
+    "controller": "Master",
+    "action": "get_semesters_for_enrollment",
+    "dispatched": true
+  },
+  {
+    "file": "student/apply_enrollment.php",
+    "controller": "Login",
+    "action": "submit_enrollment_form",
+    "dispatched": true
+  },
+  {
+    "file": "student/layout.php",
+    "controller": "Login",
+    "action": "student_logout",
+    "dispatched": true
+  },
+  {
+    "file": "student/settings.php",
+    "controller": "Login",
+    "action": "student_logout",
+    "dispatched": true
+  }
+]

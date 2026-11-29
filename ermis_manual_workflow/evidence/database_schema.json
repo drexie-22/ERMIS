@@ -1,0 +1,3227 @@
+{
+    "database": "sis_db_manual",
+    "tables": {
+        "acad_info": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(255)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "school_year",
+                    "type": "varchar(256)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "semester",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 1
+        },
+        "academic_history": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(30)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "student_id",
+                    "type": "int(30)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "dor",
+                    "type": "date",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                },
+                {
+                    "name": "course",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "semester",
+                    "type": "varchar(200)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "year",
+                    "type": "varchar(200)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "school_year",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "status",
+                    "type": "int(10)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "1"
+                },
+                {
+                    "name": "end_status",
+                    "type": "tinyint(3)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "0"
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 1
+        },
+        "academic_year_personnel": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "academic_year",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "semester",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "enrollment_coordinator_id",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "enrollment_coordinator_designation",
+                    "type": "varchar(255)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": "Enrollment Coordinator"
+                },
+                {
+                    "name": "records_staff_id",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "records_staff_designation",
+                    "type": "varchar(255)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": "Records Staff"
+                },
+                {
+                    "name": "scholarship_coordinator_id",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "scholarship_coordinator_designation",
+                    "type": "varchar(255)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": "Scholarship Coordinator"
+                },
+                {
+                    "name": "date_assigned",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                }
+            ],
+            "rows": 5
+        },
+        "add_drop_requests": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "student_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "type",
+                    "type": "enum('Add','Drop')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "subject_code",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "reason",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "status",
+                    "type": "enum('Pending','Approved','Rejected')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "Pending"
+                },
+                {
+                    "name": "remarks",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "reviewed_by",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "date_reviewed",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 0
+        },
+        "announcements": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "title",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "content",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "category",
+                    "type": "varchar(50)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "General"
+                },
+                {
+                    "name": "audience",
+                    "type": "varchar(50)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "All Users"
+                },
+                {
+                    "name": "publish_date",
+                    "type": "date",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "expiration_date",
+                    "type": "date",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "posted_by",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "status",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "1"
+                },
+                {
+                    "name": "source_type",
+                    "type": "varchar(50)",
+                    "nullable": "YES",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "source_id",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "archived",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "0"
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 10
+        },
+        "course_list": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(30)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "name",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "description",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "status",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "1"
+                },
+                {
+                    "name": "delete_flag",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "0"
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 5
+        },
+        "credited_units": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(255)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "student_id",
+                    "type": "int(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "subject_id",
+                    "type": "int(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "final_grade",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "credit_status",
+                    "type": "enum('Pending','Credited','Not Credited')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "Pending"
+                },
+                {
+                    "name": "updated_by",
+                    "type": "int(11)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "updated_at",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 2
+        },
+        "department_list": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(30)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "name",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "description",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "status",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "1"
+                },
+                {
+                    "name": "delete_flag",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "0"
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 3
+        },
+        "employee_list": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "code",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "firstname",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "middlename",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "lastname",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "email",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "password",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "avatar",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "position",
+                    "type": "varchar(255)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "status",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "1"
+                },
+                {
+                    "name": "delete_flag",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "0"
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 0
+        },
+        "enrollment_evaluation_events": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "request_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "event_type",
+                    "type": "varchar(80)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "from_status",
+                    "type": "varchar(80)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "to_status",
+                    "type": "varchar(80)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "remarks",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "actor_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                }
+            ],
+            "rows": 3
+        },
+        "enrollment_evaluation_subjects": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "event_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "subject_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                }
+            ],
+            "rows": 10
+        },
+        "enrollment_request_subjects": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "request_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "subject_code",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "selection_stage",
+                    "type": "enum('evaluation','approval')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "approval"
+                },
+                {
+                    "name": "selection_status",
+                    "type": "enum('eligible','confirmed','removed')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "eligible"
+                },
+                {
+                    "name": "selected_by",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 71
+        },
+        "enrollment_requests": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "student_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "student_type",
+                    "type": "enum('regular','transferee')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "regular"
+                },
+                {
+                    "name": "academic_year",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "semester",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "total_units",
+                    "type": "int(11)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "0"
+                },
+                {
+                    "name": "status",
+                    "type": "enum('Draft','Submitted','Under Review','Pending Review','Pending Evaluation','Evaluation in Progress','Evaluated','Forwarded to Enrollment Coordinator','Pending Approval','Returned to Evaluator','Approved','Rejected')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "Pending Review"
+                },
+                {
+                    "name": "enrollment_source",
+                    "type": "varchar(50)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "remarks",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "reviewed_by",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "date_reviewed",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 19
+        },
+        "ermis_migrations": {
+            "columns": [
+                {
+                    "name": "name",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "applied_at",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                }
+            ],
+            "rows": 1
+        },
+        "faculty_student_subject": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "bigint(20) unsigned",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "faculty_subject_id",
+                    "type": "int(11)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "faculty_id",
+                    "type": "int(11)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "student_id",
+                    "type": "int(11)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "subject_id",
+                    "type": "int(11)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "academic_year",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "semester",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                }
+            ],
+            "rows": 16
+        },
+        "faculty_subject": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "faculty_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "subject_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "section_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 34
+        },
+        "grade_level": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(255)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "grade",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "alt",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 6
+        },
+        "grade_submission_deadlines": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "academic_year",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "semester",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "grading_period",
+                    "type": "enum('Prelim','Midterm','Final')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "start_date",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "deadline",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "status",
+                    "type": "enum('Upcoming','Open','Closed')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "Upcoming"
+                },
+                {
+                    "name": "closed_notified",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "0"
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 10
+        },
+        "grading_restriction": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(11)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "prelim",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "1"
+                },
+                {
+                    "name": "midterm",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "1"
+                },
+                {
+                    "name": "final",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "1"
+                },
+                {
+                    "name": "finalgrade",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "1"
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 1
+        },
+        "position_list": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "name",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "UNI",
+                    "default": null
+                },
+                {
+                    "name": "description",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "status",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "1"
+                },
+                {
+                    "name": "delete_flag",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "0"
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 4
+        },
+        "requirement_types": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "name",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "description",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "applicable_student_type",
+                    "type": "varchar(50)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": "All Students"
+                },
+                {
+                    "name": "is_required",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "1"
+                },
+                {
+                    "name": "academic_year_id",
+                    "type": "varchar(255)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "semester",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "deadline",
+                    "type": "date",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "status",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": "1"
+                },
+                {
+                    "name": "delete_flag",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "0"
+                },
+                {
+                    "name": "created_by",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 7
+        },
+        "school_info": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(255)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "school_name",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "address",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "telephone_number",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "cp_number",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "email_ad",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "institution_code",
+                    "type": "int(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 1
+        },
+        "section_list": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "course_id",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "year_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "section_name",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 56
+        },
+        "semester": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(255)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "semester",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "alt",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 4
+        },
+        "student_list": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(30)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "student_id",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "UNI",
+                    "default": null
+                },
+                {
+                    "name": "firstname",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "middlename",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "lastname",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "course",
+                    "type": "varchar(255)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "year",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "student_type",
+                    "type": "enum('regular','transferee')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "regular"
+                },
+                {
+                    "name": "section_id",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "gender",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "civil_status",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "nationality",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "religion",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "email",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "avatar",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "fb_name",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "contact",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "birthplace",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "present_address",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "permanent_address",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "dob",
+                    "type": "date",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "admission_cred",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "nstp_number",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "elem_name",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "elem_address",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "elem_year",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "strand_name",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "hs_name",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "hs_address",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "hs_year",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "shs_name",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "shs_address",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "shs_year",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "vocational_name",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "vocational_address",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "vocational_year",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "college_name",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "college_address",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "college_year",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "course_name",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "father_name",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "father_address",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "father_occupation",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "father_number",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "mother_name",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "mother_address",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "mother_occupation",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "mother_number",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "guardian_name",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "guardian_address",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "guardian_relationship",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "guardian_occupation",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "guardian_number",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "preferred_contact",
+                    "type": "int(10)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "1"
+                },
+                {
+                    "name": "status",
+                    "type": "int(10)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "0"
+                },
+                {
+                    "name": "remarks",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "Enrolled"
+                },
+                {
+                    "name": "delete_flag",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "0"
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "present_province_code",
+                    "type": "varchar(10)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "present_municipality_code",
+                    "type": "varchar(10)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "present_barangay_code",
+                    "type": "varchar(10)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "permanent_province_code",
+                    "type": "varchar(10)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "permanent_municipality_code",
+                    "type": "varchar(10)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "permanent_barangay_code",
+                    "type": "varchar(10)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 21
+        },
+        "student_notifications": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "student_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "title",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "message",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "type",
+                    "type": "enum('enrollment','grade','add_drop','announcement','system')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "system"
+                },
+                {
+                    "name": "is_read",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "0"
+                },
+                {
+                    "name": "reference_id",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                }
+            ],
+            "rows": 33
+        },
+        "student_progression": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "student_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "academic_year",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "semester",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "First Semester"
+                },
+                {
+                    "name": "course",
+                    "type": "varchar(255)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "from_year_level",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "to_year_level",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "eligibility",
+                    "type": "enum('eligible','not_eligible','already_processed','excluded','final_year')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "not_eligible"
+                },
+                {
+                    "name": "reasons",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "failed_subjects",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "prereq_violations",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "processed",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "0"
+                },
+                {
+                    "name": "date_processed",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 12
+        },
+        "student_registrations": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "reference_number",
+                    "type": "varchar(50)",
+                    "nullable": "NO",
+                    "key": "UNI",
+                    "default": null
+                },
+                {
+                    "name": "firstname",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "middlename",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "lastname",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "suffix",
+                    "type": "varchar(50)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "gender",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "dob",
+                    "type": "date",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "civil_status",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "nationality",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "email",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "contact",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "present_address",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "permanent_address",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "course",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "academic_year",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "semester",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "parent_name",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "parent_relationship",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "parent_contact",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "documents",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "status",
+                    "type": "enum('Pending Review','Under Review','Approved','Rejected','Returned for Correction')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "Pending Review"
+                },
+                {
+                    "name": "remarks",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "student_id",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "student_list_id",
+                    "type": "int(30)",
+                    "nullable": "YES",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "user_account_id",
+                    "type": "int(30)",
+                    "nullable": "YES",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "reviewed_by",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "date_reviewed",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 6
+        },
+        "student_requirements": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "student_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "requirement_type_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "file_path",
+                    "type": "varchar(255)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "original_filename",
+                    "type": "varchar(255)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "status",
+                    "type": "enum('Not Submitted','Submitted','Under Review','Verified','Rejected','Needs Resubmission','Not Applicable')",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": "Not Submitted"
+                },
+                {
+                    "name": "remarks",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "submitted_at",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "verified_by",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "verified_at",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "uploaded_by",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "academic_year",
+                    "type": "varchar(255)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "semester",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "archived",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": "0"
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 2
+        },
+        "student_section_assignments": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "student_id",
+                    "type": "int(30)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "section_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "academic_year",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "semester",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "assigned_by",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 6
+        },
+        "student_subject_history": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(255)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "student_id",
+                    "type": "int(255)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "subject_code",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "descriptive_title",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "final_grades",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "units",
+                    "type": "tinyint(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 0
+        },
+        "sub_course": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(255)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "course_id",
+                    "type": "int(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "name",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "description",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "status",
+                    "type": "tinyint(10)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "1"
+                }
+            ],
+            "rows": 0
+        },
+        "subject_for_report": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(255)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "student_id",
+                    "type": "int(255)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "section_id",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "subject_code",
+                    "type": "int(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "semester",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "year_level",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "academic_year",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 96
+        },
+        "subject_list": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "code",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "title",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "unit",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "prerequisite",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "course_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "year_level",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "semester",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "status",
+                    "type": "int(10)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "1"
+                }
+            ],
+            "rows": 167
+        },
+        "subjects_history": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "student_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "subject_code",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "prelim_grade",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "midterm_grade",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "initial_grade",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "final_grade_1",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "final_grade_2",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "reenroll_1",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "reenroll_2",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "reenroll_3",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "reenroll_4",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "semester",
+                    "type": "varchar(200)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "year_level",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "academic_year",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "input_semester",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "input_academic_year",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "completion_1",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "completion_2",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "remarks",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "verification_status",
+                    "type": "enum('pending','verified','approved')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "pending"
+                },
+                {
+                    "name": "prelim_verification_status",
+                    "type": "enum('pending','submitted','verified')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "pending"
+                },
+                {
+                    "name": "prelim_submitted_by",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "midterm_verification_status",
+                    "type": "enum('pending','submitted','verified')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "pending"
+                },
+                {
+                    "name": "midterm_submitted_by",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "finals_verification_status",
+                    "type": "enum('pending','submitted','verified')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "pending"
+                },
+                {
+                    "name": "finals_submitted_by",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "final_approval_status",
+                    "type": "enum('pending','approved')",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": "pending"
+                },
+                {
+                    "name": "final_approved_by",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "final_approved_at",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 99
+        },
+        "system_info": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(30)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "meta_field",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "meta_value",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 12
+        },
+        "transfer_history": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(255)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "student_id",
+                    "type": "int(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "previous_school",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "previous_course",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 0
+        },
+        "user_actions": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "user_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "role",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "role_label",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "user_category",
+                    "type": "enum('student','faculty','staff','system')",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": "staff"
+                },
+                {
+                    "name": "module",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "action",
+                    "type": "varchar(100)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "affected_record",
+                    "type": "varchar(255)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "related_record_type",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "related_record_id",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "remarks",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "status",
+                    "type": "varchar(50)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "ip_address",
+                    "type": "varchar(45)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": "current_timestamp()"
+                }
+            ],
+            "rows": 268
+        },
+        "user_notifications": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "user_id",
+                    "type": "int(32)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "title",
+                    "type": "varchar(255)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "message",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "type",
+                    "type": "enum('grade_verification','grade_approval','grade_deadline','enrollment','add_drop','registration','system')",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "system"
+                },
+                {
+                    "name": "is_read",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "0"
+                },
+                {
+                    "name": "reference_id",
+                    "type": "int(32)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "date_created",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                }
+            ],
+            "rows": 193
+        },
+        "users": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(50)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "firstname",
+                    "type": "varchar(250)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "middlename",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "lastname",
+                    "type": "varchar(250)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "username",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "email",
+                    "type": "varchar(254)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "password",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "temporary_password",
+                    "type": "varchar(255)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "avatar",
+                    "type": "text",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "last_login",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "last_activity",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "MUL",
+                    "default": null
+                },
+                {
+                    "name": "type",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "MUL",
+                    "default": "0"
+                },
+                {
+                    "name": "status",
+                    "type": "int(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "1"
+                },
+                {
+                    "name": "must_change_password",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "1"
+                },
+                {
+                    "name": "student_list_id",
+                    "type": "int(50)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "date_added",
+                    "type": "datetime",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": "current_timestamp()"
+                },
+                {
+                    "name": "date_updated",
+                    "type": "datetime",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 27
+        },
+        "year_level": {
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "int(30)",
+                    "nullable": "NO",
+                    "key": "PRI",
+                    "default": null
+                },
+                {
+                    "name": "year",
+                    "type": "text",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "alt",
+                    "type": "varchar(100)",
+                    "nullable": "YES",
+                    "key": "",
+                    "default": null
+                },
+                {
+                    "name": "delete_flag",
+                    "type": "tinyint(1)",
+                    "nullable": "NO",
+                    "key": "",
+                    "default": null
+                }
+            ],
+            "rows": 4
+        }
+    }
+}

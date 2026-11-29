@@ -1,0 +1,145 @@
+{
+    "BSCS": {
+        "enrolled": [
+            {
+                "id": 13,
+                "code": "OOP",
+                "title": "Objective Oriented Programming"
+            },
+            {
+                "id": 17,
+                "code": "PATHFit 3",
+                "title": "Physical activities Towards Health and Fitness 3: Martial Arts"
+            },
+            {
+                "id": 19,
+                "code": "Gen Elect 3",
+                "title": "Gender and Society"
+            },
+            {
+                "id": 20,
+                "code": "DLD",
+                "title": "Digital Logic Design"
+            },
+            {
+                "id": 22,
+                "code": "Hum 1 ",
+                "title": "Understanding the Self"
+            },
+            {
+                "id": 24,
+                "code": "DSA",
+                "title": "Data Structures and Algorithms "
+            },
+            {
+                "id": 25,
+                "code": "SE 1",
+                "title": "Software Engineering 1"
+            }
+        ],
+        "blocked": []
+    },
+    "BSCrim": {
+        "enrolled": [
+            {
+                "id": 77,
+                "code": "CDI 1",
+                "title": "Fundamentals of Criminal Investigation and Intelligence"
+            },
+            {
+                "id": 83,
+                "code": "LEA 1",
+                "title": "Law Enforcement Organization and Administration (Inter-Agency Approach)"
+            },
+            {
+                "id": 91,
+                "code": "Crim 2",
+                "title": "Theories of Crime Causation"
+            },
+            {
+                "id": 97,
+                "code": "Hum 4",
+                "title": "Art Appreciation"
+            },
+            {
+                "id": 99,
+                "code": "Soc Sci 2",
+                "title": "Science Technology and Society"
+            },
+            {
+                "id": 101,
+                "code": "Rizal",
+                "title": "The Life and Works of Rizal"
+            },
+            {
+                "id": 103,
+                "code": "PATHFit 3",
+                "title": "Physical Activities Towards Health and Fitness 3: Fundamental of Martial Arts"
+            }
+        ],
+        "blocked": [
+            {
+                "id": 88,
+                "subject": "LEA 2 - Comparative Models in Policing",
+                "prerequisite": "LEA 1",
+                "status": "missing",
+                "message": "Prerequisite is missing from the academic record: LEA 1.",
+                "requirements": [
+                    {
+                        "type": "subject",
+                        "label": "LEA 1",
+                        "subject_ids": [
+                            83
+                        ]
+                    }
+                ],
+                "failed_requirements": [
+                    {
+                        "label": "LEA 1",
+                        "status": "missing"
+                    }
+                ]
+            }
+        ]
+    },
+    "BSHM": {
+        "enrolled": [
+            {
+                "id": 136,
+                "code": "THC 105",
+                "title": "Philippine Culture and Tourism Geography"
+            },
+            {
+                "id": 139,
+                "code": "HPC 102 ",
+                "title": "Kitchen Essentials and Basic Food Production"
+            },
+            {
+                "id": 144,
+                "code": "HPC 103",
+                "title": "Applied Business Tools and Technologies"
+            },
+            {
+                "id": 147,
+                "code": "Elect 1 ",
+                "title": "Fundamentals of Food Science and Technology"
+            },
+            {
+                "id": 149,
+                "code": "Hum 1 ",
+                "title": "Understanding Self"
+            },
+            {
+                "id": 150,
+                "code": "Gen Elect 3 ",
+                "title": "Gender and Society "
+            },
+            {
+                "id": 153,
+                "code": "PATHFit 3",
+                "title": "Physical Activities Towards Health and Fitness 3: Martial Arts"
+            }
+        ],
+        "blocked": []
+    }
+}

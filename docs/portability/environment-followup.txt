@@ -1,0 +1,7 @@
+﻿Follow-up local connectivity check outside the restricted sandbox (2026-10-02):
+- curl HEAD http://localhost/rmis/dist/js/script.js: exit 7, connection to localhost:80 refused.
+- tools/system_check.php: database connection failed, mysqli code 2002.
+- GD and ZIP remain disabled in the loaded PHP CLI configuration.
+- Session storage: PASS outside the restricted sandbox. The earlier failure was a sandbox filesystem-access limitation, not proof of an invalid XAMPP session directory.
+- Apache processes were visible, but no accessible HTTP listener was verified. Do not equate this with proof that Apache is stopped.
+- No database data or schema was modified by these checks.

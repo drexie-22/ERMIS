@@ -41,7 +41,7 @@
 				<tbody>
 					<?php 
 						$i = 1;
-						$qry = $conn->query("SELECT c.* from `course_list` c where c.delete_flag = 0 order by c.`name` asc ");
+						$qry = $conn->query("SELECT c.* from `course_list` c where c.delete_flag = 0 AND `description` != 'TVET' order by c.`name` asc ");
 						//$qry = $conn->query("SELECT c.*, c.description FROM `course_list` c INNER JOIN department_list d ON c.department_id = d.id WHERE c.delete_flag = 0 ORDER BY course_year ASC");
 						while($row = $qry->fetch_assoc()):
 					?>
@@ -99,7 +99,7 @@
 			uni_modal("Update Course Details","courses/manage_course.php?id="+$(this).attr('data-id'))
 		})
 		$('.delete_data').click(function(){
-			_conf("Are you sure to delete this Course permanently?","delete_course",[$(this).attr('data-id')])
+			_conf("Are you sure you want to archive this course? Existing academic records will be preserved.","delete_course",[$(this).attr('data-id')])
 		})
 		$('.table td, .table th').addClass('py-1 px-2 align-middle')
 		$('.table').dataTable({

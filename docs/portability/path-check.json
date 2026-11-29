@@ -1,0 +1,84 @@
+{
+  "missing": [
+    {
+      "file": "admin\\inc\\defaultNav.php",
+      "line": 4,
+      "target": "index3.html",
+      "kind": "base_url asset/route"
+    },
+    {
+      "file": "admin\\inc\\defaultNav.php",
+      "line": 5,
+      "target": "dist/img/AdminLTELogo.png",
+      "kind": "base_url asset/route"
+    },
+    {
+      "file": "admin\\inc\\defaultNav.php",
+      "line": 82,
+      "target": "dist/img/user1-128x128.jpg",
+      "kind": "base_url asset/route"
+    },
+    {
+      "file": "admin\\inc\\defaultNav.php",
+      "line": 98,
+      "target": "dist/img/user8-128x128.jpg",
+      "kind": "base_url asset/route"
+    },
+    {
+      "file": "admin\\inc\\defaultNav.php",
+      "line": 114,
+      "target": "dist/img/user3-128x128.jpg",
+      "kind": "base_url asset/route"
+    },
+    {
+      "file": "admin\\inc\\defaultNav.php",
+      "line": 17,
+      "target": "admin\\inc\\index3.html",
+      "kind": "relative asset (caller URL may differ)"
+    },
+    {
+      "file": "inc\\defaultNav.php",
+      "line": 4,
+      "target": "index3.html",
+      "kind": "base_url asset/route"
+    },
+    {
+      "file": "inc\\defaultNav.php",
+      "line": 5,
+      "target": "dist/img/AdminLTELogo.png",
+      "kind": "base_url asset/route"
+    },
+    {
+      "file": "inc\\defaultNav.php",
+      "line": 82,
+      "target": "dist/img/user1-128x128.jpg",
+      "kind": "base_url asset/route"
+    },
+    {
+      "file": "inc\\defaultNav.php",
+      "line": 98,
+      "target": "dist/img/user8-128x128.jpg",
+      "kind": "base_url asset/route"
+    },
+    {
+      "file": "inc\\defaultNav.php",
+      "line": 114,
+      "target": "dist/img/user3-128x128.jpg",
+      "kind": "base_url asset/route"
+    },
+    {
+      "file": "inc\\defaultNav.php",
+      "line": 17,
+      "target": "inc\\index3.html",
+      "kind": "relative asset (caller URL may differ)"
+    },
+    {
+      "file": "initialize.php",
+      "line": 4,
+      "target": "config.local.php",
+      "kind": "include"
+    }
+  ],
+  "case_mismatches": [],
+  "dynamic_includes": []
+}

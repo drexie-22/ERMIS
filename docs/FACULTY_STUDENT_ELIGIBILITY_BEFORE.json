@@ -1,0 +1,789 @@
+{
+    "period": {
+        "school_year": "2026-2027",
+        "semester": "First Semester"
+    },
+    "assignments": [
+        {
+            "id": "28",
+            "faculty_id": "15",
+            "section_id": "31",
+            "subject_id": "172",
+            "code": "Hum 3",
+            "title": "Reading in Philippine History",
+            "year_level": "3rd Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Hospitality Management",
+            "matching_academic_students": 10,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "32",
+            "faculty_id": "14",
+            "section_id": "30",
+            "subject_id": "156",
+            "code": "THC 110",
+            "title": "Entrepreneurship in Tourism and Hospitality",
+            "year_level": "4th Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Hospitality Management",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "37",
+            "faculty_id": "14",
+            "section_id": "20",
+            "subject_id": "1",
+            "code": "Comp 1",
+            "title": "Introduction to Computing",
+            "year_level": "1st Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Computer Science",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "39",
+            "faculty_id": "17",
+            "section_id": "20",
+            "subject_id": "2",
+            "code": "CP 1",
+            "title": "Computer Programming 1 (Fundamentals of Programming)",
+            "year_level": "1st Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Computer Science",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "42",
+            "faculty_id": "15",
+            "section_id": "24",
+            "subject_id": "1",
+            "code": "Comp 1",
+            "title": "Introduction to Computing",
+            "year_level": "1st Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Computer Science",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "43",
+            "faculty_id": "11",
+            "section_id": "21",
+            "subject_id": "1",
+            "code": "Comp 1",
+            "title": "Introduction to Computing",
+            "year_level": "1st Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Computer Science",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "44",
+            "faculty_id": "19",
+            "section_id": "31",
+            "subject_id": "145",
+            "code": "NSTP 2",
+            "title": "Civic Welfare Traning Service 2",
+            "year_level": "1st Year",
+            "semester": "Second Semester",
+            "course": "Bachelor of Science in Hospitality Management",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "46",
+            "faculty_id": "19",
+            "section_id": "32",
+            "subject_id": "142",
+            "code": "Gen Elect 2",
+            "title": "Environmental Science",
+            "year_level": "1st Year",
+            "semester": "Second Semester",
+            "course": "Bachelor of Science in Hospitality Management",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "47",
+            "faculty_id": "19",
+            "section_id": "22",
+            "subject_id": "30",
+            "code": "NC",
+            "title": "Network and Communications",
+            "year_level": "2nd Year",
+            "semester": "Second Semester",
+            "course": "Bachelor of Science in Computer Science",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "48",
+            "faculty_id": "19",
+            "section_id": "22",
+            "subject_id": "45",
+            "code": "Hum 3",
+            "title": "Readings in Philippine History",
+            "year_level": "3rd Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Computer Science",
+            "matching_academic_students": 10,
+            "counts": {
+                "ledger_students": "1",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "49",
+            "faculty_id": "19",
+            "section_id": "30",
+            "subject_id": "163",
+            "code": "HPC 107",
+            "title": "Ergonomics and Facilities Planning for the Hospitality Industry",
+            "year_level": "4th Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Hospitality Management",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "50",
+            "faculty_id": "19",
+            "section_id": "27",
+            "subject_id": "102",
+            "code": "Crim 6",
+            "title": "Dispute Resolution and Crises/ Incidents Management",
+            "year_level": "4th Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Criminology",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "51",
+            "faculty_id": "19",
+            "section_id": "30",
+            "subject_id": "160",
+            "code": "HPC 106",
+            "title": "Introduction to Meeting, Incentives, Conferences and Event (MICE) Management",
+            "year_level": "4th Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Hospitality Management",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "52",
+            "faculty_id": "19",
+            "section_id": "30",
+            "subject_id": "164",
+            "code": "HPC 108 ",
+            "title": "Research in Hospitality",
+            "year_level": "4th Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Hospitality Management",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "53",
+            "faculty_id": "19",
+            "section_id": "32",
+            "subject_id": "156",
+            "code": "THC 110",
+            "title": "Entrepreneurship in Tourism and Hospitality",
+            "year_level": "4th Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Hospitality Management",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "54",
+            "faculty_id": "19",
+            "section_id": "27",
+            "subject_id": "109",
+            "code": "CDI 7",
+            "title": "Vice and Drug Education and Control",
+            "year_level": "4th Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Criminology",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "55",
+            "faculty_id": "19",
+            "section_id": "27",
+            "subject_id": "119",
+            "code": "CDI 8",
+            "title": "Technical English 2 (Legal Forms)",
+            "year_level": "4th Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Criminology",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "56",
+            "faculty_id": "11",
+            "section_id": "20",
+            "subject_id": "6",
+            "code": "DS 1",
+            "title": "Discrete Structures 1",
+            "year_level": "1st Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Computer Science",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "57",
+            "faculty_id": "11",
+            "section_id": "24",
+            "subject_id": "2",
+            "code": "CP 1",
+            "title": "Computer Programming 1 (Fundamentals of Programming)",
+            "year_level": "1st Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Computer Science",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "59",
+            "faculty_id": "19",
+            "section_id": "27",
+            "subject_id": "128",
+            "code": "ABM 101",
+            "title": "Applied Economics**",
+            "year_level": "1st Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Hospitality Management",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "61",
+            "faculty_id": "32",
+            "section_id": "30",
+            "subject_id": "129",
+            "code": "THC 102",
+            "title": "Risk Management as Applied to Safety Security and Sanitation",
+            "year_level": "1st Year",
+            "semester": "Second Semester",
+            "course": "Bachelor of Science in Hospitality Management",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "64",
+            "faculty_id": "32",
+            "section_id": "32",
+            "subject_id": "38",
+            "code": "Practicum",
+            "title": "On-The-Job Training (300 Hours)",
+            "year_level": "2nd Year",
+            "semester": "Summer",
+            "course": "Bachelor of Science in Computer Science",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "65",
+            "faculty_id": "32",
+            "section_id": "30",
+            "subject_id": "175",
+            "code": "Practicum 2",
+            "title": "Internship in Food Service Industry (400 Hours)",
+            "year_level": "4th Year",
+            "semester": "Second Semester",
+            "course": "Bachelor of Science in Hospitality Management",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "66",
+            "faculty_id": "43",
+            "section_id": "30",
+            "subject_id": "175",
+            "code": "Practicum 2",
+            "title": "Internship in Food Service Industry (400 Hours)",
+            "year_level": "4th Year",
+            "semester": "Second Semester",
+            "course": "Bachelor of Science in Hospitality Management",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "67",
+            "faculty_id": "43",
+            "section_id": "30",
+            "subject_id": "156",
+            "code": "THC 110",
+            "title": "Entrepreneurship in Tourism and Hospitality",
+            "year_level": "4th Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Hospitality Management",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "68",
+            "faculty_id": "43",
+            "section_id": "30",
+            "subject_id": "168",
+            "code": "Elect 5",
+            "title": "Front Office Operation",
+            "year_level": "4th Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Hospitality Management",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "69",
+            "faculty_id": "43",
+            "section_id": "30",
+            "subject_id": "141",
+            "code": "HPC 104",
+            "title": "Fundamentals in Food Service Operations",
+            "year_level": "2nd Year",
+            "semester": "Second Semester",
+            "course": "Bachelor of Science in Hospitality Management",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "70",
+            "faculty_id": "43",
+            "section_id": "34",
+            "subject_id": "1",
+            "code": "Comp 1",
+            "title": "Introduction to Computing",
+            "year_level": "1st Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Computer Science",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "71",
+            "faculty_id": "43",
+            "section_id": "34",
+            "subject_id": "2",
+            "code": "CP 1",
+            "title": "Computer Programming 1 (Fundamentals of Programming)",
+            "year_level": "1st Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Computer Science",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "72",
+            "faculty_id": "11",
+            "section_id": "34",
+            "subject_id": "7",
+            "code": "Comm 1",
+            "title": "Purposive Communication",
+            "year_level": "1st Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Computer Science",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "73",
+            "faculty_id": "43",
+            "section_id": "64",
+            "subject_id": "71",
+            "code": "Gen Elect 3",
+            "title": "Gender and Society",
+            "year_level": "1st Year",
+            "semester": "Second Semester",
+            "course": "Bachelor of Science in Criminology",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "74",
+            "faculty_id": "43",
+            "section_id": "61",
+            "subject_id": "175",
+            "code": "Practicum 2",
+            "title": "Internship in Food Service Industry (400 Hours)",
+            "year_level": "4th Year",
+            "semester": "Second Semester",
+            "course": "Bachelor of Science in Hospitality Management",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "75",
+            "faculty_id": "43",
+            "section_id": "34",
+            "subject_id": "6",
+            "code": "DS 1",
+            "title": "Discrete Structures 1",
+            "year_level": "1st Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Computer Science",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "76",
+            "faculty_id": "82",
+            "section_id": "34",
+            "subject_id": "1",
+            "code": "Comp 1",
+            "title": "Introduction to Computing",
+            "year_level": "1st Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Computer Science",
+            "matching_academic_students": 0,
+            "counts": {
+                "ledger_students": "0",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "78",
+            "faculty_id": "43",
+            "section_id": "76",
+            "subject_id": "90",
+            "code": "LEA 4",
+            "title": "Law Enforcement Operations and Planning with Crime Mapping",
+            "year_level": "3rd Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Criminology",
+            "matching_academic_students": 10,
+            "counts": {
+                "ledger_students": "1",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "79",
+            "faculty_id": "43",
+            "section_id": "42",
+            "subject_id": "45",
+            "code": "Hum 3",
+            "title": "Readings in Philippine History",
+            "year_level": "3rd Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Computer Science",
+            "matching_academic_students": 10,
+            "counts": {
+                "ledger_students": "1",
+                "approved_requests": "0"
+            },
+            "available": []
+        },
+        {
+            "id": "80",
+            "faculty_id": "43",
+            "section_id": "42",
+            "subject_id": "42",
+            "code": "SIPP",
+            "title": "Social Issues and Professional Practice",
+            "year_level": "3rd Year",
+            "semester": "First Semester",
+            "course": "Bachelor of Science in Computer Science",
+            "matching_academic_students": 10,
+            "counts": {
+                "ledger_students": "1",
+                "approved_requests": "0"
+            },
+            "available": []
+        }
+    ],
+    "ownership_indexes": [
+        {
+            "Table": "faculty_student_subject",
+            "Non_unique": "0",
+            "Key_name": "PRIMARY",
+            "Seq_in_index": "1",
+            "Column_name": "id",
+            "Collation": "A",
+            "Cardinality": "60",
+            "Sub_part": null,
+            "Packed": null,
+            "Null": "",
+            "Index_type": "BTREE",
+            "Comment": "",
+            "Index_comment": ""
+        },
+        {
+            "Table": "faculty_student_subject",
+            "Non_unique": "0",
+            "Key_name": "student_subject_period",
+            "Seq_in_index": "1",
+            "Column_name": "student_id",
+            "Collation": "A",
+            "Cardinality": "60",
+            "Sub_part": null,
+            "Packed": null,
+            "Null": "",
+            "Index_type": "BTREE",
+            "Comment": "",
+            "Index_comment": ""
+        },
+        {
+            "Table": "faculty_student_subject",
+            "Non_unique": "0",
+            "Key_name": "student_subject_period",
+            "Seq_in_index": "2",
+            "Column_name": "subject_id",
+            "Collation": "A",
+            "Cardinality": "60",
+            "Sub_part": null,
+            "Packed": null,
+            "Null": "",
+            "Index_type": "BTREE",
+            "Comment": "",
+            "Index_comment": ""
+        },
+        {
+            "Table": "faculty_student_subject",
+            "Non_unique": "0",
+            "Key_name": "student_subject_period",
+            "Seq_in_index": "3",
+            "Column_name": "academic_year",
+            "Collation": "A",
+            "Cardinality": "60",
+            "Sub_part": null,
+            "Packed": null,
+            "Null": "",
+            "Index_type": "BTREE",
+            "Comment": "",
+            "Index_comment": ""
+        },
+        {
+            "Table": "faculty_student_subject",
+            "Non_unique": "0",
+            "Key_name": "student_subject_period",
+            "Seq_in_index": "4",
+            "Column_name": "semester",
+            "Collation": "A",
+            "Cardinality": "60",
+            "Sub_part": null,
+            "Packed": null,
+            "Null": "",
+            "Index_type": "BTREE",
+            "Comment": "",
+            "Index_comment": ""
+        },
+        {
+            "Table": "faculty_student_subject",
+            "Non_unique": "1",
+            "Key_name": "faculty_period",
+            "Seq_in_index": "1",
+            "Column_name": "faculty_id",
+            "Collation": "A",
+            "Cardinality": "4",
+            "Sub_part": null,
+            "Packed": null,
+            "Null": "",
+            "Index_type": "BTREE",
+            "Comment": "",
+            "Index_comment": ""
+        },
+        {
+            "Table": "faculty_student_subject",
+            "Non_unique": "1",
+            "Key_name": "faculty_period",
+            "Seq_in_index": "2",
+            "Column_name": "subject_id",
+            "Collation": "A",
+            "Cardinality": "12",
+            "Sub_part": null,
+            "Packed": null,
+            "Null": "",
+            "Index_type": "BTREE",
+            "Comment": "",
+            "Index_comment": ""
+        },
+        {
+            "Table": "faculty_student_subject",
+            "Non_unique": "1",
+            "Key_name": "faculty_period",
+            "Seq_in_index": "3",
+            "Column_name": "academic_year",
+            "Collation": "A",
+            "Cardinality": "12",
+            "Sub_part": null,
+            "Packed": null,
+            "Null": "",
+            "Index_type": "BTREE",
+            "Comment": "",
+            "Index_comment": ""
+        },
+        {
+            "Table": "faculty_student_subject",
+            "Non_unique": "1",
+            "Key_name": "faculty_period",
+            "Seq_in_index": "4",
+            "Column_name": "semester",
+            "Collation": "A",
+            "Cardinality": "12",
+            "Sub_part": null,
+            "Packed": null,
+            "Null": "",
+            "Index_type": "BTREE",
+            "Comment": "",
+            "Index_comment": ""
+        },
+        {
+            "Table": "faculty_student_subject",
+            "Non_unique": "1",
+            "Key_name": "assignment",
+            "Seq_in_index": "1",
+            "Column_name": "faculty_subject_id",
+            "Collation": "A",
+            "Cardinality": "12",
+            "Sub_part": null,
+            "Packed": null,
+            "Null": "",
+            "Index_type": "BTREE",
+            "Comment": "",
+            "Index_comment": ""
+        }
+    ]
+}

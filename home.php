@@ -1,3 +1,6 @@
+<?php
+require_once('config.php');
+?>
 <h1>Registrar's Management Information System <?php echo $_settings->info('name') ?></h1>
 <hr class="border-info">
 <?php
@@ -12,6 +15,7 @@ function duration($dur = 0){
 }
 ?>
 <div class="row">
+    
     <div class="col-12 col-sm-12 col-md-6 col-lg-3">
         <div class="info-box bg-gradient-light shadow">
             <span class="info-box-icon bg-gradient-primary elevation-1"><i class="fas fa-tasks"></i></span>

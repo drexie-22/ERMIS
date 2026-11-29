@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "P01",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator",
+      "Evaluator / Records Personnel",
+      "Faculty"
+    ],
+    "file": "01_GETTING_STARTED.md",
+    "name": "Personnel sign in",
+    "page": "Login page → Personnel",
+    "steps": [
+      "Open the institution-provided ERMIS address. In this local workspace the entry point is admin/login.php.",
+      "Select Personnel. Enter Username and Password. Use Show Password only when needed.",
+      "Click Sign In. Confirm the role displayed in the account menu."
+    ],
+    "result": "The personnel Dashboard opens for the account’s assigned role.",
+    "automatic": "Validates the credentials and active account; establishes the role session; records successful login and presence.",
+    "next": "Follow your role’s workflow chapter.",
+    "notes": "An inactive account is not an enrollment rejection. Request account assistance from the Registrar. Do not publish usernames/passwords in screenshots.",
+    "sources": [
+      "admin/login.php",
+      "classes/Login.php",
+      "admin/inc/sess_auth.php"
+    ],
+    "tables": [
+      "users",
+      "user_actions"
+    ],
+    "permission": "SUBMIT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P02",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator",
+      "Evaluator / Records Personnel",
+      "Faculty"
+    ],
+    "file": "01_GETTING_STARTED.md",
+    "name": "Dashboard and navigation",
+    "page": "Dashboard",
+    "steps": [
+      "Read the current academic year and semester before opening student records.",
+      "Use the sidebar to open your assigned workflow; expand a program group if shown.",
+      "Use the menu toggle on a small screen and the role menu for My Account or Logout."
+    ],
+    "result": "The selected role page opens.",
+    "automatic": "Loads role-specific totals and updates; Coordinator population uses the selected current academic context.",
+    "next": "Registrar prepares academic settings; Coordinator processes requests; Evaluator processes transferees; Faculty manages owned subject rosters and grades.",
+    "notes": "Dashboard totals and pending-request counters are not interchangeable: some older counters count Submitted/Under Review while modern requests start Pending Review/Pending Evaluation.",
+    "sources": [
+      "admin/home.php",
+      "admin/inc/navigation.php",
+      "classes/Ajax.php",
+      "classes/CoordinatorAcademicPopulation.php"
+    ],
+    "tables": [
+      "acad_info",
+      "student_list",
+      "enrollment_requests",
+      "subject_for_report",
+      "grading_restriction",
+      "user_actions"
+    ],
+    "permission": "VIEW",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P03",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "02_REGISTRAR_WORKFLOW.md",
+    "name": "Academic year, semester and report personnel",
+    "page": "Dashboard → Edit",
+    "steps": [
+      "Click Edit in the current academic information banner.",
+      "In Update Academic Details choose Semester and enter School Year in YYYY-YYYY form.",
+      "Enter Enrollment Coordinator Designation and Records Staff Designation; select the corresponding active personnel.",
+      "Click Save. Reopen Dashboard and confirm the active year/semester."
+    ],
+    "result": "The latest academic-information record controls the active period; report personnel are associated with the year and semester.",
+    "automatic": "Logs period changes; a genuinely new year resets grading to Prelim open and Midterm/Final closed.",
+    "next": "Set grade deadlines and confirm curriculum; run Student Progression as a separate authorized action.",
+    "notes": "Changing academic settings does not itself progress students, regenerate their IDs, enroll all subjects, or create all historical snapshots. Academic settings and personnel save through two requests; inspect both results. There is no standalone current Academic Year/ Semester maintenance sidebar.",
+    "sources": [
+      "admin/home.php",
+      "admin/info/manage_acad_info.php",
+      "classes/Master.php:save_acad_info",
+      "classes/Master.php:save_academic_year_personnel"
+    ],
+    "tables": [
+      "acad_info",
+      "academic_year_personnel",
+      "grading_restriction",
+      "user_actions"
+    ],
+    "permission": "EDIT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P04",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "02_REGISTRAR_WORKFLOW.md",
+    "name": "Course List: view, create, edit and archive",
+    "page": "Course List",
+    "steps": [
+      "For a listed course choose Action → View to inspect Course Details.",
+      "For a new program click Create New; for a correction choose Action → Edit.",
+      "Select Department, enter Course and Description, and choose Status. Click Save.",
+      "To retire a course choose Action → Delete and review the archive confirmation; click Confirm Delete only for the intended course."
+    ],
+    "result": "The course is saved, updated or archived.",
+    "automatic": "Checks duplicate course names; archive marks the course deleted/inactive and preserves existing academic relationships.",
+    "next": "Configure its Subject List.",
+    "notes": "Department is an existing selector dependency; a standalone Department workflow is absent from current navigation. Inactive/archived courses are unavailable in public new enrollment.",
+    "sources": [
+      "admin/courses/index.php",
+      "admin/courses/manage_course.php",
+      "classes/Master.php:save_course",
+      "classes/Master.php:delete_course"
+    ],
+    "tables": [
+      "course_list",
+      "department_list"
+    ],
+    "permission": "VIEW, ADD, EDIT, DELETE",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P05",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "02_REGISTRAR_WORKFLOW.md",
+    "name": "Subject List: view, create, edit and retire",
+    "page": "Subject List → All Subjects or a program",
+    "steps": [
+      "Open the appropriate subject list and use Action → View for an existing subject.",
+      "Click Create New or Action → Edit. Enter Subject Code, Descriptive Title and Units.",
+      "Choose Pre-Requisite, Year, Semester, Course and Status. Click Save.",
+      "For retirement use Action → Delete and read the confirmation. Complete password confirmation if shown."
+    ],
+    "result": "The curriculum subject is available according to its active status and selected program/year/semester.",
+    "automatic": "Checks subject identity and protects referenced academic records during deletion.",
+    "next": "Staff select eligible curriculum subjects during request processing, manual enrollment or progression.",
+    "notes": "The editor offers First Semester, Second Semester and Summer; progression offers Third Semester and rejects Summer. Report these inconsistent choices rather than assuming one universal semester list. A prerequisite may be a subject code or year standing.",
+    "sources": [
+      "admin/subjects/index.php",
+      "admin/subjects/subjectpercourse.php",
+      "admin/subjects/manage_subjects.php",
+      "classes/Master.php:save_subject",
+      "classes/Master.php:delete_subject"
+    ],
+    "tables": [
+      "subject_list",
+      "course_list",
+      "year_level",
+      "subjects_history",
+      "subject_for_report"
+    ],
+    "permission": "VIEW, ADD, EDIT, DELETE",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P06",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator"
+    ],
+    "file": "06_CROSS_ROLE_PROCEDURES.md",
+    "name": "Personnel New Student record",
+    "page": "New Student",
+    "steps": [
+      "Open New Student for a student who does not already have a record.",
+      "Complete the staff form’s personal/contact, geographic address, school background and parent/guardian groups. Choose Course, Year and academic Status as appropriate.",
+      "Enter 11-digit Mobile # and Guardian Contact Number beginning with 09; review all required fields.",
+      "Click Save Student Details. Confirm the resulting STUDENT DETAILS page and generated Student ID."
+    ],
+    "result": "A personnel-created student record and current-period academic snapshot exist.",
+    "automatic": "Generates a permanent year-prefixed ID immediately, checks duplicate identity, normalizes descriptive text and creates academic_history.",
+    "next": "Add appropriate subjects and academic records; provide account assistance through the established account process.",
+    "notes": "This is a staff-record path, distinct from processing a public application. It does not create an enrollment request or Student Portal account. The commented Create Student Account button has no current user workflow. Applicant form instructions appear only in the Student Manual.",
+    "sources": [
+      "admin/students/manage_student.php",
+      "classes/Master.php:save_student",
+      "classes/StudentId.php",
+      "classes/EnrollmentFields.php"
+    ],
+    "tables": [
+      "student_list",
+      "academic_history",
+      "acad_info"
+    ],
+    "permission": "ADD",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P07",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator",
+      "Evaluator / Records Personnel"
+    ],
+    "file": "06_CROSS_ROLE_PROCEDURES.md",
+    "name": "Student List and historical batches",
+    "page": "Student List",
+    "steps": [
+      "Open All Students or the available program group. Select the Academic Year/batch before interpreting year level.",
+      "In a program batch use the semester and year-level selectors if present; use table Search and pagination to locate the student.",
+      "Choose the row’s View/available record link. Registrar and Coordinator open STUDENT DETAILS; Evaluator opens Evaluation Form.",
+      "Use Back to List or Back to Student Lists to return to the same workflow."
+    ],
+    "result": "The record opens in its selected academic context.",
+    "automatic": "Derives period membership and standing from historical records/enrollment ledgers instead of replacing old years with current master standing.",
+    "next": "Personnel process academic/subject changes; Evaluator edits authorized evaluation information.",
+    "notes": "All Students, per-program batches and per-entry views have different context selectors. Missing historical standing is Not recorded; do not infer it from a current year.",
+    "sources": [
+      "admin/students/index.php",
+      "admin/students/studentpercourse.php",
+      "admin/students/studentperyear.php",
+      "admin/students/studentPerEntry.php",
+      "classes/AcademicHistory.php",
+      "classes/StudentAcademicProfile.php",
+      "admin/index.php"
+    ],
+    "tables": [
+      "student_list",
+      "academic_history",
+      "subject_for_report",
+      "enrollment_requests"
+    ],
+    "permission": "VIEW",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P08",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator"
+    ],
+    "file": "06_CROSS_ROLE_PROCEDURES.md",
+    "name": "Student Details: edit personal information",
+    "page": "Student List → STUDENT DETAILS",
+    "steps": [
+      "Click Edit Details. Confirm the student and context shown.",
+      "Correct the editable personal/contact, school and parent/guardian information. Re-select geographic addresses if legacy text cannot be resolved.",
+      "Keep the permanent Student ID. Click Save Student Details and verify the updated details."
+    ],
+    "result": "The master student information is updated.",
+    "automatic": "Keeps the existing permanent ID even if a crafted request supplies another number; validates mobile/address and normalizes descriptive text.",
+    "next": "Other screens read the updated identity/contact information.",
+    "notes": "Historical academic year/course/year-level views come from snapshots. Editing master information is not Student Progression.",
+    "sources": [
+      "admin/students/view_student.php",
+      "admin/students/manage_student.php",
+      "classes/Master.php:save_student",
+      "classes/StudentAddress.php"
+    ],
+    "tables": [
+      "student_list"
+    ],
+    "permission": "EDIT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P09",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator"
+    ],
+    "file": "06_CROSS_ROLE_PROCEDURES.md",
+    "name": "Academic records: add, edit and delete",
+    "page": "STUDENT DETAILS → Academic History",
+    "steps": [
+      "Click Add Academic for a returning student or a missing authorized academic-period record.",
+      "Complete Date of Registration, Course, Semester, Year, Academic Year and Status using the modal’s current labels. Click Save.",
+      "For a correction select the academic row’s Action → Edit.",
+      "For removal choose Action → Delete, review the confirmation and provide the current account password when requested."
+    ],
+    "result": "The academic record is saved or safely removed/archived according to references.",
+    "automatic": "Preserves referenced academic history; loads period snapshots for later lists and reports.",
+    "next": "Assign curriculum subjects for that saved period; Faculty prepares rosters.",
+    "notes": "An existing student has no current self-service returning enrollment route. Staff use the existing student record; do not create a duplicate identity. Deletion is not a way to undo applied progression.",
+    "sources": [
+      "admin/students/manage_academic.php",
+      "admin/students/view_student.php",
+      "classes/Master.php:save_academic",
+      "classes/Master.php:delete_academic"
+    ],
+    "tables": [
+      "academic_history",
+      "student_list",
+      "subjects_history",
+      "subject_for_report"
+    ],
+    "permission": "ADD, EDIT, DELETE",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P10",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator"
+    ],
+    "file": "06_CROSS_ROLE_PROCEDURES.md",
+    "name": "Update student academic status",
+    "page": "STUDENT DETAILS → Update Status",
+    "steps": [
+      "Click Update Status.",
+      "Choose the appropriate academic status in the modal. Review it against the student’s record.",
+      "Click Save and verify the status displayed."
+    ],
+    "result": "The academic standing/status changes.",
+    "automatic": "Records the status change in Activity Logs.",
+    "next": "Use the appropriate historical snapshot when reporting an older period.",
+    "notes": "Academic statuses are New, Regular, Irregular, Returnee, Transferred In, Failed, Transferred Out, Drop out and Graduated. These are distinct from request status, account activation and student_type regular/transferee.",
+    "sources": [
+      "admin/students/update_status.php",
+      "classes/Master.php:update_student_status"
+    ],
+    "tables": [
+      "student_list",
+      "user_actions"
+    ],
+    "permission": "EDIT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P11",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator"
+    ],
+    "file": "06_CROSS_ROLE_PROCEDURES.md",
+    "name": "Student Details: print or delete/archive",
+    "page": "STUDENT DETAILS",
+    "steps": [
+      "For a paper record click Print and review the browser print preview.",
+      "For removal click Delete only after identifying the record.",
+      "Review the confirmation and complete current-account password confirmation where requested. Confirm Delete.",
+      "Read the result; referenced records may be archived instead of physically removed."
+    ],
+    "result": "Print prepares the student record; deletion preserves dependent academic data where required.",
+    "automatic": "Checks references and logs the resulting delete/archive action.",
+    "next": "Return to Student List and verify the intended record state.",
+    "notes": "Never delete a student to resolve an enrollment, grade or progression issue. Audit work did not execute removal or change production data.",
+    "sources": [
+      "admin/students/view_student.php",
+      "classes/Master.php:delete_student",
+      "classes/Master.php:archive_student",
+      "dist/js/script.js"
+    ],
+    "tables": [
+      "student_list",
+      "academic_history",
+      "enrollment_requests",
+      "subjects_history",
+      "user_actions"
+    ],
+    "permission": "PRINT, DELETE",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P12",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator"
+    ],
+    "file": "06_CROSS_ROLE_PROCEDURES.md",
+    "name": "Enrollment Requests: locate and review",
+    "page": "Enrollment Requests",
+    "steps": [
+      "Choose My Queue, History or All Visible. Read the Period column to identify academic year and semester; the current list has no year/semester filter controls.",
+      "Locate a regular request and click Review. Coordinator may also review a transferee forwarded by Evaluator.",
+      "Read student identity, guardian contact, period, account status and request status. Inspect the subject list and blocked-prerequisite messages.",
+      "For a regular Pending Review/Submitted request click Set Under Review when staff review begins."
+    ],
+    "result": "The staff review page opens; eligible regular requests can move to Under Review.",
+    "automatic": "Filters queues by role and type/stage; checks state again at the action endpoint.",
+    "next": "Review subject selection and requirements, then Approve or Reject.",
+    "notes": "Registrar cannot approve/reject a transferee request; Coordinator must wait for forwarding. Password display is masked/account information, not a recoverable plaintext password.",
+    "sources": [
+      "admin/enrollment/index.php",
+      "admin/enrollment/review.php",
+      "classes/Ajax.php:get_enrollment_requests",
+      "classes/Ajax.php:set_under_review",
+      "classes/EnrollmentWorkflow.php"
+    ],
+    "tables": [
+      "enrollment_requests",
+      "student_list",
+      "users",
+      "enrollment_request_subjects"
+    ],
+    "permission": "VIEW, EDIT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P13",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator"
+    ],
+    "file": "06_CROSS_ROLE_PROCEDURES.md",
+    "name": "Approve a regular enrollment request",
+    "page": "Enrollment Requests → Review",
+    "steps": [
+      "Confirm the regular request is Pending Review, Submitted or Under Review.",
+      "Review applicable requirements through Student Requirements and resolve concerns under school policy.",
+      "Check at least one selectable eligible curriculum subject; gray Blocked rows cannot be selected. Enter Remarks if needed.",
+      "Click Approve and read the result. This control sends the decision immediately; review your selection before clicking."
+    ],
+    "result": "Request becomes Approved / Enrolled, confirmed subjects appear in the student ledger, and the linked account becomes active.",
+    "automatic": "Rechecks course/year/semester, subject eligibility and duplicates; assigns a missing NEW_STUDENT_PORTAL ID; stores confirmed subjects/units and an academic snapshot; activates linked student users and creates an approval notification within the transaction.",
+    "next": "Student signs in using the chosen Portal Username and password; Faculty subsequently claims eligible subject students.",
+    "notes": "Approval does not automatically select every subject. At least one eligible subject is mandatory. No requirement-completeness condition exists in approve_enrollment: incomplete documents need staff handling, not an invented system block.",
+    "sources": [
+      "classes/Ajax.php:approve_enrollment",
+      "classes/EnrollmentWorkflow.php",
+      "classes/StudentId.php",
+      "classes/PrerequisiteService.php",
+      "admin/enrollment/review.php"
+    ],
+    "tables": [
+      "enrollment_requests",
+      "enrollment_request_subjects",
+      "student_list",
+      "subject_for_report",
+      "academic_history",
+      "users",
+      "student_notifications"
+    ],
+    "permission": "APPROVE",
+    "state": "CONDITIONAL / STATE DEPENDENT",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P14",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator"
+    ],
+    "file": "06_CROSS_ROLE_PROCEDURES.md",
+    "name": "Reject a request",
+    "page": "Enrollment Requests → Review",
+    "steps": [
+      "Confirm your role may decide this request at its present stage.",
+      "Enter the rejection reason in Remarks.",
+      "Click Reject and read the result. This control sends the decision immediately."
+    ],
+    "result": "The request becomes Rejected with reviewer, review date and remarks.",
+    "automatic": "Records a student enrollment-rejection notification.",
+    "next": "Personnel communicate the decision and next steps to the applicant.",
+    "notes": "Rejection does not activate a pending account. There is no current public application-status tracker. A duplicate applicant with an existing portal account is told to use login even when that account is inactive; resubmission therefore needs staff assistance.",
+    "sources": [
+      "admin/enrollment/review.php",
+      "classes/Ajax.php:reject_enrollment",
+      "classes/Login.php:submit_enrollment_form"
+    ],
+    "tables": [
+      "enrollment_requests",
+      "student_notifications",
+      "users"
+    ],
+    "permission": "REJECT",
+    "state": "CONDITIONAL / STATE DEPENDENT",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P15",
+    "roles": [
+      "Evaluator / Records Personnel"
+    ],
+    "file": "04_EVALUATOR_WORKFLOW.md",
+    "name": "Transferee Evaluations: select subjects and forward",
+    "page": "Transferee Evaluations",
+    "steps": [
+      "Open a pending, in-progress or returned transferee request using the queue’s review link.",
+      "Read previous-college/course details and the read-only Transferee Requirements list.",
+      "Click Edit. Check Eligible subjects and enter Evaluation Notes.",
+      "Click Save Changes to retain work, or Complete & Forward when at least one subject is selected. Cancel reloads without saving the current edits."
+    ],
+    "result": "Saved work is Evaluation in Progress; completed evaluation is Forwarded to Enrollment Coordinator.",
+    "automatic": "Validates subjects against the active program/year/semester curriculum; records eligible selections and evaluation event/subject snapshots.",
+    "next": "Coordinator confirms subjects and makes the enrollment decision.",
+    "notes": "Evaluator does not approve enrollment or edit institutional grades through this workflow. Final prerequisite enforcement occurs on approval; marking a subject Eligible is not a prerequisite override.",
+    "sources": [
+      "admin/evaluate/enrollment.php",
+      "admin/evaluate/enrollment_review.php",
+      "classes/Ajax.php:save_enrollment_evaluation"
+    ],
+    "tables": [
+      "enrollment_requests",
+      "enrollment_request_subjects",
+      "enrollment_evaluation_events",
+      "enrollment_evaluation_subjects",
+      "student_requirements"
+    ],
+    "permission": "VIEW, EDIT, SUBMIT",
+    "state": "CONDITIONAL / STATE DEPENDENT",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P16",
+    "roles": [
+      "Enrollment Coordinator"
+    ],
+    "file": "03_ENROLLMENT_COORDINATOR_WORKFLOW.md",
+    "name": "Transferee approval or return",
+    "page": "Enrollment Requests → forwarded transferee Review",
+    "steps": [
+      "Open a request at Forwarded to Enrollment Coordinator or Pending Approval.",
+      "Review evaluator-selected subjects and prerequisite status. Confirm the eligible subset by selecting its checkboxes.",
+      "If acceptable, enter Remarks and click Approve; approval needs at least one eligible evaluator-selected subject.",
+      "If revision is needed, enter a reason and click Return to Evaluator. If denying enrollment, enter a reason and click Reject."
+    ],
+    "result": "The request is approved, rejected or Returned to Evaluator.",
+    "automatic": "Approval uses the same official ledger/account synchronization as regular approval; return stores an event and subject snapshot.",
+    "next": "Evaluator revises returned work and uses Complete & Forward again; approved students may sign in.",
+    "notes": "Coordinator may remove evaluator-selected subjects but cannot add subjects outside the evaluator’s eligible set. Registrar has no transferee approval route.",
+    "sources": [
+      "admin/enrollment/review.php",
+      "classes/EnrollmentWorkflow.php",
+      "classes/Ajax.php:approve_enrollment",
+      "classes/Ajax.php:return_to_evaluator"
+    ],
+    "tables": [
+      "enrollment_requests",
+      "enrollment_request_subjects",
+      "enrollment_evaluation_events",
+      "enrollment_evaluation_subjects",
+      "subject_for_report",
+      "users"
+    ],
+    "permission": "APPROVE, REJECT, EDIT",
+    "state": "CONDITIONAL / STATE DEPENDENT",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P17",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator"
+    ],
+    "file": "06_CROSS_ROLE_PROCEDURES.md",
+    "name": "Print enrollment assessment",
+    "page": "Enrollment Requests → Review → Print Assessment",
+    "steps": [
+      "Open the authorized request review.",
+      "Click Print Assessment. Confirm the application/student identifier, period and saved subject set.",
+      "The page opens the browser print dialog automatically. Use PRINT ASSESSMENT to reopen it if needed; CLOSE returns from the assessment."
+    ],
+    "result": "The assessment renders two saved-data copies with subject units.",
+    "automatic": "Reads saved request subjects; uses Application No. when a permanent Student ID has not yet been assigned.",
+    "next": "Provide the printed assessment according to institutional processing.",
+    "notes": "Printing does not enroll subjects. The public submission success dialog has only CLOSE; do not teach an applicant-facing Print Assessment button. Student ownership/token access exists in the endpoint but has no current Portal menu.",
+    "sources": [
+      "admin/enrollment/review.php",
+      "student/evaluation_print.php"
+    ],
+    "tables": [
+      "enrollment_requests",
+      "enrollment_request_subjects",
+      "subject_list",
+      "enrollment_evaluation_events"
+    ],
+    "permission": "PRINT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P18",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator"
+    ],
+    "file": "06_CROSS_ROLE_PROCEDURES.md",
+    "name": "Manually add subjects",
+    "page": "STUDENT DETAILS → Add Subject",
+    "steps": [
+      "Confirm the selected academic year/semester and academic snapshot. Click Add Subject.",
+      "Review semester/year context and available curriculum subjects. Select the subjects to enroll.",
+      "Read prerequisite reasons; leave blocked subjects unselected. Click Save.",
+      "Review Added / Already assigned and the updated subject table."
+    ],
+    "result": "Selected eligible subjects are recorded in the selected period.",
+    "automatic": "Resolves trusted snapshot context, validates curriculum and prerequisites, skips duplicates, creates ledger entries and missing grade-history rows.",
+    "next": "Faculty may assign eligible students to their own subject roster.",
+    "notes": "Student cannot add/drop subjects. Missing trusted historical course/year context blocks writes rather than substituting current master standing.",
+    "sources": [
+      "admin/students/manage_subject_history.php",
+      "classes/StudentSubjectContext.php",
+      "classes/Master.php:save_subject_for_report",
+      "classes/PrerequisiteService.php"
+    ],
+    "tables": [
+      "subject_for_report",
+      "subjects_history",
+      "academic_history",
+      "subject_list"
+    ],
+    "permission": "ADD",
+    "state": "CONDITIONAL / STATE DEPENDENT",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P19",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator"
+    ],
+    "file": "06_CROSS_ROLE_PROCEDURES.md",
+    "name": "Auto-enroll remaining eligible subjects",
+    "page": "STUDENT DETAILS → Subjects",
+    "steps": [
+      "Confirm the intended academic snapshot and semester.",
+      "Click Auto-Enroll Subjects for the displayed year. Review and confirm the prompt.",
+      "Read the Added, skipped/already assigned and blocked result; inspect the resulting subject table."
+    ],
+    "result": "Only unassigned eligible curriculum subjects are added.",
+    "automatic": "Checks prerequisites and duplicate enrollments; creates subject and missing grade-history records.",
+    "next": "Resolve blocked prerequisites through approved academic records; rerun only when warranted.",
+    "notes": "This is an explicit bulk action. Student Progression performs its own automatic subject enrollment; staff need not manually repeat that work.",
+    "sources": [
+      "admin/students/view_student.php",
+      "classes/Master.php:auto_enroll_subjects",
+      "classes/StudentSubjectContext.php"
+    ],
+    "tables": [
+      "subject_for_report",
+      "subjects_history",
+      "subject_list"
+    ],
+    "permission": "ADD",
+    "state": "CONDITIONAL / STATE DEPENDENT",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P20",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator"
+    ],
+    "file": "06_CROSS_ROLE_PROCEDURES.md",
+    "name": "Edit or remove a subject enrollment",
+    "page": "STUDENT DETAILS → Subjects row Action",
+    "steps": [
+      "Use Action → Edit to correct Semester or Year Level. Click Save and verify the row.",
+      "To remove an erroneous enrollment choose Action → Delete and confirm the displayed removal prompt.",
+      "Recheck both the subject table and grade records after correction."
+    ],
+    "result": "The enrollment ledger row is updated or removed.",
+    "automatic": "Logs a dropped subject; removal deletes the ledger entry.",
+    "next": "Personnel verify downstream roster/grade consistency.",
+    "notes": "edit_subject_for_report updates ledger metadata without the full prerequisite/context validation used for additions. delete_subject_for_report does not also remove subjects_history or faculty_student_subject. Do not promise synchronized grade/roster deletion.",
+    "sources": [
+      "admin/students/edit_subject_for_report.php",
+      "admin/students/view_student.php",
+      "classes/Master.php:edit_subject_for_report",
+      "classes/Master.php:delete_subject_for_report"
+    ],
+    "tables": [
+      "subject_for_report",
+      "subjects_history",
+      "faculty_student_subject",
+      "user_actions"
+    ],
+    "permission": "EDIT, DELETE",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P21",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator"
+    ],
+    "file": "06_CROSS_ROLE_PROCEDURES.md",
+    "name": "Student Progression: preview, apply and inspect",
+    "page": "Student Progression",
+    "steps": [
+      "Choose Course, target Academic Year and Semester. The target year must already exist in Registrar academic information.",
+      "Click Preview Progression. Review Eligible, Cannot Progress, Already Processed, Excluded and Final Year tabs.",
+      "Open Details for reasons and subject eligibility. Review all students in the chosen course scope.",
+      "Click Apply Progression and confirm the displayed prompt only when the whole eligible scope is intended.",
+      "Read the promoted and subject added/blocked/existing totals; inspect Details and the target-period Student List."
+    ],
+    "result": "Eligible students advance one year level and receive a target-period academic snapshot and eligible curriculum subjects.",
+    "automatic": "Keeps Student IDs, preserves older snapshots, skips students already having target-year history, excludes inactive terminal statuses and final-year students; automatically enrolls eligible target subjects and stores blocked reasons.",
+    "next": "Faculty establishes target subject ownership; students see updated master year and new ledger subjects.",
+    "notes": "A missing/failed prerequisite blocks that subject, not promotion itself. Preview uses current master students rather than a selected source-year cohort. The backend checks target-year existence, not chronological next-year adjacency: select the intended next year carefully. Summer is rejected. Applying progression does not change the global active period or create a new enrollment request.",
+    "sources": [
+      "admin/progression/index.php",
+      "classes/Master.php:progress_preview",
+      "classes/Master.php:update_student_progression",
+      "classes/ProgressionSubjectEnrollment.php"
+    ],
+    "tables": [
+      "student_progression",
+      "student_list",
+      "academic_history",
+      "subject_for_report",
+      "subjects_history",
+      "subject_list",
+      "user_actions"
+    ],
+    "permission": "VIEW, SUBMIT",
+    "state": "CONDITIONAL / STATE DEPENDENT",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P22",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "02_REGISTRAR_WORKFLOW.md",
+    "name": "Delete an unprocessed progression record",
+    "page": "Student Progression → Details",
+    "steps": [
+      "Open Details for the progression record.",
+      "If Delete Progression Record appears, confirm it belongs to the intended unprocessed entry.",
+      "Click Delete Progression Record and confirm the prompt."
+    ],
+    "result": "The unprocessed progression tracking record is removed.",
+    "automatic": "Rejects deletion of processed records to preserve applied history.",
+    "next": "Re-preview the appropriate target period when needed.",
+    "notes": "This action does not reverse year-level promotion or delete academic history; Coordinator does not receive this action. The Master dispatcher requires a current-account password confirmation for every delete_ action, including this one.",
+    "sources": [
+      "admin/progression/index.php",
+      "classes/Master.php:delete_student_progression"
+    ],
+    "tables": [
+      "student_progression",
+      "user_actions"
+    ],
+    "permission": "DELETE",
+    "state": "CONDITIONAL / STATE DEPENDENT",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P23",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator"
+    ],
+    "file": "06_CROSS_ROLE_PROCEDURES.md",
+    "name": "Student Requirements: review and manage a checklist",
+    "page": "Registrar Requirements → Student Requirements; Coordinator Requirements",
+    "steps": [
+      "Choose View for the batch, then View Requirements for the student.",
+      "Read Total Requirements, Submitted, Pending, Missing and Complete/Incomplete summaries.",
+      "Click Manage / Upload beside an available requirement. Choose Status, optionally attach Document and enter Remarks.",
+      "Click Save. Reopen the checklist and confirm status/filename. Download an existing document through its filename link."
+    ],
+    "result": "Staff save a checklist status or document; the student’s applicable Portal list can show it.",
+    "automatic": "Validates batch membership, student type and active requirement; uploads set status Submitted; records status/reviewer details and logs.",
+    "next": "Staff review Submitted/Under Review items and record Verified, Rejected or Needs Resubmission as appropriate.",
+    "notes": "Regular checklist: FORM 138, FORM 137, PSA BIRTH CERTIFICATE, DIPLOMA, GOOD MORAL / BRGY. CLEARANCE. Transferee: FORM 138, FORM 137, HONORABLE DISMISSAL, OTR. The fixed personnel checklist differs from Portal’s dynamic applicable types. Complete counts Submitted and Verified alike; Under Review and Not Applicable count Pending. No student upload control exists.",
+    "sources": [
+      "admin/requirements/students.php",
+      "admin/requirements/manage_student_requirement.php",
+      "classes/StudentRequirements.php",
+      "classes/Master.php:save_student_requirement_checklist",
+      "admin/requirements/download.php"
+    ],
+    "tables": [
+      "requirement_types",
+      "student_requirements",
+      "student_list",
+      "academic_history",
+      "enrollment_requests",
+      "student_notifications"
+    ],
+    "permission": "VIEW, EDIT, SUBMIT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P24",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "02_REGISTRAR_WORKFLOW.md",
+    "name": "Requirement definitions",
+    "page": "Requirements → Requirements",
+    "steps": [
+      "Click Requirement Type, or use the listed Edit control for a definition.",
+      "Enter Requirement Name and Description; choose Applicable Student Type, Required / Optional and Status.",
+      "Optionally set Academic Year, Semester and Submission Deadline. Select Publish/update a Student announcement for this requirement deadline if needed.",
+      "Click Save. To retire a definition use Delete and confirm the displayed prompt."
+    ],
+    "result": "The definition is created/updated; referenced definitions are archived when deleted.",
+    "automatic": "Registrar may synchronize a Student deadline announcement; referenced type removal preserves submissions.",
+    "next": "Staff manage student checklists; Portal filters applicable active types by current year/semester.",
+    "notes": "Coordinator backend can manage definitions and the index accepts roles 1/2, but its normal menu leads to student checklists. Do not describe definition editing as a normal Coordinator sidebar workflow. Exact fixed checklist names must match requirement definitions for Manage / Upload to be available.",
+    "sources": [
+      "admin/requirements/index.php",
+      "admin/requirements/manage_type.php",
+      "classes/Master.php:save_requirement_type",
+      "classes/Master.php:delete_requirement_type"
+    ],
+    "tables": [
+      "requirement_types",
+      "student_requirements",
+      "announcements"
+    ],
+    "permission": "ADD, EDIT, DELETE",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P25",
+    "roles": [
+      "Registrar",
+      "Evaluator / Records Personnel"
+    ],
+    "file": "04_EVALUATOR_WORKFLOW.md",
+    "name": "Evaluation Form and Evaluation History",
+    "page": "Student List → Evaluation Form",
+    "steps": [
+      "Open the student from the selected batch. Read curriculum blocks, academic periods, grades, totals and GWA.",
+      "Click Print for the form. Click Evaluation History for supporting records.",
+      "Use Back to Student Lists as Evaluator; Registrar returns to Student Details through its available link."
+    ],
+    "result": "The evaluation form/history is displayed and can be printed.",
+    "automatic": "Builds curriculum blocks and approved institutional GWA from saved academic data.",
+    "next": "Evaluator may edit permitted evaluation fields or transferred credits.",
+    "notes": "Evaluation History is read-only for Evaluator. Add/delete history controls are Registrar-only. Evaluator Student Details and the old eval_student route are redirected to eval_student_new; Registrar’s Evaluate link still targets the older layout.",
+    "sources": [
+      "admin/evaluate/eval_student_new.php",
+      "admin/evaluate/eval_student.php",
+      "admin/evaluate/eval_history.php",
+      "classes/EvaluationFormData.php",
+      "admin/index.php"
+    ],
+    "tables": [
+      "student_list",
+      "subjects_history",
+      "academic_history",
+      "student_subject_history",
+      "credited_units",
+      "transfer_history"
+    ],
+    "permission": "VIEW, PRINT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P26",
+    "roles": [
+      "Registrar",
+      "Evaluator / Records Personnel"
+    ],
+    "file": "04_EVALUATOR_WORKFLOW.md",
+    "name": "Edit evaluation information",
+    "page": "Evaluation Form → Edit",
+    "steps": [
+      "Read the disabled identity fields before editing.",
+      "Enter ADMISSION CREDENTIAL/S and NSTP NO.",
+      "For existing subject-history rows update Re-Enrolled values, Semester/Academic Year annotations and Completion as needed.",
+      "Click UPDATE and return to the Evaluation Form to verify the saved values."
+    ],
+    "result": "Authorized evaluation information is updated.",
+    "automatic": "Saves student evaluation fields and scoped history annotations inside a transaction.",
+    "next": "Use transferred-credit editing separately for previous-school grades.",
+    "notes": "Evaluator cannot edit institutional Final Grade or DATE OF ADMISSION; these fields are disabled and the evaluator save branch excludes them. Registrar’s older editor allows admission date and stored final-grade edits; those edits do not run the normal save_grade recalculation/approval-reset logic. Treat that as a conflict requiring controlled correction, not a Faculty grade-entry route.",
+    "sources": [
+      "admin/evaluate/manage_eval.php"
+    ],
+    "tables": [
+      "student_list",
+      "academic_history",
+      "subjects_history"
+    ],
+    "permission": "EDIT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P27",
+    "roles": [
+      "Evaluator / Records Personnel"
+    ],
+    "file": "04_EVALUATOR_WORKFLOW.md",
+    "name": "Transferred / Previous School Grades",
+    "page": "Evaluation Form → Edit Transferee Grades",
+    "steps": [
+      "Open Edit Transferee Grades for a transferee.",
+      "Select Equivalent ERMIS Subject, enter Previous School Grade (50–100), and choose Evaluation / Credit Status.",
+      "Use Edit on an existing transferred record; use Add another transferred subject for a new one.",
+      "Click the modal Save control and verify the record."
+    ],
+    "result": "A transferred-credit record is saved independently of institutional grades.",
+    "automatic": "Validates the transferee, curriculum, token and duplicate equivalent subject; Credited requires a grade of at least 75; logs the change.",
+    "next": "A credited passing equivalent can satisfy a prerequisite at enrollment approval.",
+    "notes": "Pending or Not Credited does not satisfy prerequisites. Transferred grades are not automatically inserted into institutional subjects_history or Student Portal approved-grade GWA.",
+    "sources": [
+      "admin/evaluate/transferee_grades.php",
+      "classes/Master.php:save_transferee_grade",
+      "classes/PrerequisiteService.php"
+    ],
+    "tables": [
+      "credited_units",
+      "student_list",
+      "subject_list",
+      "user_actions"
+    ],
+    "permission": "ADD, EDIT",
+    "state": "CONDITIONAL / STATE DEPENDENT",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P28",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "02_REGISTRAR_WORKFLOW.md",
+    "name": "Evaluation History supporting records: current limits",
+    "page": "Student Details ? Evaluate ? Evaluation History",
+    "steps": [
+      "Open Evaluation History and read existing previous-school and credited-unit rows. Use View on a previous-school row to inspect its saved details.",
+      "Use Print for the displayed supporting history.",
+      "Add Record from previous school, Add Credited Unit, Edit Previous School and existing row Edit/Delete/Remove controls are present but their save/delete actions are incomplete; report failed maintenance to the maintainer."
+    ],
+    "result": "Saved supporting records remain viewable/printable; successful maintenance is not supported by the current dispatcher.",
+    "automatic": "Reads existing supporting records; does not establish a successful missing save action.",
+    "next": "Evaluator uses the separate current Edit Transferee Grades action for equivalent-subject credits.",
+    "notes": "save_student_subject_history, save_credited_units, save_transfer_history, save_record_ssh, delete_record_ssh and delete_credited are absent from Master dispatcher/functions. Do not instruct users that these old controls save successfully.",
+    "sources": [
+      "admin/evaluate/eval_history.php",
+      "admin/evaluate/view_record.php",
+      "admin/evaluate/manage_record.php",
+      "admin/evaluation_history/manage_evaluation_history.php",
+      "admin/evaluation_history/manage_credited_unit.php",
+      "admin/evaluation_history/manage_transfer_history.php",
+      "classes/Master.php"
+    ],
+    "tables": [
+      "student_subject_history",
+      "credited_units",
+      "transfer_history"
+    ],
+    "permission": "VIEW, PRINT",
+    "state": "BROKEN / INCOMPLETE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P29",
+    "roles": [
+      "Registrar",
+      "Faculty"
+    ],
+    "file": "05_FACULTY_WORKFLOW.md",
+    "name": "Assign a subject to Faculty",
+    "page": "Registrar Faculties & Subjects; Faculty Subjects & Section",
+    "steps": [
+      "Registrar opens the Faculty’s subject list; Faculty opens Subjects & Section for their own account.",
+      "Click Add Subject. Choose Subject and the existing Section selector shown in the modal.",
+      "Click Save and confirm the resulting subject assignment."
+    ],
+    "result": "The subject is assigned to that Faculty; duplicate same-Faculty/same-subject assignments are rejected.",
+    "automatic": "Faculty submissions force faculty_id to the current account; logs the assignment.",
+    "next": "Faculty opens Manage Students to establish period-specific student ownership.",
+    "notes": "Section is still a required assignment label/selector. Student ownership now uses explicit faculty_student_subject by student, subject, year and semester, independent of general Class membership. Do not introduce a separate Class/Section creation workflow. Coordinator route is blocked even though action admits role 2.",
+    "sources": [
+      "admin/faculty/index.php",
+      "admin/faculty/view_faculty.php",
+      "admin/faculty/manage_subject.php",
+      "classes/Master.php:save_faculty_subject"
+    ],
+    "tables": [
+      "faculty_subject",
+      "subject_list",
+      "section_list",
+      "users"
+    ],
+    "permission": "ADD",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P30",
+    "roles": [
+      "Registrar",
+      "Faculty"
+    ],
+    "file": "05_FACULTY_WORKFLOW.md",
+    "name": "View or remove a Faculty subject assignment",
+    "page": "Faculties & Subjects / Subjects & Section",
+    "steps": [
+      "Read Subject and Section on the assignment list. Use the available View/subject link to inspect the assignment.",
+      "For an unused assignment choose its Delete control and confirm the prompt.",
+      "If student assignments exist, stop and have the owning Faculty review the roster before removing the subject."
+    ],
+    "result": "Unused assignments may be removed; assignments with students are blocked.",
+    "automatic": "Checks student-assignment references and Faculty ownership.",
+    "next": "Create the correct new assignment if required.",
+    "notes": "save_faculty_subject rejects updating an existing assignment; remove and recreate only when unused. Do not invent an assignment Edit procedure.",
+    "sources": [
+      "admin/faculty/index.php",
+      "admin/faculty/view_faculty.php",
+      "classes/Master.php:delete_faculty_subject"
+    ],
+    "tables": [
+      "faculty_subject",
+      "faculty_student_subject",
+      "user_actions"
+    ],
+    "permission": "VIEW, DELETE",
+    "state": "CONDITIONAL / STATE DEPENDENT",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P31",
+    "roles": [
+      "Faculty"
+    ],
+    "file": "05_FACULTY_WORKFLOW.md",
+    "name": "Manage Students in an owned subject",
+    "page": "Subjects & Section → Manage Students",
+    "steps": [
+      "Open Manage Students on your own subject assignment. Confirm its academic year and semester.",
+      "Select students in Available students and click Add Students.",
+      "To release your assignment select students in Assigned students and click Remove Selected.",
+      "Read the result and refresh the roster."
+    ],
+    "result": "Selected eligible students are explicitly assigned to your subject in the resolved period.",
+    "automatic": "Checks snapshot/course/standing, active subject, prerequisites, prior claims and token; serializes changes and prevents duplicate ownership.",
+    "next": "Grades shows owned subject students; Student Portal may show the assigned Instructor.",
+    "notes": "No students available can mean no eligible snapshot, wrong course/year, unmet prerequisites or another Faculty already owns the student/subject/period. Explicit enrollment permits appropriate irregular year-level differences. Removal releases ownership but does not delete official enrollment or grades.",
+    "sources": [
+      "admin/faculty/manage_students.php",
+      "classes/FacultySubjectStudents.php",
+      "admin/index.php"
+    ],
+    "tables": [
+      "faculty_student_subject",
+      "faculty_subject",
+      "student_list",
+      "academic_history",
+      "subject_for_report",
+      "enrollment_requests",
+      "enrollment_request_subjects"
+    ],
+    "permission": "VIEW, ADD, DELETE",
+    "state": "CONDITIONAL / STATE DEPENDENT",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P32",
+    "roles": [
+      "Faculty"
+    ],
+    "file": "05_FACULTY_WORKFLOW.md",
+    "name": "Grades: encode Prelim, Midterm and Final",
+    "page": "Grades → owned subject",
+    "steps": [
+      "Open Grades and the owned subject’s grade table.",
+      "Use the row Edit control. Confirm the student and subject.",
+      "Enter only the open, pending period fields: Prelim, Midterm or Final. Valid values are 50–100 or 1–5.",
+      "Click Save. Review the period value and calculated Final Grade when all three inputs exist."
+    ],
+    "result": "Pending period grades are saved for owned students in the current active period.",
+    "automatic": "Checks explicit ownership/current year and semester; enforces period restriction plus an Open deadline; calculates the arithmetic mean when all three grades are valid.",
+    "next": "Submit the relevant period for Registrar verification.",
+    "notes": "Saved grades are not yet student-visible. Submitted/verified fields lock for Faculty. Mixed scales are accepted by the handler but no conversion rule exists: use the institution’s consistent scale. Grade history may be created when opening an authorized first-time editor.",
+    "sources": [
+      "admin/grade/index.php",
+      "admin/grade/manage_grade.php",
+      "admin/grade/update_grade.php",
+      "classes/Master.php:save_grade",
+      "classes/FacultySubjectStudents.php"
+    ],
+    "tables": [
+      "subjects_history",
+      "faculty_student_subject",
+      "faculty_subject",
+      "subject_for_report",
+      "acad_info",
+      "grading_restriction",
+      "grade_submission_deadlines"
+    ],
+    "permission": "EDIT",
+    "state": "CONDITIONAL / STATE DEPENDENT",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P33",
+    "roles": [
+      "Faculty"
+    ],
+    "file": "05_FACULTY_WORKFLOW.md",
+    "name": "Submit a grading period",
+    "page": "Grades → owned subject grade table",
+    "steps": [
+      "Check the period’s deadline/countdown and saved grades.",
+      "Use the displayed Submit Prelim for Verification, Submit Midterm for Verification or Submit Final for Verification control for the intended period.",
+      "Confirm its prompt. Read the submission result.",
+      "Check that the submitted period becomes locked while other open pending periods remain editable."
+    ],
+    "result": "Only valid nonblank pending grades for the selected owned subject/current period become submitted.",
+    "automatic": "Scopes by assignment and ledger ownership; records submitted_by and status; logs submission.",
+    "next": "Registrar reviews For Verification.",
+    "notes": "Blank/invalid values are skipped; a successful no-new-valid-grades message does not mean all students were submitted. A restriction being Open alone is insufficient without an Open deadline.",
+    "sources": [
+      "admin/grade/manage_grade.php",
+      "classes/Master.php:submit_for_verification"
+    ],
+    "tables": [
+      "subjects_history",
+      "subject_for_report",
+      "faculty_student_subject",
+      "grading_restriction",
+      "grade_submission_deadlines",
+      "user_actions"
+    ],
+    "permission": "SUBMIT",
+    "state": "CONDITIONAL / STATE DEPENDENT",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P34",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "02_REGISTRAR_WORKFLOW.md",
+    "name": "Grades: review and authorized corrections",
+    "page": "Grades → program → academic year → student",
+    "steps": [
+      "Expand Grades and select the program, academic year and student.",
+      "Review Prelim, Midterm, Final, Final Grade and approval state.",
+      "For an authorized correction choose the row Edit control, correct the period value/remarks and click Save.",
+      "Recheck period verification and student-visible release after the correction."
+    ],
+    "result": "Grades are displayed in the selected student/year context; an authorized correction changes the stored row.",
+    "automatic": "save_grade recalculates the mean, resets a changed period to pending and resets final release if any period value changes.",
+    "next": "Changed grades require the applicable submission/verification workflow again.",
+    "notes": "Registrar is not subject to Faculty deadline/ownership restrictions at save_grade. Registrar cannot submit as Faculty. The evaluator editor’s older Registrar correction path differs and does not perform this reset.",
+    "sources": [
+      "admin/grade/year_selection.php",
+      "admin/grade/student_selection.php",
+      "admin/grade/admin_grade.php",
+      "admin/grade/update_grade.php",
+      "classes/Master.php:save_grade"
+    ],
+    "tables": [
+      "subjects_history",
+      "subject_list",
+      "academic_history"
+    ],
+    "permission": "VIEW, EDIT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P35",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "02_REGISTRAR_WORKFLOW.md",
+    "name": "For Verification: approve submitted periods",
+    "page": "Grades → For Verification",
+    "steps": [
+      "Open For Verification and identify the Faculty, subject, period, academic year and semester group.",
+      "For one student click Approve Prelim, Approve Midterm or Approve Finals as displayed.",
+      "For the displayed subject/Faculty/period group click Approve All after reviewing that group.",
+      "Use Approve All Submitted only when all valid submitted periods across the system are intended. Confirm the prompt and review the result."
+    ],
+    "result": "The selected submitted period(s) become verified; rows with all three valid verified periods are officially released.",
+    "automatic": "Recalculates Final Grade, sets final_approval_status approved, reviewer/time and Passed/Failed, and makes released rows eligible for Portal/GWA.",
+    "next": "Student sees released grades; Faculty sees the new status. Individual approvals attempt email only when an active assigned Faculty has an email and notification delivery is configured; delivery is not guaranteed.",
+    "notes": "There is no separate Final Grade approval and no grade-rejection/return action in this queue. Approve All Submitted is global, not restricted by a visible selected year/course filter.",
+    "sources": [
+      "admin/grade/for_verification.php",
+      "classes/Master.php:approve_grade",
+      "classes/Master.php:approve_subject",
+      "classes/Master.php:approve_all_grades",
+      "classes/Master.php:_release_approved_periods"
+    ],
+    "tables": [
+      "subjects_history",
+      "subject_for_report",
+      "users",
+      "user_notifications",
+      "user_actions"
+    ],
+    "permission": "APPROVE",
+    "state": "CONDITIONAL / STATE DEPENDENT",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P36",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "02_REGISTRAR_WORKFLOW.md",
+    "name": "Grade Submission Deadline: add, edit or delete",
+    "page": "Grade Submission Deadline",
+    "steps": [
+      "Click Create Deadline to open the deadline form. Confirm Academic Year and Semester.",
+      "Choose the intended Grading Period(s); enter Start Date and Time and Deadline Date and Time.",
+      "Click Save. Review Upcoming/Open/Closed and the countdown.",
+      "For an existing entry use Edit; its period/year/semester remain the original context. For removal use Delete and confirm."
+    ],
+    "result": "The chosen deadline windows are saved, updated or deleted.",
+    "automatic": "Computes status from the server clock; synchronizes Faculty deadline announcements; enables saved current-period nonclosed restrictions. On expiry disables that period and enables the next restriction.",
+    "next": "Faculty can encode/submit only while its period restriction is enabled and its own window is Open.",
+    "notes": "The closing instant is closed (now ≥ deadline). Deadline must be later than opening. Automatic next-period enablement does not bypass a missing/upcoming/closed next deadline. Automatic maintenance runs during requests, not a verified independent scheduler.",
+    "sources": [
+      "admin/deadline/index.php",
+      "admin/deadline/manage_deadline.php",
+      "classes/Master.php:save_deadline",
+      "classes/Master.php:evaluateGradingStatus",
+      "classes/Master.php:delete_deadline"
+    ],
+    "tables": [
+      "grade_submission_deadlines",
+      "grading_restriction",
+      "announcements",
+      "user_actions"
+    ],
+    "permission": "VIEW, ADD, EDIT, DELETE",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P37",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "02_REGISTRAR_WORKFLOW.md",
+    "name": "Activate/Deactivate Grade Input",
+    "page": "Dashboard → grading activity Edit",
+    "steps": [
+      "Click Edit in the grading restriction area.",
+      "Choose Open or Close separately for Prelim, Midterm and Final.",
+      "Click Save. Recheck the corresponding deadline windows."
+    ],
+    "result": "The period restriction flags are updated.",
+    "automatic": "Deadline evaluation may subsequently close expired flags and enable the next period.",
+    "next": "Faculty uses only periods with both an enabled flag and an Open deadline.",
+    "notes": "Calculated Final Grade has no independent input field or manual approval flag in the current dialog.",
+    "sources": [
+      "admin/info/manage_grade_act.php",
+      "classes/Master.php:save_grade_act",
+      "classes/Master.php:evaluateGradingStatus"
+    ],
+    "tables": [
+      "grading_restriction",
+      "grade_submission_deadlines",
+      "user_actions"
+    ],
+    "permission": "EDIT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P38",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "02_REGISTRAR_WORKFLOW.md",
+    "name": "Announcements: publish, update, activate or archive",
+    "page": "Announcements",
+    "steps": [
+      "Click New Announcement or a listed Edit control.",
+      "Enter Title and Content; choose Category and Audience. Set publish/expiration dates and Status as appropriate.",
+      "Click Save. Check which roles receive the message.",
+      "Use Activate/Deactivate or Delete as displayed; read the archive confirmation."
+    ],
+    "result": "The announcement is saved and appears only to its applicable audience within its visibility dates.",
+    "automatic": "Filters active, nonarchived announcements by role and publication/expiration dates.",
+    "next": "Personnel and students read announcements in their respective menus.",
+    "notes": "Only Registrar manages announcements. System-generated grade-deadline announcements target Faculty; optional requirement-deadline announcements target Students. Do not manually duplicate these messages.",
+    "sources": [
+      "admin/announcements/index.php",
+      "admin/announcements/manage_announcement.php",
+      "classes/Master.php:save_announcement",
+      "classes/Master.php:toggle_announcement_status",
+      "classes/Master.php:delete_announcement"
+    ],
+    "tables": [
+      "announcements",
+      "users",
+      "user_actions"
+    ],
+    "permission": "VIEW, ADD, EDIT, DELETE",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P39",
+    "roles": [
+      "Enrollment Coordinator",
+      "Evaluator / Records Personnel",
+      "Faculty"
+    ],
+    "file": "08_ACCOUNT_NOTIFICATIONS_LOGOUT.md",
+    "name": "Read Announcements",
+    "page": "Announcements",
+    "steps": [
+      "Open Announcements.",
+      "Read the title, category, message, posted date and author. Use a displayed View action when present to read details."
+    ],
+    "result": "Current messages for your role are shown.",
+    "automatic": "Applies audience, active/nonarchived and publication/expiration filters.",
+    "next": "Follow the announced institutional action through its actual workflow.",
+    "notes": "These roles cannot publish/edit/delete announcements through their reader page.",
+    "sources": [
+      "admin/announcements/view.php",
+      "admin/announcements/view_announcement.php",
+      "classes/Master.php:announcements_audience_sql"
+    ],
+    "tables": [
+      "announcements",
+      "users"
+    ],
+    "permission": "VIEW",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P40",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "02_REGISTRAR_WORKFLOW.md",
+    "name": "User List: create or edit personnel",
+    "page": "User List",
+    "steps": [
+      "Click Create New or Action → Edit.",
+      "Enter First Name, Middle Name, Last Name and Username. Set Password for a new account or leave it blank to preserve an existing password.",
+      "Choose User Type and Account Status; provide Faculty Email Address when relevant.",
+      "Click Save. Verify the listed role and status."
+    ],
+    "result": "Personnel account details are saved.",
+    "automatic": "Checks duplicate usernames and Faculty email format; logs create/update.",
+    "next": "Personnel uses Personnel login.",
+    "notes": "The current creation selector has Registrar, Enrollment Coordinator, Academic Evaluator and Faculty; it does not create linked Student accounts. Backend save_users lacks a strict Registrar/self-only role/target gate: matrix records this enforcement gap rather than asserting secure denial.",
+    "sources": [
+      "admin/user/list.php",
+      "admin/user/manage_user.php",
+      "classes/Users.php:save_users"
+    ],
+    "tables": [
+      "users",
+      "user_actions"
+    ],
+    "permission": "VIEW, ADD, EDIT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P41",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "02_REGISTRAR_WORKFLOW.md",
+    "name": "User activation, deactivation, reset or delete",
+    "page": "User List → Action",
+    "steps": [
+      "Use Activate for an inactive account or Deactivate for an active account; review the confirmation.",
+      "Use Reset Password only for the intended account, confirm and securely communicate the temporary password displayed in the result.",
+      "Use Delete only after reviewing account dependencies; complete current-password confirmation if requested.",
+      "Check account status and the result message."
+    ],
+    "result": "The account is activated/deactivated, its password is reset, or it is safely removed/deactivated.",
+    "automatic": "Reset marks must_change_password; referenced account deletion preserves dependency data.",
+    "next": "User changes password through their own account/Settings workflow.",
+    "notes": "Reset uses the implementation’s displayed default password; never insert credentials into a screenshot/manual example. Student account activation is separate from enrollment approval and can make an otherwise pending linked account loggable. Activation/reset endpoints lack strict Registrar role guards.",
+    "sources": [
+      "admin/user/list.php",
+      "classes/Users.php:verify_user",
+      "classes/Users.php:toggle_status",
+      "classes/Users.php:reset_password",
+      "classes/Users.php:delete_users"
+    ],
+    "tables": [
+      "users",
+      "user_actions"
+    ],
+    "permission": "EDIT, DELETE",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P42",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "02_REGISTRAR_WORKFLOW.md",
+    "name": "Position List: view and current limitation",
+    "page": "Position List",
+    "steps": [
+      "Open Position List and review its current records.",
+      "Do not rely on Add New Position, Edit or Delete to complete a change in this build. Report the missing action to the maintainer."
+    ],
+    "result": "Existing position rows can be viewed; create/edit/delete are incomplete.",
+    "automatic": "No successful save/delete behavior is established for this module.",
+    "next": "Use Registrar/maintainer support to resolve the implementation issue.",
+    "notes": "Add New Position and Edit navigate to manage_position as a full page, while its handler binds to a uni_modal form. save_position/delete_position also have no Master dispatcher cases/functions. Do not teach successful position maintenance.",
+    "sources": [
+      "admin/user/position.php",
+      "admin/user/manage_position.php",
+      "classes/Master.php"
+    ],
+    "tables": [
+      "position_list"
+    ],
+    "permission": "VIEW",
+    "state": "BROKEN / INCOMPLETE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P43",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "02_REGISTRAR_WORKFLOW.md",
+    "name": "Activity Logs",
+    "page": "Activity Logs",
+    "steps": [
+      "Open Activity Logs.",
+      "Use the displayed search, User, Role, Module, Activity type and date filters to narrow records.",
+      "Read All Activities, Students, Faculty, Staff and System Activities, including timestamps and affected records.",
+      "Check Active Users/recent activity when investigating a workflow."
+    ],
+    "result": "Recorded actions and system activities are available for review.",
+    "automatic": "Logs selected authentication, enrollment, subject, progression, requirements and deadline events; heartbeat tracks recent authenticated activity.",
+    "next": "Use the record to investigate discrepancies with the responsible role.",
+    "notes": "Not every historical/direct SQL handler calls log_action. An absent log is not proof no change occurred. Filters and tabs are enumerated in the field reference; no export/print control should be invented.",
+    "sources": [
+      "admin/activity_logs/index.php",
+      "classes/Master.php:log_action",
+      "classes/Login.php",
+      "config.php"
+    ],
+    "tables": [
+      "user_actions",
+      "users"
+    ],
+    "permission": "VIEW",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P44",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "02_REGISTRAR_WORKFLOW.md",
+    "name": "Back Up Database",
+    "page": "Back Up Database",
+    "steps": [
+      "Click Back Up Database using the Registrar account.",
+      "Wait for the SQL download and save it to an institution-approved location.",
+      "If Backup failed appears, retain the failure message and have the maintainer inspect the PHP error log and command-line system check."
+    ],
+    "result": "A timestamped backup SQL file is downloaded when the configured dump program is available.",
+    "automatic": "Checks Registrar type/login_type; creates and cleans a temporary database dump.",
+    "next": "Handle storage/restore according to the institution’s backup policy.",
+    "notes": "Backup was source-reviewed only: the isolated router deliberately blocks this root endpoint and process-execution functions. This manual does not provide a restore feature absent from the UI.",
+    "sources": [
+      "backup_db.php",
+      "classes/DatabaseDump.php"
+    ],
+    "tables": [
+      "All configured database tables"
+    ],
+    "permission": "EXPORT",
+    "state": "CONDITIONAL / STATE DEPENDENT",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P45",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator",
+      "Evaluator / Records Personnel",
+      "Faculty"
+    ],
+    "file": "08_ACCOUNT_NOTIFICATIONS_LOGOUT.md",
+    "name": "Notifications",
+    "page": "Top navigation bell → See All Notifications",
+    "steps": [
+      "Open the bell to read recent notification titles.",
+      "Click See All Notifications. Read Date, Title, Message, Type and Status."
+    ],
+    "result": "Your personnel notification history opens.",
+    "automatic": "Marks that user’s unread notifications as read when the page is opened.",
+    "next": "Open the relevant workflow page if action is needed.",
+    "notes": "Notification generation is not universal. Grade bulk approvals do not use the same per-row faculty-notification helper as individual approval. Student notifications use a different table and currently have no Portal reader.",
+    "sources": [
+      "admin/inc/topBarNav.php",
+      "admin/notifications/index.php",
+      "classes/Ajax.php:get_notifications"
+    ],
+    "tables": [
+      "user_notifications"
+    ],
+    "permission": "VIEW",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P46",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator",
+      "Evaluator / Records Personnel",
+      "Faculty"
+    ],
+    "file": "08_ACCOUNT_NOTIFICATIONS_LOGOUT.md",
+    "name": "My Account",
+    "page": "Role menu → My Account",
+    "steps": [
+      "Open My Account.",
+      "Edit First Name, Last Name or Username as needed.",
+      "Leave Password blank to preserve it; enter a new password to change it. Show Password changes visibility only.",
+      "Click Update and verify the success result."
+    ],
+    "result": "The account’s submitted details are updated.",
+    "automatic": "Checks duplicate Username and refreshes own session data.",
+    "next": "Use the new username/password at the next login when changed.",
+    "notes": "The current form does not require Current Password or Confirm Password; do not transplant Student Settings instructions here. UI uses the current account ID, but backend target authorization is incomplete.",
+    "sources": [
+      "admin/user/index.php",
+      "classes/Users.php:save_users"
+    ],
+    "tables": [
+      "users",
+      "user_actions"
+    ],
+    "permission": "EDIT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P47",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator",
+      "Evaluator / Records Personnel",
+      "Faculty"
+    ],
+    "file": "08_ACCOUNT_NOTIFICATIONS_LOGOUT.md",
+    "name": "Logout and inactivity",
+    "page": "Role menu → Logout",
+    "steps": [
+      "Save or cancel current edits.",
+      "Open the role menu and click Logout.",
+      "Confirm that the login page is shown before leaving the workstation."
+    ],
+    "result": "The personnel session ends.",
+    "automatic": "Logs logout and clears session/presence; shared scripts may end an inactive session.",
+    "next": "Sign in again when authorized work resumes.",
+    "notes": "Do not rely on closing a tab to end the session. Inactivity duration is defined by current shared script/config and should be verified in the deployment before printing a fixed duration.",
+    "sources": [
+      "classes/Login.php:logout",
+      "admin/logout_inactivity.php",
+      "admin/inc/footer.php"
+    ],
+    "tables": [
+      "users",
+      "user_actions"
+    ],
+    "permission": "SUBMIT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P48",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator"
+    ],
+    "file": "07_REPORTS_AND_EXPORTS.md",
+    "name": "Student Profile report: filter, print and Excel",
+    "page": "Student Profile → program → batch",
+    "steps": [
+      "Select the program, then click View for the Academic Year.",
+      "Choose Semester and Year Level on the Student Profile page.",
+      "Read the student identity/contact/parent-guardian table for that snapshot.",
+      "Click Export to Excel for the selected context, or Print and review the browser preview."
+    ],
+    "result": "The selected batch profile is displayed, downloaded as an Excel workbook or printed.",
+    "automatic": "Uses the same snapshot selection for page and export; chooses the preferred parent/guardian contact.",
+    "next": "Verify the exported heading, semester, year level and rows before sharing.",
+    "notes": "Profile semester selection currently offers First Semester, Second Semester and Summer. It is a staff batch report, separate from the student’s My Profile page.",
+    "sources": [
+      "admin/report/student_selection.php",
+      "admin/report/student_profile.php",
+      "admin/report/profile_context.php",
+      "admin/report/excel_profile.php",
+      "classes/StudentAcademicProfile.php"
+    ],
+    "tables": [
+      "student_list",
+      "academic_history",
+      "subject_for_report",
+      "enrollment_requests"
+    ],
+    "permission": "VIEW, EXPORT, PRINT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P49",
+    "roles": [
+      "Registrar",
+      "Enrollment Coordinator"
+    ],
+    "file": "07_REPORTS_AND_EXPORTS.md",
+    "name": "Enrollment Report: filter, print and Excel",
+    "page": "Enrollment Report → program → batch",
+    "steps": [
+      "Select the program and View for the Academic Year.",
+      "Choose Semester and optional Year Level; click Apply filters.",
+      "Check student identities, subjects/units, period and remarks.",
+      "Click Export to Excel or Print. Verify the same selected context in the output."
+    ],
+    "result": "The enrollment register is generated for the selected program/period.",
+    "automatic": "Builds period membership and subject columns from saved records; shares the screen/export data source and assigned report signatories.",
+    "next": "Use the report after enrollment processing and subject assignment.",
+    "notes": "Current rewritten register is read-only. Do not teach old inline approval/rejection/status editing merely because legacy Ajax report endpoints still exist. First/Second/Third Semester and Summer may appear in report selectors.",
+    "sources": [
+      "admin/report/enrollment_report.php",
+      "admin/report/register_context.php",
+      "admin/report/register_excel.php",
+      "admin/report/register_workbook.php",
+      "admin/report/report_data.php"
+    ],
+    "tables": [
+      "academic_history",
+      "enrollment_requests",
+      "subject_for_report",
+      "student_list",
+      "academic_year_personnel"
+    ],
+    "permission": "VIEW, EXPORT, PRINT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P50",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "07_REPORTS_AND_EXPORTS.md",
+    "name": "Promotional Report: filter, print and Excel",
+    "page": "Promotional Report → program → batch",
+    "steps": [
+      "Choose the program and Academic Year batch.",
+      "Select Semester and optional Year Level, then click Apply filters.",
+      "Check subject units, released grades and remarks.",
+      "Click Export to Excel or Print and verify the output heading and selected period."
+    ],
+    "result": "The promotional register is generated.",
+    "automatic": "Reads period snapshots and released official grades; uses the same dataset for screen/Excel and assigned signatories.",
+    "next": "Use alongside progression review; the report itself does not apply promotion.",
+    "notes": "Registrar-only report route/export. Evaluator can be the prepared-by signatory without receiving a Promotional Report menu.",
+    "sources": [
+      "admin/report/promotional_report.php",
+      "admin/report/register_context.php",
+      "admin/report/report_data.php",
+      "admin/report/register_excel.php"
+    ],
+    "tables": [
+      "student_progression",
+      "academic_history",
+      "subjects_history",
+      "subject_for_report",
+      "academic_year_personnel"
+    ],
+    "permission": "VIEW, EXPORT, PRINT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P51",
+    "roles": [
+      "Enrollment Coordinator"
+    ],
+    "file": "07_REPORTS_AND_EXPORTS.md",
+    "name": "Enrollment Statistics",
+    "page": "Enrollment Statistics",
+    "steps": [
+      "Choose Academic Year, Semester, Course, Year Level, Student Type and Sex.",
+      "Click Apply Filters.",
+      "Read totals and Enrollment by Course, Sex Distribution, Enrollment by Year Level, Student Type Distribution, Enrollment Status, Enrollment Trend, Students by Course / Year Level and Students by Province.",
+      "Use Enrollment Requests for processing rather than changing a statistic."
+    ],
+    "result": "Enrollment statistics reflect the chosen academic context.",
+    "automatic": "Derives official population and distributions; status breakdown is a separate request-status dataset.",
+    "next": "Use Enrollment Report Statistics for the formal program export.",
+    "notes": "Coordinator Dashboard uses CoordinatorAcademicPopulation historical roster population; do not promise every statistic equals the count of modern approved requests. Legacy missing geographic data can affect province groupings.",
+    "sources": [
+      "admin/enrollment/statistics.php",
+      "classes/CoordinatorAcademicPopulation.php"
+    ],
+    "tables": [
+      "academic_history",
+      "subject_for_report",
+      "enrollment_requests",
+      "student_list"
+    ],
+    "permission": "VIEW",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P52",
+    "roles": [
+      "Enrollment Coordinator"
+    ],
+    "file": "07_REPORTS_AND_EXPORTS.md",
+    "name": "Enrollment Report Statistics and Excel",
+    "page": "Enrollment Report Statistics",
+    "steps": [
+      "Choose Academic Year, Semester and Course / Program. Click Apply Filters.",
+      "Review ENROLLMENT DATA by year level and sex.",
+      "Click Export to Excel. Confirm program, academic year, semester and counts in the downloaded workbook."
+    ],
+    "result": "The program statistics sheet is displayed/exported.",
+    "automatic": "Uses shared EnrollmentStatisticsReport filters and approved enrollment dataset for page/export.",
+    "next": "Use as the formal enrollment statistics report.",
+    "notes": "This report has an Excel button; Tally does not. Empty or zero data is a valid filtered outcome, not a request approval.",
+    "sources": [
+      "admin/enrollment/report_statistics.php",
+      "admin/enrollment/statistics_filters.php",
+      "admin/enrollment/export_statistics.php",
+      "classes/EnrollmentStatisticsReport.php"
+    ],
+    "tables": [
+      "enrollment_requests",
+      "student_list",
+      "course_list",
+      "year_level"
+    ],
+    "permission": "VIEW, EXPORT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P53",
+    "roles": [
+      "Enrollment Coordinator"
+    ],
+    "file": "07_REPORTS_AND_EXPORTS.md",
+    "name": "Tally sheet",
+    "page": "Tally",
+    "steps": [
+      "Choose Academic Year and Semester. Click Apply Filters.",
+      "Read dated rows by program/year-level and their totals.",
+      "Read warnings for undated approvals or programs outside the active Course List."
+    ],
+    "result": "DEGREE ENROLLEES – TALLY SHEET is displayed for the selected period.",
+    "automatic": "Groups successful enrollment approval dates by course/year level.",
+    "next": "Resolve unmapped/undated data through the appropriate staff records process.",
+    "notes": "Exact sidebar label is Tally. This page has no dedicated Print or Excel export control. Do not invent either.",
+    "sources": [
+      "admin/enrollment/tally.php",
+      "classes/EnrollmentStatisticsReport.php"
+    ],
+    "tables": [
+      "enrollment_requests",
+      "student_list",
+      "course_list",
+      "year_level"
+    ],
+    "permission": "VIEW",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "P54",
+    "roles": [
+      "Registrar"
+    ],
+    "file": "02_REGISTRAR_WORKFLOW.md",
+    "name": "Requirements management tabs: upload, review and archive",
+    "page": "Requirements ? Requirements",
+    "steps": [
+      "Use Requirement Types, Student Requirements, Pending, Submitted, Verified, Incomplete, Rejected / Needs Resubmission or Transferee Requirements tabs. For submissions choose Student and click Filter.",
+      "Click Upload Document. Select Student and Requirement, choose Document and click Save.",
+      "For an existing submission click Review, read/download the document, choose Status and Remarks, then Save.",
+      "To retire a submission use the archive icon (Archive requirement submission), read the confirmation, provide the current account password and click Confirm Delete."
+    ],
+    "result": "Document upload sets Submitted; review updates status; archive preserves the row/file but hides it from active lists.",
+    "automatic": "Enforces staff role, file type/MIME/size and ownership context; stores reviewer/time for Verified, Rejected or Needs Resubmission; logs changes.",
+    "next": "Staff/student readers show the applicable current status; personnel follow up missing/resubmission items.",
+    "notes": "Maximum file size is 15 MB (15 ? 1024 ? 1024 bytes). Allowed extensions: pdf, doc, docx, xls, xlsx, jpg, jpeg, png, gif, zip, rar, txt, rtf, ppt, pptx. PHP upload limits can be smaller. Status review does not create a Student notification in its current handler. Coordinator root menu opens the fixed batch checklist; backend/root definition/submission manager access also admits role 2, recorded separately in permissions.",
+    "sources": [
+      "admin/requirements/index.php",
+      "admin/requirements/manage_submission.php",
+      "classes/Master.php:upload_student_requirement",
+      "classes/Master.php:update_student_requirement_status",
+      "classes/Master.php:delete_student_requirement"
+    ],
+    "tables": [
+      "student_requirements",
+      "requirement_types",
+      "student_list",
+      "user_actions"
+    ],
+    "permission": "VIEW, SUBMIT, EDIT, APPROVE, REJECT, DELETE",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "S01",
+    "roles": [
+      "Student / Applicant"
+    ],
+    "file": "02_NEW_STUDENT_ENROLLMENT_FROM_LOGIN.md",
+    "name": "Open new student enrollment",
+    "page": "Login page → Student",
+    "steps": [
+      "Open the institution-provided ERMIS login page.",
+      "Select Student. Locate ENROLL NOW.",
+      "Click the enrollment link to open Enrollment Form. Read the displayed academic year."
+    ],
+    "result": "The public Enrollment Form opens without Student Portal authentication.",
+    "automatic": "Loads active courses, available year levels, current academic year and canonical enrollment semesters.",
+    "next": "Complete the application in the next chapter.",
+    "notes": "Existing students with portal accounts should use Student Sign In. Do not create a second application/account for a returning academic period.",
+    "sources": [
+      "admin/login.php",
+      "student/apply_enrollment.php"
+    ],
+    "tables": [
+      "acad_info",
+      "course_list",
+      "year_level",
+      "semester"
+    ],
+    "permission": "VIEW",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "S02",
+    "roles": [
+      "Student / Applicant"
+    ],
+    "file": "03_ENROLLMENT_FORM.md",
+    "name": "Complete Enrollment Form",
+    "page": "Enrollment Form",
+    "steps": [
+      "Select Student Type (Regular or Transferee), Course, Year Level and Semester. Enter First Name, Middle Name and Last Name.",
+      "Complete Sex, Date of Birth, Civil Status, Nationality, Email, Facebook Name, Mobile #, Place of Birth and Religion.",
+      "For Present Address select Province / equivalent area → Municipality / Town / City → Barangay. Select Permanent Address independently or check Same as Present Address.",
+      "Complete Senior High School, Senior High School Address, Senior High Academic Year, Strand, Previous College, College Address, College Academic Year and Previous Course.",
+      "Complete Father Name/Address/Number and Mother Name/Address/Number; use each parent’s N/A option where applicable. Complete Guardian Name, Guardian Address, Guardian Relationship and Guardian Contact Number. For Other relationship enter Other Relationship. Choose Preferred Contact.",
+      "Choose Portal Username, Password and Confirm Password. Review the field reference below and all entries before submission."
+    ],
+    "result": "The form contains the information needed for staff review/evaluation and a pending portal account.",
+    "automatic": "Geographic selectors filter by their parent; Same as Present copies validated geographic choices; descriptive text normalizes word beginnings on blur/submission.",
+    "next": "Submit the application after resolving required-field messages.",
+    "notes": "All eligible visible controls are made required by EnrollmentForm.attach, even where printed labels lack an asterisk. Middle Name, Email, Facebook Name and school-background fields are required by current validation. For unavailable background information seek staff guidance; no dedicated background N/A control exists. Only parent N/A is supported; a guardian/contact is required. Student ID, NSTP, Section, applicant subject selection and file uploads are absent.",
+    "sources": [
+      "student/apply_enrollment.php",
+      "inc/enrollment_address.php",
+      "dist/js/enrollment-form.js",
+      "dist/js/enrollment-address.js",
+      "classes/EnrollmentFields.php",
+      "classes/StudentAddress.php"
+    ],
+    "tables": [
+      "student_list",
+      "acad_info",
+      "course_list",
+      "year_level",
+      "semester"
+    ],
+    "permission": "ADD",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "S03",
+    "roles": [
+      "Student / Applicant"
+    ],
+    "file": "03_ENROLLMENT_FORM.md",
+    "name": "Validate and submit application",
+    "page": "Enrollment Form",
+    "steps": [
+      "Use exactly 11 digits starting with 09 for Mobile # and Guardian Contact Number, without +63, spaces or punctuation.",
+      "Enter a valid Email and Date of Birth. Password must have at least six characters and match Confirm Password.",
+      "Click Submit Enrollment Application once. Correct highlighted/returned required-field or validation errors and retry only after reviewing the result.",
+      "On Enrollment submitted successfully. read the status, then click CLOSE to return to login."
+    ],
+    "result": "Regular request starts Pending Review; transferee starts Pending Evaluation.",
+    "automatic": "Checks active year/course, semester/year level, geographic combination, username/identity/period duplicates; saves student, request and inactive linked account atomically with zero subjects/units.",
+    "next": "Wait for personnel processing; submission alone does not allow portal login.",
+    "notes": "Username/password/email/mobile are not title-cased. If academic year changed, refresh the form before retrying. No confirmation Print button or public status tracker is available.",
+    "sources": [
+      "student/apply_enrollment.php",
+      "classes/Login.php:submit_enrollment_form",
+      "classes/EnrollmentFields.php",
+      "classes/EnrollmentWorkflow.php"
+    ],
+    "tables": [
+      "student_list",
+      "enrollment_requests",
+      "users",
+      "student_notifications"
+    ],
+    "permission": "SUBMIT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "Required-field/invalid-mobile/address/date/email errors stop submission. Duplicate Username requests a different username; an existing linked account directs the applicant to login. Network/server failure shows an error and re-enables Submit; ask staff to check whether the request exists before repeating uncertain submissions."
+  },
+  {
+    "id": "S04",
+    "roles": [
+      "Student / Applicant"
+    ],
+    "file": "04_AFTER_ENROLLMENT_SUBMISSION.md",
+    "name": "After submission and staff decision",
+    "page": "Login page after CLOSE",
+    "steps": [
+      "Retain the Portal Username and password you chose, using private storage.",
+      "For Regular, wait for Registrar or Enrollment Coordinator review and subject confirmation. For Transferee, wait for Evaluator review followed by Coordinator decision.",
+      "Provide required documents to authorized staff using the institution’s submission process; the public form has no document upload.",
+      "After personnel confirms approval/activation, use Student Sign In. For rejection, incomplete documents or a blocked inactive account, contact staff for the next step."
+    ],
+    "result": "Approval activates the linked account and assigns a missing permanent Student ID; rejection leaves the request rejected and the pending account inactive.",
+    "automatic": "Staff approval creates official subject ledger/history and a stored notification; incomplete requirements have checklist statuses.",
+    "next": "Proceed to the authenticated Portal phase only with an active account.",
+    "notes": "Stored notifications are not proof the applicant receives a message: no current public tracker, applicant email guarantee or Portal notification reader exists. The Student ID is a record identifier; login uses Portal Username.",
+    "sources": [
+      "classes/Login.php:submit_enrollment_form",
+      "classes/Ajax.php:approve_enrollment",
+      "classes/Ajax.php:reject_enrollment",
+      "student/index.php"
+    ],
+    "tables": [
+      "enrollment_requests",
+      "users",
+      "student_list",
+      "subject_for_report",
+      "academic_history",
+      "student_notifications"
+    ],
+    "permission": "VIEW",
+    "state": "CONDITIONAL / STATE DEPENDENT",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "S05",
+    "roles": [
+      "Student / Applicant"
+    ],
+    "file": "05_STUDENT_PORTAL_LOGIN.md",
+    "name": "Student Portal login",
+    "page": "Login page → Student",
+    "steps": [
+      "Select Student on the ERMIS login page.",
+      "Enter the Portal Username and password associated with the active account. Use Show Password only when needed.",
+      "Click Sign In. Verify the Dashboard identity."
+    ],
+    "result": "The authenticated Student Portal opens.",
+    "automatic": "Accepts active type-5 account credentials and resolves its linked student record.",
+    "next": "Read Dashboard, then My Profile, My Subjects, My Grades, My Requirements, Announcements and Settings.",
+    "notes": "An inactive account displays Your account is not active. Please contact the Registrar. An invalid pair displays Invalid username or password. No self-service forgot-password control was established. A missing student link redirects to login.",
+    "sources": [
+      "admin/login.php",
+      "student/login.php",
+      "classes/Login.php:student_login",
+      "student/index.php",
+      "student/_portal_data.php"
+    ],
+    "tables": [
+      "users",
+      "student_list"
+    ],
+    "permission": "SUBMIT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "S06",
+    "roles": [
+      "Student / Applicant"
+    ],
+    "file": "06_STUDENT_DASHBOARD.md",
+    "name": "Dashboard",
+    "page": "Student Portal → Dashboard",
+    "steps": [
+      "Read your Student ID, Course, Year and the current global Academic Year/Semester in the welcome area.",
+      "Review the enrolled-subject and approved-grade tables displayed below it.",
+      "Use My Subjects or My Grades for their full individual pages."
+    ],
+    "result": "The student’s subjects and released grades appear in the Dashboard.",
+    "automatic": "Reuses subjects.php and grades.php, including instructor lookup and approved-grade GWA.",
+    "next": "Report incorrect identity/course/year to personnel.",
+    "notes": "The header uses current global period and master year, but tables contain all stored academic periods. Do not interpret every displayed subject as current semester. No Dashboard application-status card or notification bell appears in this implementation.",
+    "sources": [
+      "student/dashboard.php",
+      "student/_portal_data.php",
+      "student/subjects.php",
+      "student/grades.php"
+    ],
+    "tables": [
+      "student_list",
+      "acad_info",
+      "subject_for_report",
+      "subjects_history"
+    ],
+    "permission": "VIEW",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "S07",
+    "roles": [
+      "Student / Applicant"
+    ],
+    "file": "07_STUDENT_PROFILE.md",
+    "name": "My Profile",
+    "page": "Student Portal → My Profile",
+    "steps": [
+      "Click My Profile.",
+      "Review Personal Information and the displayed parent/guardian, contact, address, school background and academic information groups.",
+      "If a value is incorrect, provide the correction to authorized personnel."
+    ],
+    "result": "The saved student profile is displayed.",
+    "automatic": "Reads personnel-maintained student_list information.",
+    "next": "Registrar/Coordinator correct the record through their staff edit workflow.",
+    "notes": "This page is view-only; no student Save/Edit control exists. Geographic codes are formatted by enrollment/staff processing, not edited here.",
+    "sources": [
+      "student/profile.php"
+    ],
+    "tables": [
+      "student_list"
+    ],
+    "permission": "VIEW",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "S08",
+    "roles": [
+      "Student / Applicant"
+    ],
+    "file": "08_STUDENT_SUBJECTS.md",
+    "name": "My Subjects",
+    "page": "Student Portal → My Subjects",
+    "steps": [
+      "Click My Subjects.",
+      "Read Code, Subject Name, Units, Semester, Academic Year and Instructor. Scroll the table horizontally if needed.",
+      "Check each row’s year/semester before treating it as a current subject."
+    ],
+    "result": "The official enrollment ledger is shown across recorded periods.",
+    "automatic": "Looks up instructor through explicit student/subject/year/semester Faculty ownership; missing instructor is TBA.",
+    "next": "Ask personnel about missing enrollment subjects; Faculty must establish ownership before an instructor appears.",
+    "notes": "View-only. No student add, drop, section assignment, prerequisite override, print or Excel control. The heading My Currently Enrolled Subjects does not impose a current-period query filter.",
+    "sources": [
+      "student/subjects.php",
+      "classes/Ajax.php:approve_enrollment",
+      "classes/Master.php:insert_enrollment_subject"
+    ],
+    "tables": [
+      "subject_for_report",
+      "subject_list",
+      "faculty_student_subject",
+      "users"
+    ],
+    "permission": "VIEW",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "S09",
+    "roles": [
+      "Student / Applicant"
+    ],
+    "file": "09_STUDENT_GRADES.md",
+    "name": "My Grades and GWA",
+    "page": "Student Portal → My Grades",
+    "steps": [
+      "Click My Grades.",
+      "Read the Academic Year | Semester group heading and Code, Subject Name, Units, Prelim, Midterm, Final, Final Grade and Remarks.",
+      "Read GWA in the card header when enough approved positive-unit grade data exists.",
+      "If grades are missing, wait for all required Registrar period verifications or ask personnel about the release."
+    ],
+    "result": "Only officially released final-grade rows are displayed.",
+    "automatic": "Final Grade is the equal mean of three valid period inputs; the header GWA is unit-weighted across all displayed approved rows, rounded to two decimals.",
+    "next": "Faculty/Registrar handle corrections and verification; student cannot edit grades.",
+    "notes": "The Portal does not show a separate semester GWA row or a second Overall GWA label; its header GWA is overall. Its Remarks badge uses ≥75 and incorrectly shows 1–5 scale passing grades as Failed, although release logic treats ≤3 as passing. Report that discrepancy rather than advising the student to change grades.",
+    "sources": [
+      "student/grades.php",
+      "classes/AcademicGwa.php",
+      "classes/Master.php:_release_approved_periods"
+    ],
+    "tables": [
+      "subjects_history",
+      "subject_list"
+    ],
+    "permission": "VIEW",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "S10",
+    "roles": [
+      "Student / Applicant"
+    ],
+    "file": "10_STUDENT_REQUIREMENTS.md",
+    "name": "My Requirements",
+    "page": "Student Portal → My Requirements",
+    "steps": [
+      "Click My Requirements.",
+      "Read Requirement, Required / Optional, Status, File, Date Submitted, Verified By and Remarks; note a displayed deadline.",
+      "Click the existing filename/download button to download your own saved file when present.",
+      "Provide missing or corrected documents to the authorized staff following their instructions."
+    ],
+    "result": "The applicable active requirement definitions and personnel-managed submission status are shown.",
+    "automatic": "Filters definitions by student type/current year/semester; resolves unrecorded submissions to Not Submitted; restricts downloads to the linked student.",
+    "next": "Registrar/Coordinator records upload/review/status changes.",
+    "notes": "View/download-only; there is no Portal Upload, Submit or Delete control. Possible statuses: Not Submitted, Submitted, Under Review, Verified, Rejected, Needs Resubmission, Not Applicable. No requirements is distinct from complete requirements.",
+    "sources": [
+      "student/requirements.php",
+      "admin/requirements/download.php"
+    ],
+    "tables": [
+      "requirement_types",
+      "student_requirements",
+      "academic_history",
+      "enrollment_requests",
+      "users"
+    ],
+    "permission": "VIEW, EXPORT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "S11",
+    "roles": [
+      "Student / Applicant"
+    ],
+    "file": "11_STUDENT_ANNOUNCEMENTS.md",
+    "name": "Announcements",
+    "page": "Student Portal → Announcements",
+    "steps": [
+      "Click Announcements.",
+      "Read each visible title/category, message, posting date and author.",
+      "Follow the stated institutional instructions through their actual ERMIS page or staff contact."
+    ],
+    "result": "Published active messages for All Users or Students are shown.",
+    "automatic": "Excludes archived/inactive, not-yet-published and expired messages.",
+    "next": "Return to the relevant Portal page when needed.",
+    "notes": "Read-only. No student publishing/editing or individual read acknowledgement. Faculty grade-deadline announcements do not normally appear for Students.",
+    "sources": [
+      "student/announcements.php"
+    ],
+    "tables": [
+      "announcements",
+      "users"
+    ],
+    "permission": "VIEW",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "S12",
+    "roles": [
+      "Student / Applicant"
+    ],
+    "file": "12_STUDENT_SETTINGS_ACCOUNT.md",
+    "name": "Settings: change password",
+    "page": "Student Portal → Settings",
+    "steps": [
+      "Click Settings. Read Password Change Required if shown.",
+      "Enter Current Password, New Password and Confirm New Password.",
+      "Use at least six characters and matching new/confirmation values. Click Update Password.",
+      "Read Password changed successfully. Use the new password at the next login."
+    ],
+    "result": "The password changes; temporary-password/change-required flags are cleared on success.",
+    "automatic": "Checks the current or stored temporary-password hash and updates the linked account/session flag.",
+    "next": "Logout when finished. Contact Registrar for reset if unable to authenticate.",
+    "notes": "The must_change_password flag displays a warning rather than enforcing a router redirect or blocking other Portal pages. Username/profile editing is not available here. The warning may remain during the same response because it was read before the update; reopening Settings clears it.",
+    "sources": [
+      "student/settings.php"
+    ],
+    "tables": [
+      "users"
+    ],
+    "permission": "EDIT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  },
+  {
+    "id": "S13",
+    "roles": [
+      "Student / Applicant"
+    ],
+    "file": "14_STUDENT_LOGOUT.md",
+    "name": "Logout",
+    "page": "Student Portal sidebar or Settings",
+    "steps": [
+      "Save any password change before leaving.",
+      "Click Logout in the sidebar, or Logout on Settings.",
+      "Confirm the login page appears."
+    ],
+    "result": "The Student Portal session ends.",
+    "automatic": "Clears the session and records Student logout/presence.",
+    "next": "Existing students can sign in again with their active account; do not repeat public enrollment to return.",
+    "notes": "Closing a browser tab alone is not the documented logout action.",
+    "sources": [
+      "student/layout.php",
+      "student/settings.php",
+      "classes/Login.php:student_logout"
+    ],
+    "tables": [
+      "users",
+      "user_actions"
+    ],
+    "permission": "SUBMIT",
+    "state": "CURRENT AND REACHABLE",
+    "error": "If the record or permitted data is unavailable, return to the list, verify the selected academic period, and contact the Registrar. Do not treat an empty list as successful processing."
+  }
+]

@@ -1,0 +1,15 @@
+parameters:
+    level: 8
+    paths:
+        - classes
+    bootstrapFiles:
+        - phpstan-bootstrap.php
+    scanFiles:
+        - config.php
+    # Suppress false positives from extract($_POST) and legacy missing type hints
+    reportUnmatchedIgnoredErrors: false
+    inferPrivatePropertyTypeFromConstructor: true
+    treatPhpDocTypesAsCertain: false
+    tmpDir: %currentWorkingDirectory%/tmp/phpstan
+includes:
+    - phpstan-baseline.neon

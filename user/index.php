@@ -1,7 +1,9 @@
 <?php 
 $user = $conn->query("SELECT * FROM employee_list where id ='".$_settings->userdata('id')."'");
-foreach($user->fetch_array() as $k =>$v){
-	$$k = $v;
+if($user && $user->num_rows > 0){
+    foreach($user->fetch_array() as $k =>$v){
+    	$$k = $v;
+    }
 }
 ?>
 <?php if($_settings->chk_flashdata('success')): ?>

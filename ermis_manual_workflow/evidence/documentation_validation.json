@@ -1,0 +1,12 @@
+{
+  "date": "2026-10-08",
+  "passed": true,
+  "markdownFiles": 38,
+  "procedures": 67,
+  "businessRules": 35,
+  "localLinksChecked": 138,
+  "sourceFilesUnchanged": true,
+  "citedTablesPresent": true,
+  "failures": [],
+  "limits": "Structure/source/reference checks only; no business-changing handoff, export, upload or mail-delivery test."
+}

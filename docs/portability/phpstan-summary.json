@@ -1,0 +1,23 @@
+{
+  "totals": {
+    "errors": 0,
+    "file_errors": 372
+  },
+  "identifiers": {
+    "missingType.return": 118,
+    "missingType.parameter": 147,
+    "empty.variable": 1,
+    "deadCode.unreachable": 6,
+    "notIdentical.alwaysFalse": 1,
+    "missingType.property": 8,
+    "method.nonObject": 33,
+    "property.nonObject": 4,
+    "missingType.iterableValue": 17,
+    "ignore.count": 8,
+    "variable.undefined": 14,
+    "if.alwaysTrue": 1,
+    "argument.type": 12,
+    "nullCoalesce.offset": 1,
+    "foreach.nonIterable": 1
+  }
+}

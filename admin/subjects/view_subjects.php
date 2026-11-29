@@ -65,6 +65,26 @@ if (isset($_GET['id']) && is_numeric($_GET['id'])) {
                 <dd class='pl-4 fs-4 fw-bold'><small><?= isset($prerequisite) ? $prerequisite : 'N/A' ?></small></dd>
                 <dt class="text-muted">Course</dt>
                 <dd class='pl-4 fs-4 fw-bold'><small><?= isset($name) ? $name : 'N/A' ?></small></dd>
+                <dt class="text-muted">Year</dt>
+                <dd class='pl-4 fs-4 fw-bold'><small><?= isset($year_level) ? $year_level : 'N/A' ?></small></dd>
+                <dt class="text-muted">Semester</dt>
+                <dd class='pl-4 fs-4 fw-bold'><small><?= isset($semester) ? $semester : 'N/A' ?></small></dd>
+                <dt class="text-muted">Status</dt>
+                <dd class='pl-4 fs-4 fw-bold'>
+                    <?php 
+                        if(isset($status)){
+                            switch($status){
+                                case 0:
+                                    echo '<span class="rounded-pill badge badge-danger bg-gradient-danger px-3">Inactive</span>';
+                                    break;
+                                case 1:
+                                    echo '<span class="rounded-pill badge badge-success bg-gradient-primatealry px-3">Active</span>';
+                                    break;
+                            }
+                        }
+                    
+                    ?>
+                </dd>
             </dl>
     </div>
     <div class="text-right">
